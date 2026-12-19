@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en" data-pg="notes">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Revision Notes · Satsang Exams Study</title>
+<meta name="claude:search" content="Revision notes section of a study app for Satsang exams: pick a book, pick a chapter, and read a short summary with must-know points, key names and dates, and past-paper references. Phone-sized reading pages with previous and next buttons.">
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<link rel="stylesheet" href="../shared/theme.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;800&family=Mukta:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+[hidden]{display:none!important}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;min-height:100%}
+body{background:radial-gradient(120% 60% at 50% 0%,var(--bg2),var(--bg) 70%) fixed;background-color:var(--bg);color:var(--ink);font:17px/1.5 Mukta,system-ui,sans-serif}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:inherit}
+.wrap{max-width:560px;margin:0 auto;padding:max(18px,calc(var(--st) + 10px)) max(16px,var(--sr)) max(24px,var(--sb)) max(16px,var(--sl))}
+body.rd .wrap{padding-bottom:calc(84px + var(--sb))}
+h1{font:800 24px/1.2 Outfit,sans-serif;letter-spacing:-.02em;margin:4px 0 6px}
+.sub{color:var(--soft);margin:0 0 16px;font-size:15px;line-height:1.4}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:0 10px 24px -20px rgba(40,10,60,.45)}
+.tap{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit;width:100%;text-align:left;cursor:pointer}
+.tap:active{transform:scale(.985)}
+.go{margin-left:auto;color:var(--soft);flex:none}
+.go svg{width:20px;height:20px;display:block}
+.back{display:inline-flex;align-items:center;gap:4px;background:none;border:0;padding:6px 0;color:var(--soft);font-weight:700;text-decoration:none}
+.back svg{width:18px;height:18px}
+.loading{color:var(--soft);text-align:center;padding:30vh 0 0}
+.ico{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;flex:none;color:#fff;font:800 16px Outfit,sans-serif}
+.ico svg{width:22px;height:22px}
+/* book list */
+.bk{padding:14px;margin-bottom:10px}
+.bk b{font:800 17px/1.25 Outfit,sans-serif;display:block}
+.bk small{color:var(--soft);font-size:13px;display:block;line-height:1.35}
+.bar{height:5px;border-radius:5px;background:var(--line);overflow:hidden;margin-top:7px}
+.bar i{display:block;height:100%;border-radius:5px;transition:width .4s}
+.cont{padding:12px 14px;margin-bottom:16px}
+.cont b{font:800 16px/1.25 Outfit,sans-serif;display:block}
+.cont small{color:var(--soft);font-size:13px;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hint{font-size:13px;color:var(--soft);margin:18px 4px 0;line-height:1.45;text-align:center}
+/* chapter list */
+details.how{margin:0 0 14px;padding:10px 14px;font-size:14px;line-height:1.45}
+details.how summary{font-weight:700;cursor:pointer;color:var(--soft)}
+details.how p{margin:8px 0 0}
+.chs{padding:0;overflow:hidden}
+.ch{display:flex;align-items:center;gap:12px;padding:11px 14px;text-decoration:none;color:inherit;border-top:1px solid var(--line)}
+.ch:first-child{border-top:0}
+.ch:active{background:var(--line)}
+.num{width:32px;height:32px;border-radius:50%;flex:none;display:grid;place-items:center;font:800 13px Outfit,sans-serif;border:1.5px solid var(--line);color:var(--soft)}
+.ch.read .num{background:var(--ok);border-color:var(--ok);color:#fff}
+.ch .num svg{width:16px;height:16px}
+.ch b{font-weight:700;font-size:15px;line-height:1.3;display:block}
+.ch small{color:var(--soft);font-size:13px;line-height:1.3;display:block}
+.ch.hi{background:color-mix(in srgb,var(--acc) 10%,transparent)}
+/* reader */
+.crumb{font:800 12px Outfit,sans-serif;color:var(--soft);text-transform:uppercase;letter-spacing:.06em;margin-top:6px}
+.rd h1{font-size:26px;margin:6px 0 2px}
+.meta{color:var(--soft);font-size:14px;margin-bottom:14px}
+.must{border-radius:16px;padding:12px 14px;background:color-mix(in srgb,var(--acc) 14%,var(--card));border:1px solid color-mix(in srgb,var(--acc) 35%,var(--line));font-weight:700;line-height:1.35}
+.lab{display:block;font:800 11px Outfit,sans-serif;text-transform:uppercase;letter-spacing:.07em;color:color-mix(in srgb,var(--acc) 75%,var(--ink));margin-bottom:3px}
+.rd h2{font:800 12px Outfit,sans-serif;color:var(--soft);margin:22px 2px 6px;text-transform:uppercase;letter-spacing:.06em}
+.rd p{margin:0 0 10px;line-height:1.62}
+.rd ul{margin:0 0 10px;padding-left:20px;line-height:1.55}
+.rd li{margin-bottom:6px}
+.recall{display:block;width:100%;text-align:left;border-radius:16px;padding:12px 14px;background:var(--card);border:1.5px dashed color-mix(in srgb,var(--acc) 55%,var(--line));margin:6px 0 4px;line-height:1.45}
+.recall .q{font-weight:700}
+.recall .tip{color:var(--soft);font-size:13px;display:block;margin-top:2px}
+.recall.open{border-style:solid;background:color-mix(in srgb,var(--acc) 8%,var(--card))}
+.recall .a{display:none;margin-top:6px}
+.recall.open .a{display:block}
+.recall.open .tip{display:none}
+.kv{list-style:none;padding:0!important}
+.kv li{padding:8px 12px;border-radius:12px;background:var(--card);border:1px solid var(--line);margin-bottom:6px;font-size:15px;line-height:1.4}
+.kv b{font-weight:700}
+.past{font-size:14px;color:var(--soft);line-height:1.45;padding:10px 12px;border-radius:12px;background:color-mix(in srgb,#ffb400 12%,var(--card));border:1px solid color-mix(in srgb,#ffb400 30%,var(--line))}
+.past b{color:var(--ink)}
+.ptip{font-size:15px;line-height:1.5;padding:10px 12px;border-radius:12px;background:color-mix(in srgb,var(--acc) 8%,var(--card));border:1px dashed color-mix(in srgb,var(--acc) 45%,var(--line))}
+.ptip p{margin:0}.ptip p+p{margin-top:8px}
+/* episodes in order (Sahajanand Charitra) + book appendix */
+.eps{margin:0 0 10px;padding-left:26px;line-height:1.5}
+.eps li{margin-bottom:4px;padding-left:2px}
+.eps li::marker{font:800 13px Outfit,sans-serif;color:color-mix(in srgb,var(--acc) 75%,var(--ink))}
+.apx{margin:14px 0 0;padding:12px 14px;font-size:15px;line-height:1.5}
+.apx h2{font:800 12px Outfit,sans-serif;color:var(--soft);margin:0 0 6px;text-transform:uppercase;letter-spacing:.06em}
+.apx p{margin:0}.apx p+p{margin-top:8px}
+.acts{display:grid;gap:8px;margin-top:22px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:50px;border-radius:16px;border:1.5px solid var(--line);background:var(--card);font-weight:700;font-size:16px;text-decoration:none;color:inherit;padding:8px 14px;text-align:center}
+.btn svg{width:20px;height:20px;flex:none}
+.btn.read{border-color:var(--ok);color:color-mix(in srgb,var(--ok) 75%,var(--ink))}
+.btn.done{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn:active{transform:scale(.985)}
+.nav{position:fixed;left:0;right:0;bottom:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:10px max(12px,var(--sr)) max(10px,var(--sb)) max(12px,var(--sl))}
+.nav div{max-width:560px;margin:0 auto;display:flex;gap:8px;align-items:center}
+.nav button{flex:1;min-height:48px;border-radius:14px;border:1.5px solid var(--line);background:var(--card);font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center;gap:4px;padding:0 8px}
+.nav button.nx{background:var(--acc);border-color:var(--acc);color:#fff}
+.nav button:disabled{opacity:.35}
+.nav button svg{width:18px;height:18px;flex:none}
+/* all chapters */
+.allb{display:inline-flex;align-items:center;gap:6px;flex:none;height:34px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);font:700 14px Mukta,sans-serif;color:var(--ink);text-decoration:none;white-space:nowrap}
+.allb svg{width:16px;height:16px}
+.allb:active{transform:scale(.97)}
+.hrow{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:6px}
+.hrow .crumb{margin-top:0}
+.allc{display:flex;align-items:center;gap:12px;padding:13px 14px;margin-bottom:16px}
+.allc b{font:800 16px/1.25 Outfit,sans-serif;display:block}
+.allc small{color:var(--soft);font-size:13px;display:block}
+.allc .ico{background:var(--ink);color:var(--card)}
+details.ab{margin-bottom:10px;overflow:hidden}
+.ah{display:flex;align-items:center;gap:12px;padding:12px 14px;cursor:pointer;list-style:none}
+.ah::-webkit-details-marker{display:none}
+.ah .ico{width:38px;height:38px;border-radius:12px}
+.ah .ico svg{width:20px;height:20px}
+.ah b{font:800 16px/1.25 Outfit,sans-serif;display:block}
+.ah small{font:600 13px Mukta,sans-serif;color:var(--soft);display:block}
+.ah .chev{margin-left:auto;color:var(--soft);flex:none;transition:transform .2s}
+.ah .chev svg{width:20px;height:20px;display:block}
+details.ab[open] .ah .chev{transform:rotate(90deg)}
+details.ab[open] .ah{border-bottom:1px solid var(--line)}
+details.ab .chs{border:0;border-radius:0;box-shadow:none}
+.key{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--soft);margin:-6px 4px 4px}
+.key span{display:inline-flex;align-items:center;gap:6px}
+.key .tk{width:16px;height:16px;border-radius:50%;background:var(--ok);display:inline-grid;place-items:center;color:#fff}
+.key .tk svg{width:10px;height:10px}
+/* my note */
+.mine{margin-top:26px}
+.mine h2{display:flex;align-items:center;gap:6px}
+.addn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:50px;border-radius:16px;border:1.5px dashed var(--line);background:transparent;color:var(--soft);font-weight:700;font-size:16px}
+.addn svg{width:20px;height:20px}
+.mbox{padding:4px 4px 8px}
+.mbox textarea{display:block;width:100%;min-height:140px;resize:none;overflow:hidden;border:0;outline:0;background:transparent;color:var(--ink);font:16px/1.55 Mukta,system-ui,sans-serif;padding:10px 12px}
+.mbox:focus-within{border-color:color-mix(in srgb,var(--acc) 60%,var(--line))}
+.mfoot{display:flex;align-items:center;gap:10px;padding:0 12px;font-size:13px;color:var(--soft)}
+.mfoot .cnt{margin-left:auto;font-variant-numeric:tabular-nums;white-space:nowrap}
+.mfoot .cnt.near{color:#d98a00;font-weight:700}.mfoot .cnt.full{color:var(--bad);font-weight:700}
+.mfoot .sv{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mdel{background:none;border:0;padding:8px 2px;color:var(--bad);font-size:14px;font-weight:600;text-decoration:underline;text-underline-offset:3px;margin:4px 0 0 8px}
+.mdot{width:8px;height:8px;border-radius:50%;background:var(--acc);display:inline-block;margin-left:6px;vertical-align:2px;flex:none}
+body.typing .nav{display:none}
+body.typing.rd .wrap{padding-bottom:calc(24px + var(--sb))}
+.nav span{font:800 13px Outfit,sans-serif;color:var(--soft);flex:none;min-width:52px;text-align:center}
+</style>
+<link rel="stylesheet" href="../shared/polish.css">
+</head>
+<body>
+<main class="wrap" id="v"><div class="skel" aria-busy="true" aria-label="Loading"><span class="sk" style="height:18px;width:30%"></span><span class="sk" style="height:30px;width:70%;margin-bottom:16px"></span><span class="sk" style="height:72px;border-radius:20px"></span><span class="sk" style="height:72px;border-radius:20px"></span><span class="sk" style="height:72px;border-radius:20px"></span></div></main>
+<nav class="nav" id="nav" hidden><div><button id="pv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg>Previous</button><span id="pos"></span><button class="nx" id="nx">Next<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M9 5l7 7-7 7"/></svg></button></div></nav>
+<script src="../shared/tg.js"></script>
+<script src="../shared/store.js"></script>
+<script src="../shared/prefs.js"></script>
+<script src="../shared/polish.js"></script>
+<script src="../shared/names.js"></script>
+<script src="../shared/confirm.js"></script>
+<script src="../shared/mynotes.js"></script>
+<script>
+/* ===== Notes for each exam: edit here =====
+   To add notes for another exam: put its data file next to this page (same format as prarambha.json),
+   add an entry below, and add a resource with href 'notes/?x=<exam id>' in ../index.html.
+   store: progress namespace for "marked as read" (one per exam, never rename or reuse it).
+   cards: that exam's flashcard page, used for the "Practice this chapter" button.
+   mine: where the user's own notes are kept (see shared/mynotes.js; one per exam, never rename or reuse it). */
+const SETS={
+  prarambha:{exam:'Satsang Prarambha',data:'prarambha.json',store:'rn',cards:'../flashcards/',mine:'mnpr'},
+  pravesh:{exam:'Satsang Pravesh',data:'pravesh.json',store:'rnpv',cards:'../pravesh/',mine:'mnpv'},
+  parichay:{exam:'Satsang Parichay',data:'parichay.json',store:'rnpc',cards:'../parichay/',mine:'mnpc'},
+  pravin:{exam:'Satsang Pravin',data:'pravin.json',store:'rnpn',cards:'../pravin/',mine:'mnpn'},
+};
+/* ========================================== */
+const TITLE=(window.NAMES&&NAMES.notes)||'Revision Notes';
+document.title=TITLE+' · Satsang Exams Study';
+const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const ARROW='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M9 5l7 7-7 7"/></svg>';
+const BACK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg>';
+const TICK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+const CARD='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><rect x="3" y="6" width="13" height="15" rx="3"/><path d="M8 3h10a3 3 0 0 1 3 3v12"/></svg>';
+const LIST='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1" fill="currentColor"/><circle cx="4.5" cy="12" r="1" fill="currentColor"/><circle cx="4.5" cy="18" r="1" fill="currentColor"/></svg>';
+const BOOK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/></svg>';
+
+const xid=new URLSearchParams(location.search).get('x')||'prarambha',S=SETS[xid]||SETS.prarambha;
+const db=Store.open(S.store),LAST='last_'+S.store;
+const mine=MyNotes.open(S.mine),fromNb=new URLSearchParams(location.search).get('from')==='nb';
+const toNotebook=()=>{flushNote();Promise.race([mine.saveNow(),new Promise(r=>setTimeout(r,1500))]).then(()=>{Prefs.flush();location.href='../notebook/?x='+xid})};
+const PEN='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9a2.8 2.8 0 0 0-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg>';
+const noteCount=bk=>bk.chapters.filter(c=>mine.has(key(bk.b,c.n))).length;
+let data=null,cardN=null;
+const key=(b,n)=>b+'.'+n,isRead=(b,n)=>db.get(key(b,n))===1;
+const bookOf=b=>data.books.find(x=>x.b===b);
+const readCount=bk=>bk.chapters.filter(c=>isRead(bk.b,c.n)).length;
+const total=()=>data.books.reduce((s,b)=>s+b.chapters.length,0);
+/* a book may start with its textbook introduction as chapter 0 (Portrait of Inspiration) */
+const numbered=bk=>bk.chapters.filter(c=>c.n).length;
+const chCount=bk=>{const n=numbered(bk);return n+' chapters'+(n<bk.chapters.length?' + introduction':'')};
+const home=()=>{flushNote();Promise.race([Promise.all([db.saveNow(),mine.saveNow()]),new Promise(r=>setTimeout(r,1500))]).then(()=>{Prefs.flush();location.href='../'})};
+const go=h=>{location.replace('#'+h)};
+/* Telegram's Back button where there is one; otherwise our own link at the top of the page */
+function backTo(fn,label){const tg=App.back(fn);return tg?'':`<a class="back" href="#" id="bk">${BACK}${E(label)}</a>`}
+function wireBack(fn){const b=$('bk');if(b)b.onclick=e=>{e.preventDefault();fn()}}
+
+/* "a — b" list lines: bold the part before the dash */
+const kv=s=>{const i=s.indexOf(' — ');return i>0?`<b>${E(s.slice(0,i))}</b> — ${E(s.slice(i+3))}`:E(s)};
+
+function render(){
+  if(!data)return;
+  flushNote();
+  const h=decodeURIComponent(location.hash.slice(1)),[b,n]=h.split('-'),bk=b&&bookOf(b);
+  document.body.classList.toggle('rd',!!(bk&&n));$('nav').hidden=!(bk&&n);
+  if(bk&&n){const c=bk.chapters.find(c=>String(c.n)===n);if(c)return reader(bk,c)}
+  if(bk)return chapters(bk);
+  if(h==='all')return allChapters();
+  books();
+}
+
+/* ---------- 1. books ---------- */
+function books(){
+  const fn=home;via('book');
+  const last=Prefs.get(LAST),lb=last&&bookOf(last.b),lc=lb&&lb.chapters.find(c=>c.n===last.n);
+  const rc=data.books.reduce((s,b)=>s+readCount(b),0);
+  $('v').innerHTML=backTo(fn,'Home')+`<h1>${E(TITLE)}</h1><p class="sub">${E(S.exam)} · short notes for every chapter${rc?` · ${rc} of ${total()} read`:''}</p>`+
+    (lc?`<a class="card tap cont" href="#${lb.b}-${lc.n}" style="--acc:var(--${lb.color})"><div class="ico" style="background:var(--${lb.color})">${BOOK}</div><div style="flex:1"><b>Continue reading</b><small>${E(lb.name)} · ${lc.n?'Ch. '+lc.n+' ':''}${E(lc.title)}</small></div><span class="go">${ARROW}</span></a>`:'')+
+    `<a class="card tap allc" href="#all"><div class="ico">${LIST}</div><div style="flex:1"><b>All chapters</b><small>Every chapter of all ${data.books.length} books in one list</small></div><span class="go">${ARROW}</span></a>`+
+    data.books.map(bk=>{const r=readCount(bk),t=bk.chapters.length;
+      return`<a class="card tap bk" href="#${bk.b}"><div class="ico" style="background:var(--${bk.color})">${BOOK}</div><div style="flex:1"><b>${E(bk.name)}</b><small>${chCount(bk)}${r?` · ${r} read`:''}${noteCount(bk)?` · ${noteCount(bk)} with my notes`:''}</small><div class="bar"><i style="width:${r/t*100}%;background:var(--${bk.color})"></i></div></div><span class="go">${ARROW}</span></a>`}).join('')+
+    `<p class="hint">Each chapter has the must-know point, a short summary, the key names and dates, and the past-paper questions it came up in.</p>`;
+  wireBack(fn);window.scrollTo(0,0);
+}
+
+/* ---------- 2. chapters of one book ---------- */
+function chapters(bk){
+  const fn=()=>go('');via('book');
+  const last=Prefs.get(LAST),r=readCount(bk);
+  $('v').style.setProperty('--acc',`var(--${bk.color})`);
+  $('v').innerHTML=backTo(fn,TITLE)+`<h1>${E(bk.name)}</h1><div class="hrow" style="margin:0 0 16px"><p class="sub" style="margin:0">${chCount(bk)}${r?` · ${r} read`:''}</p><a class="allb" href="#all">${LIST}All chapters</a></div>`+
+    (bk.intro&&bk.intro.length?`<details class="card how"><summary>How to use these notes</summary>${bk.intro.map(p=>`<p>${E(p)}</p>`).join('')}</details>`:'')+
+    `<div class="card chs">`+bk.chapters.map(c=>{const rd=isRead(bk.b,c.n),hi=last&&last.b===bk.b&&last.n===c.n;
+      return`<a class="ch${rd?' read':''}${hi?' hi':''}" id="c${c.n}" href="#${bk.b}-${c.n}"><span class="num">${rd?TICK:(c.n||'i')}</span><span style="flex:1"><b>${E(c.title)}${mine.has(key(bk.b,c.n))?'<span class="mdot" title="Has my note" aria-label="Has my note"></span>':''}</b><small>${E(c.must)}</small></span><span class="go">${ARROW}</span></a>`}).join('')+`</div>`+
+    (bk.appendix?`<div class="card apx"><h2>${E(bk.appendix.title)}</h2>${bk.appendix.paras.map(a=>`<p>${a.lead?`<b>${E(a.lead)}</b> `:''}${E(a.t)}</p>`).join('')}</div>`:'');
+  wireBack(fn);
+  const el=last&&last.b===bk.b&&$('c'+last.n);
+  if(el&&scrollMemo!==bk.b)el.scrollIntoView({block:'center'});else if(scrollMemo!==bk.b)window.scrollTo(0,0);
+  scrollMemo=bk.b;
+}
+let scrollMemo=null;
+/* which list the reader came from ('all' or 'book'), so Back returns there; kept for this visit only */
+function via(v){try{if(v)sessionStorage.setItem('rn_via',v);return sessionStorage.getItem('rn_via')}catch(e){return v||null}}
+
+/* ---------- 2b. every chapter of every book in one list ---------- */
+/* which books are open in the All chapters list (this visit only); first time: the book you were last reading */
+let openBooks=null;
+function saveOpen(){try{sessionStorage.setItem('rn_open',JSON.stringify([...openBooks]))}catch(e){}}
+function allChapters(){
+  scrollMemo=null;via('all');
+  const fn=()=>go(''),last=Prefs.get(LAST);
+  if(!openBooks){let o=null;try{o=JSON.parse(sessionStorage.getItem('rn_open'))}catch(e){}openBooks=new Set(Array.isArray(o)?o:last&&bookOf(last.b)?[last.b]:[])}
+  const rc=data.books.reduce((s,b)=>s+readCount(b),0);
+  $('v').style.removeProperty('--acc');
+  $('v').innerHTML=backTo(fn,TITLE)+`<h1>All chapters</h1><p class="sub">${total()} chapters in ${data.books.length} books${rc?` · ${rc} read`:''}</p>`+
+    `<div class="key"><span><i class="tk">${TICK}</i>Read</span><span><span class="mdot" style="margin:0;--acc:var(--soft)"></span>Has my note</span></div>`+
+    data.books.map(bk=>`<details class="card ab" data-b="${bk.b}" style="--acc:var(--${bk.color})"${openBooks.has(bk.b)?' open':''}><summary class="ah"><span class="ico" style="background:var(--${bk.color})">${BOOK}</span><span style="flex:1"><b>${E(bk.name)}</b><small>${chCount(bk)} · ${readCount(bk)} read${noteCount(bk)?` · ${noteCount(bk)} with my notes`:''}</small></span><span class="chev">${ARROW}</span></summary>`+
+      `<div class="chs">`+bk.chapters.map(c=>{const rd=isRead(bk.b,c.n),hi=last&&last.b===bk.b&&last.n===c.n;
+        return`<a class="ch${rd?' read':''}${hi?' hi':''}" id="a-${bk.b}-${c.n}" href="#${bk.b}-${c.n}"><span class="num">${rd?TICK:(c.n||'i')}</span><span style="flex:1"><b>${E(c.title)}${mine.has(key(bk.b,c.n))?'<span class="mdot" title="Has my note" aria-label="Has my note"></span>':''}</b><small>${E(c.must)}</small></span><span class="go">${ARROW}</span></a>`}).join('')+`</div></details>`).join('')+
+    `<p class="hint">Tap a book to open or close its chapters.</p>`;
+  wireBack(fn);
+  document.querySelectorAll('details.ab').forEach(d=>d.addEventListener('toggle',()=>{d.open?openBooks.add(d.dataset.b):openBooks.delete(d.dataset.b);saveOpen()}));
+  const el=last&&openBooks.has(last.b)&&$('a-'+last.b+'-'+last.n);if(el)el.scrollIntoView({block:'center'});else window.scrollTo(0,0);
+}
+
+/* ---------- 3. one chapter ---------- */
+function reader(bk,c){
+  scrollMemo=null;
+  const fromAll=via()==='all';
+  const fn=fromNb?toNotebook:()=>go(fromAll?'all':bk.b),i=bk.chapters.indexOf(c),T=bk.chapters.length;
+  Prefs.set(LAST,{b:bk.b,n:c.n});
+  $('v').style.setProperty('--acc',`var(--${bk.color})`);
+  let sum='',ul=[];
+  const flush=()=>{if(ul.length){sum+=`<ul>${ul.map(t=>`<li>${E(t)}</li>`).join('')}</ul>`;ul=[]}};
+  for(const s of c.summary){
+    if(s.k==='li'){ul.push(s.t);continue}flush();
+    if(s.k==='hl')sum+=`<button class="recall" data-r="1"><span class="lab">Test yourself</span><span class="q">${E(s.lead)}</span><span class="tip">Say what you remember, then tap to check</span><span class="a">${E(s.t)}</span></button>`;
+    else sum+=`<p>${E(s.t)}</p>`;
+  }
+  flush();
+  const refs=t=>t?t.split(' / ').map(E).join('<br>'):'';
+  const past=(c.past&&c.pre?'<b>Exam papers</b><br>':'')+refs(c.past)+(c.pre?`${c.past?'<br>':''}<b>Pre-tests</b><br>${refs(c.pre)}`:'');
+  const tips=c.tips&&c.tips.length?`<h2>Exam practice tip</h2><div class="ptip">${c.tips.map(t=>`<p>${E(t)}</p>`).join('')}</div>`:'';
+  $('v').innerHTML=backTo(fn,fromNb?'My Notebook':fromAll?'All chapters':bk.name)+`<div class="rd"><div class="hrow"><div class="crumb">${E(bk.name)} · ${c.n?`Chapter ${c.n} of ${numbered(bk)}`:'Introduction'}</div><a class="allb" href="#all">${LIST}All chapters</a></div><h1>${E(c.title)}</h1><div class="meta">Textbook page ${E(c.page)}</div>`+
+    `<div class="must"><span class="lab">Must know</span>${E(c.must)}</div>`+
+    `<h2>Summary</h2>${sum}`+
+    (c.eps&&c.eps.length?`<h2>Episodes in order</h2><ol class="eps">${c.eps.map(t=>`<li>${E(t)}</li>`).join('')}</ol>`:'')+
+    (c.names.length?`<h2>Important names</h2><ul class="kv">${c.names.map(s=>`<li>${kv(s)}</li>`).join('')}</ul>`:'')+
+    (c.dates.length?`<h2>Dates and events</h2><ul class="kv">${c.dates.map(s=>`<li>${kv(s)}</li>`).join('')}</ul>`:'')+
+    tips+
+    (past?`<h2>In past papers</h2><div class="past">${past}</div>`:'')+
+    `<div class="acts"><button class="btn" id="mk"></button><a class="btn" id="pc" href="${S.cards}?b=${bk.b}&c=${c.n}&ret=${encodeURIComponent('../notes/?x='+xid+'#'+bk.b+'-'+c.n)}">${CARD}<span>Practice this chapter's cards</span></a></div>`+
+    `<section class="mine" id="mine"></section></div>`;
+  wireBack(fn);
+  const mk=$('mk'),paintMk=()=>{const r=isRead(bk.b,c.n);mk.className='btn '+(r?'done':'read');mk.innerHTML=r?TICK+'Read · tap to undo':TICK+'Mark as read'};
+  paintMk();
+  mk.onclick=()=>{const r=isRead(bk.b,c.n);if(r)db.del(key(bk.b,c.n));else db.set(key(bk.b,c.n),1);App.haptic(r?'light':'ok');paintMk();UI.toast(r?'Marked as not read':'Chapter marked as read')};
+  countCards(bk.b,c.n);
+  myNote(bk,c);
+  $('pos').textContent=c.n?`${c.n} / ${numbered(bk)}`:'Intro';
+  $('pv').disabled=i===0;$('nx').disabled=i===T-1;
+  $('pv').onclick=()=>{if(i>0){App.haptic('light');go(bk.b+'-'+bk.chapters[i-1].n)}};
+  $('nx').onclick=()=>{if(i<T-1){App.haptic('light');go(bk.b+'-'+bk.chapters[i+1].n)}};
+  window.scrollTo(0,0);
+}
+document.addEventListener('click',e=>{const r=e.target.closest('[data-r]');if(r){r.classList.toggle('open');App.haptic('light')}});
+
+/* how many flashcards each chapter has, for the "Practice" button (loaded once, in the background) */
+function countCards(b,n){
+  const paint=()=>{const el=$('pc');if(!el||!cardN)return;const k=cardN[b+'.'+n]||0;el.hidden=!k;el.querySelector('span').textContent=`Practice this chapter's ${k} card${k===1?'':'s'}`};
+  if(cardN)return paint();
+  fetch(S.cards+'cards.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{cardN={};d.forEach(x=>{const k=x.b+'.'+x.c;cardN[k]=(cardN[k]||0)+1});paint()}).catch(()=>{});
+}
+
+window.addEventListener('hashchange',render);
+db.onChange(()=>{if(!document.body.classList.contains('rd'))render()});
+mine.onChange(()=>{if(!document.body.classList.contains('rd'))render();else if(noteUI)noteUI.sync()});
+
+/* ---------- my note (bottom of each chapter) ---------- */
+let noteUI=null;
+function flushNote(){if(noteUI)noteUI.save()}
+function myNote(bk,c){
+  const id=key(bk.b,c.n),box=$('mine'),MAX=mine.MAX;
+  let open=!!mine.get(id),ta=null,deb=null,edited=false;
+  const where=mine.cloud?'your Telegram account':'this browser';
+  const statusText=()=>{const s=mine.status;return !mine.cloud?'Saved in this browser':s==='saving'?'Saving…':s==='offline'?'Saved on this device · will sync when online':s==='loading'?'Saved on this device':'Saved to your account'};
+  function paint(){
+    if(!open){box.innerHTML=`<button class="addn" id="addn">${PEN}Add my note</button>`;$('addn').onclick=()=>{open=true;paint();ta.focus()};return}
+    box.innerHTML=`<h2>${PEN.replace('<svg','<svg width="14" height="14"')}My note</h2><div class="card mbox"><textarea id="mta" maxlength="${MAX}" placeholder="Write anything you want to remember about this chapter. Only you can see it." aria-label="My note on ${E(c.title)}"></textarea><div class="mfoot"><span class="sv" id="msv"></span><span class="cnt" id="mcnt"></span></div></div>`+
+      (mine.get(id)?`<button class="mdel" id="mdel">Delete my note</button>`:'');
+    ta=$('mta');ta.value=mine.get(id);grow();count();
+    ta.addEventListener('input',()=>{edited=true;grow();count();clearTimeout(deb);deb=setTimeout(save,1000)});
+    ta.addEventListener('focus',()=>document.body.classList.add('typing'));
+    ta.addEventListener('blur',()=>{document.body.classList.remove('typing');save();if(edited&&ta.value.trim()){App.haptic('ok');UI.toast('Note saved')}edited=false;if(!ta.value.trim()&&!mine.get(id)){open=false;paint()}});
+    const d=$('mdel');if(d)d.onclick=del;
+  }
+  function grow(){if(!ta)return;ta.style.height='auto';ta.style.height=Math.max(140,ta.scrollHeight)+'px'}
+  function count(){if(!ta)return;const n=ta.value.length,el=$('mcnt');el.textContent=`${n.toLocaleString()} / ${MAX.toLocaleString()}`;el.className='cnt'+(n>=MAX?' full':n>=MAX*.9?' near':'');
+    const sv=$('msv');if(sv)sv.textContent=ta.value===mine.get(id)?(ta.value?statusText():''):'Not saved yet'}
+  function save(){clearTimeout(deb);deb=null;if(!ta||!document.body.contains(ta))return;const had=!!mine.get(id);
+    if(ta.value!==mine.get(id)&&!(ta.value.trim()===''&&!had)){mine.set(id,ta.value)}count();
+    const d=$('mdel');if(!!mine.get(id)!==!!d){const f=document.activeElement===ta;paint();if(f){ta.focus();ta.setSelectionRange(ta.value.length,ta.value.length)}}}
+  async function del(){
+    const ok=await Confirm.ask({title:'Delete your note?',text:`Your note on “${c.title}” will be deleted from ${where}.`,ok:'Delete note'});
+    if(!ok)return;clearTimeout(deb);deb=null;mine.del(id);App.haptic('light');open=false;paint();UI.toast('Note deleted')}
+  noteUI={save,sync(){if(!ta||!document.body.contains(ta)){if(noteUI&&box.isConnected){open=open||!!mine.get(id);paint()}return}
+    /* newer text from another device: only replace when not typing here */
+    if(document.activeElement!==ta&&ta.value!==mine.get(id)&&!deb){ta.value=mine.get(id);grow()}count()}};
+  paint();
+}
+fetch(S.data,{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{data=d;render()})
+  .catch(()=>{$('v').innerHTML=backTo(home,'Home')+'<p class="loading">The notes could not load. Close and reopen the app to try again.</p>';wireBack(home)});
+</script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+/* Shared colours. Inside Telegram the --tg-theme-* values (set by telegram-web-app.js) win,
+   so the app matches each user's Telegram theme. Book colours stay fixed. */
+:root{color-scheme:light dark;
+--bg:var(--tg-theme-secondary-bg-color,light-dark(#fff3e6,#120c1c));
+--card:var(--tg-theme-section-bg-color,var(--tg-theme-bg-color,light-dark(#ffffff,#221a33)));
+--ink:var(--tg-theme-text-color,light-dark(#1b1426,#f6f0ff));
+--soft:var(--tg-theme-hint-color,light-dark(#6d6378,#b9adc9));
+--line:color-mix(in srgb,var(--ink) 13%,var(--card));
+--bg2:color-mix(in srgb,var(--bg) 86%,#ff7a1a);
+--ok:#14b86a;--bad:#ff4d5e;--gc:#ff7a1a;--ym:#e2367a;--ksp:#3b6cff;--acc:var(--gc);
+--pv-nc:#e8590c;--pv-sr:#0e9f8e;--pv-kv:#3b6cff;--pv-sm:#c2255c;
+--pc-sc:#e8590c;--pc-r2:#0e9f8e;--pc-kp:#3b6cff;--pc-pb:#c2255c;
+--pn-au:#7048e8;--pn-r3:#0e9f8e;--pn-pi:#e67700;--pn-ks:#3b6cff;--pn-gs:#c2255c;
+--st:max(env(safe-area-inset-top,0px),calc(var(--tg-safe-area-inset-top,0px) + var(--tg-content-safe-area-inset-top,0px) + var(--tgx-pad,0px)));
+--sb:max(env(safe-area-inset-bottom,0px),calc(var(--tg-safe-area-inset-bottom,0px) + var(--tg-content-safe-area-inset-bottom,0px)));
+--sl:max(env(safe-area-inset-left,0px),var(--tg-safe-area-inset-left,0px));
+--sr:max(env(safe-area-inset-right,0px),var(--tg-safe-area-inset-right,0px))}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}

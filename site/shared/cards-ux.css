@@ -1,0 +1,34 @@
+/* Flashcard screen upgrades, shared by all four exams (loaded after each page's own styles; original colours kept).
+   Bigger reading type, a clear position bar, and thumb buttons where the main choice is the widest. */
+.prog{height:auto;background:none;overflow:visible;display:flex;align-items:center;gap:10px;margin:0 2px 12px}
+.prog .pb{flex:1;height:6px;border-radius:6px;background:var(--line);overflow:hidden}
+.prog .pb i{display:block;height:100%;border-radius:6px;transition:width .3s cubic-bezier(.2,.7,.3,1)}
+.prog .pt{font:700 13px/1 Outfit,sans-serif;color:var(--soft);font-variant-numeric:tabular-nums;white-space:nowrap}
+.stage{height:calc(100% - 30px)!important}
+.q{font-size:clamp(22px,6vw,28px);line-height:1.32}
+.mid .q{font-size:clamp(24px,6.8vw,31px)}
+.row p{font-size:19px;line-height:1.45}
+ol li{font-size:18px;line-height:1.45}
+.band b{font-size:15.5px}
+.hint{font-size:14.5px}
+/* thumb buttons: wide main button, small side arrows; after the flip, Again and Got it are the two big targets */
+.acts{grid-template-columns:62px 1fr 62px}
+.acts[data-m=grade]{grid-template-columns:1fr 62px 1fr}
+.acts[data-m=sum]{grid-template-columns:1fr 1.3fr 1fr}
+.btn{height:60px;border-radius:18px;font-size:17px}
+.btn svg{width:22px;height:22px}
+.btn.sm{padding:0;color:var(--soft)}
+.btn.bad{background:color-mix(in srgb,var(--bad) 10%,var(--card))}
+.btn.good{box-shadow:0 8px 18px -10px color-mix(in srgb,var(--ok) 80%,transparent)}
+.btn{transition:transform .12s}
+@media(max-height:640px){.btn{height:52px}}
+/* first-time swipe tip, shown once on the answer side */
+.coach{position:absolute;left:50%;bottom:72px;z-index:6;transform:translateX(-50%);display:flex;align-items:center;gap:10px;padding:10px 16px;border-radius:999px;background:var(--ink);color:var(--bg);font:700 15px/1.2 Outfit,sans-serif;white-space:nowrap;box-shadow:0 12px 30px -12px rgba(20,5,30,.6);animation:coachin .3s cubic-bezier(.2,.7,.3,1);pointer-events:none}
+.coach .l{color:var(--bad)}.coach .r{color:var(--ok)}
+.coach .hand{display:inline-block;animation:sway 1.6s ease-in-out infinite}
+.coach .hand svg{width:22px;height:22px;display:block}
+@keyframes coachin{from{opacity:0;transform:translate(-50%,8px)}}
+@keyframes sway{0%,100%{transform:translateX(-7px)}50%{transform:translateX(7px)}}
+.card.nudge{animation:nudge 1.3s ease-in-out .35s 1}
+@keyframes nudge{20%{transform:translateX(26px) rotate(1.2deg)}50%{transform:translateX(-26px) rotate(-1.2deg)}75%{transform:none}}
+@media(prefers-reduced-motion:reduce){.coach,.coach .hand,.card.nudge{animation:none}.prog .pb i{transition:none}}

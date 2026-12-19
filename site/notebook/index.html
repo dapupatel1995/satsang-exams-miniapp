@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en" data-pg="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>My Notebook · Satsang Exams Study</title>
+<meta name="claude:search" content="My Notebook page of a Satsang exams study app: every personal note the reader wrote on a chapter, grouped by book, and the flashcards they saved, with tap-to-show answers.">
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<link rel="stylesheet" href="../shared/theme.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;800&family=Mukta:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+[hidden]{display:none!important}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;min-height:100%}
+body{background:radial-gradient(120% 60% at 50% 0%,var(--bg2),var(--bg) 70%) fixed;background-color:var(--bg);color:var(--ink);font:17px/1.5 Mukta,system-ui,sans-serif}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:inherit}
+.wrap{max-width:560px;margin:0 auto;padding:max(18px,calc(var(--st) + 10px)) max(16px,var(--sr)) max(24px,var(--sb)) max(16px,var(--sl))}
+h1{font:800 24px/1.2 Outfit,sans-serif;letter-spacing:-.02em;margin:4px 0 6px}
+.sub{color:var(--soft);margin:0 0 6px;font-size:15px;line-height:1.4}
+h2{font:800 12px Outfit,sans-serif;color:var(--soft);margin:24px 4px 8px;text-transform:uppercase;letter-spacing:.06em;display:flex;justify-content:space-between;align-items:baseline}
+h2 span{text-transform:none;letter-spacing:0;font:600 13px Mukta,sans-serif}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:0 10px 24px -20px rgba(40,10,60,.45)}
+.back{display:inline-flex;align-items:center;gap:4px;background:none;border:0;padding:6px 0;color:var(--soft);font-weight:700;text-decoration:none}
+.back svg{width:18px;height:18px}
+.go{margin-left:auto;color:var(--soft);flex:none}
+.go svg{width:18px;height:18px;display:block}
+.loading{color:var(--soft);text-align:center;padding:30vh 0 0}
+.bkh{display:flex;align-items:center;gap:8px;font-weight:700;font-size:14px;margin:14px 4px 6px}
+.bkh i{width:10px;height:10px;border-radius:3px;flex:none}
+.bkh small{color:var(--soft);font-weight:400;margin-left:auto}
+.list{overflow:hidden}
+.it{display:flex;align-items:flex-start;gap:10px;padding:11px 14px;text-decoration:none;color:inherit;border-top:1px solid var(--line);width:100%;text-align:left;background:none;border-left:0;border-right:0;border-bottom:0}
+.it:first-child{border-top:0}
+.it:active{background:var(--line)}
+.it b{font-weight:700;font-size:15px;line-height:1.3;display:block}
+.it .pv{color:var(--soft);font-size:14px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;white-space:pre-line;margin-top:2px}
+.it .go{margin-top:2px}
+.num{min-width:30px;height:24px;border-radius:8px;flex:none;display:grid;place-items:center;font:800 12px Outfit,sans-serif;color:#fff;padding:0 6px;margin-top:1px}
+.cq{font-size:15px;line-height:1.4;font-weight:600}
+.cq small{display:block;color:var(--soft);font-weight:400;font-size:12px;margin-bottom:1px}
+.ca{display:none;margin-top:6px;font-size:14px;line-height:1.5;color:var(--ink);white-space:pre-line;font-weight:400}
+.ca ul{margin:2px 0 0;padding-left:18px}
+.it.open .ca{display:block}
+.it .tip{color:var(--soft);font-size:12px;display:block;margin-top:2px}
+.it.open .tip{display:none}
+.more{display:block;width:100%;background:none;border:0;border-top:1px solid var(--line);padding:10px;color:var(--soft);font-weight:700;font-size:14px}
+.empty{padding:14px 16px;color:var(--soft);font-size:15px;line-height:1.5}
+.empty a{color:var(--acc);font-weight:700}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;border-radius:14px;border:1.5px solid var(--line);background:var(--card);font-weight:700;font-size:15px;text-decoration:none;color:inherit;padding:8px 14px;margin-bottom:8px}
+.btn .dot{width:10px;height:10px;border-radius:50%;background:var(--bad)}
+.note{font-size:13px;color:var(--soft);margin:26px 4px 0;line-height:1.45;text-align:center}
+</style>
+<link rel="stylesheet" href="../shared/polish.css">
+</head>
+<body>
+<main class="wrap" id="v"><div class="skel" aria-busy="true" aria-label="Loading"><span class="sk" style="height:18px;width:30%"></span><span class="sk" style="height:30px;width:70%;margin-bottom:16px"></span><span class="sk" style="height:72px;border-radius:20px"></span><span class="sk" style="height:72px;border-radius:20px"></span><span class="sk" style="height:72px;border-radius:20px"></span></div></main>
+<script src="../shared/tg.js"></script>
+<script src="../shared/store.js"></script>
+<script src="../shared/prefs.js"></script>
+<script src="../shared/polish.js"></script>
+<script src="../shared/names.js"></script>
+<script src="../shared/mynotes.js"></script>
+<script src="../shared/tabs.js"></script>
+<script>
+/* ===== My Notebook for each exam: edit here =====
+   notes: that exam's Revision Notes (data file + where the user's own notes are kept, see shared/mynotes.js).
+          Leave it out for an exam that has no Revision Notes yet.
+   cards: that exam's flashcards (page, data, progress namespace). Saved cards are read from it, never changed.
+   books: [code, name, colour variable], same as EXAMS in ../index.html. */
+const SETS={
+  prarambha:{exam:'Satsang Prarambha',
+    notes:{href:'../notes/?x=prarambha',data:'../notes/prarambha.json',mine:'mnpr'},
+    cards:{href:'../flashcards/',data:'../flashcards/cards.json',store:'fc'},
+    books:[['gc','Ghanshyam Charitra','gc'],['ym','Yogiji Maharaj','ym'],['ksp','Kishore Satsang Prarambha','ksp']]},
+  pravesh:{exam:'Satsang Pravesh',
+    notes:{href:'../notes/?x=pravesh',data:'../notes/pravesh.json',mine:'mnpv'},
+    cards:{href:'../pravesh/',data:'../pravesh/cards.json',store:'pv'},
+    books:[['nc','Nilkanth Charitra','pv-nc'],['sr','Satsang Reader 1','pv-sr'],['kv','Kishore Satsang Pravesh','pv-kv'],['sm','Shastriji Maharaj','pv-sm']]},
+  parichay:{exam:'Satsang Parichay',
+    notes:{href:'../notes/?x=parichay',data:'../notes/parichay.json',mine:'mnpc'},
+    cards:{href:'../parichay/',data:'../parichay/cards.json',store:'pc'},
+    books:[['sc','Sahajanand Charitra','pc-sc'],['r2','Satsang Reader 2','pc-r2'],['kp','Kishore Satsang Parichay','pc-kp'],['pb','Pragji Bhakta','pc-pb']]},
+  pravin:{exam:'Satsang Pravin',
+    notes:{href:'../notes/?x=pravin',data:'../notes/pravin.json',mine:'mnpn'},
+    cards:{href:'../pravin/',data:'../pravin/cards.json',store:'pn'},
+    books:[['au','Akshar-Purushottam Upasana','pn-au'],['r3','Satsang Reader 3','pn-r3'],['pi','Portrait of Inspiration','pn-pi'],['ks','Kishore Satsang Pravin','pn-ks'],['gs','Gunatitanand Swami','pn-gs']]},
+};
+/* ================================================= */
+const NOTES=(window.NAMES&&NAMES.notes)||'Revision Notes';
+const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const ARROW='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M9 5l7 7-7 7"/></svg>';
+const BACK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg>';
+const xid=new URLSearchParams(location.search).get('x')||'prarambha',S=SETS[xid]||SETS.prarambha;
+document.documentElement.style.setProperty('--acc',`var(--${S.books[0][2]})`);
+const mine=S.notes?MyNotes.open(S.notes.mine):null,db=Store.open(S.cards.store);
+let notesData=null,cards=null,showAll={},err=false;const opened=new Set();
+const home=()=>{Prefs.flush();location.href='../'};
+const tgBack=App.back(home);
+Tabs.mount({active:'notebook',base:'../',x:xid,leave:h=>{Prefs.flush();location.href=h}});
+
+/* question and answer text of a saved card, for every card type */
+const KIND={quote:'Who said it?',fact:'One-sentence answer',error:'Fix the wrong words',points:'Five main points',mcq:'Tick all correct',reason:'Give reasons',seq:'Story order',fill:'Fill in the blanks',verse:'Verse',vat:'Swamini Vat'};
+function front(c){return c.t==='error'?c.wrong:c.t==='verse'?(c.title||c.start):c.t==='vat'?'‘'+c.start+'’':(c.q||c.title||'')}
+function back(c){
+  const ul=a=>`<ul>${a.map(x=>`<li>${E(x)}</li>`).join('')}</ul>`;
+  switch(c.t){
+  case'quote':return`<b>${E(c.who)}</b> to ${E(c.to)}. ${E(c.when)}`;
+  case'error':return E(c.right);
+  case'points':return ul(c.p||[]);
+  case'mcq':return'Correct: '+ul((c.o||[]).filter(o=>o[1]).map(o=>o[0]));
+  case'seq':return ul((c.s||[]).slice(0,c.n||6));
+  case'verse':case'vat':return E(c.full)+(c.note?ul(c.note):'');
+  default:return E(c.a||'')}
+}
+
+function render(){
+  const bookOf=b=>S.books.find(x=>x[0]===b);
+  let h=(tgBack?'':`<a class="back" href="#" id="bk">${BACK}Home</a>`)+`<h1>My Notebook</h1><p class="sub">${E(S.exam)} · your own notes and the cards you saved</p>`;
+  /* --- my notes --- */
+  if(S.notes){
+    const all=mine.all(),n=Object.keys(all).length;
+    h+=`<h2>My notes${n?`<span>${n}</span>`:''}</h2>`;
+    if(!notesData&&!err)h+=`<span class="sk" style="height:64px;border-radius:20px"></span>`;
+    else if(!n)h+=`<div class="card empty">No notes yet. Open any chapter in <a href="${S.notes.href}">${E(NOTES)}</a> and tap “Add my note” at the bottom.</div>`;
+    else{
+      const books=notesData?notesData.books:S.books.map(b=>({b:b[0],name:b[1],color:b[2],chapters:[]}));
+      for(const bk of books){
+        const items=Object.keys(all).filter(id=>id.split('.')[0]===bk.b).map(id=>+id.split('.')[1]).sort((a,b)=>a-b);
+        if(!items.length)continue;
+        h+=`<div class="bkh"><i style="background:var(--${bk.color})"></i>${E(bk.name)}<small>${items.length}</small></div><div class="card list">`+
+          items.map(cn=>{const ch=bk.chapters.find(c=>c.n===cn);
+            return`<a class="it" href="${S.notes.href}&from=nb#${bk.b}-${cn}"><span class="num" style="background:var(--${bk.color})">${cn||'i'}</span><span style="flex:1"><b>${E(ch?ch.title:cn?'Chapter '+cn:'Introduction')}</b><span class="pv">${E(all[bk.b+'.'+cn])}</span></span><span class="go">${ARROW}</span></a>`}).join('')+`</div>`;
+      }
+    }
+  }
+  /* --- saved cards (the bookmark on a flashcard; read from the flashcard progress, never changed) --- */
+  const o=db.all(),saved=cards?cards.filter(c=>Array.isArray(o[c.id])&&(o[c.id][6]&2)):[];
+  h+=`<h2>Saved cards${saved.length?`<span>${saved.length}</span>`:''}</h2>`;
+  if(!cards&&!err)h+=`<span class="sk" style="height:64px;border-radius:20px"></span>`;
+  else if(!cards)h+=`<div class="card empty">Saved cards could not load. Close and reopen the app to try again.</div>`;
+  else if(!saved.length)h+=`<div class="card empty">No saved cards yet. In the flashcards, tap the bookmark in the colored strip at the top of a card to keep it here.</div>`;
+  else{
+    h+=`<a class="btn" href="${S.cards.href}?s=review"><span class="dot"></span>Practice saved and missed cards</a>`;
+    for(const b of S.books){
+      const list=saved.filter(c=>c.b===b[0]);if(!list.length)continue;
+      const cap=showAll[b[0]]?list.length:20;
+      h+=`<div class="bkh"><i style="background:var(--${b[2]})"></i>${E(b[1])}<small>${list.length}</small></div><div class="card list">`+
+        list.slice(0,cap).map(c=>`<button class="it${opened.has(c.id)?' open':''}" data-c="${E(c.id)}"><span class="num" style="background:var(--${b[2]})">${c.c?E(c.c):'i'}</span><span style="flex:1" class="cq"><small>${E(KIND[c.t]||'')}</small>${E(front(c))}<span class="tip">Tap to show the answer</span><span class="ca">${back(c)}</span></span></button>`).join('')+
+        (list.length>cap?`<button class="more" data-more="${b[0]}">Show all ${list.length}</button>`:'')+`</div>`;
+    }
+  }
+  h+=`<p class="note">${mine&&mine.cloud||db.cloud?'Your notes and saved cards are kept on your Telegram account and follow you to any device.':'Web version: your notes and saved cards stay in this browser. Open in Telegram to keep them on your account.'}</p>`;
+  const y=window.scrollY;$('v').innerHTML=h;window.scrollTo(0,y);
+  const bk=$('bk');if(bk)bk.onclick=e=>{e.preventDefault();home()};
+}
+document.addEventListener('click',e=>{
+  const m=e.target.closest('[data-more]');if(m){showAll[m.dataset.more]=1;render();return}
+  const c=e.target.closest('[data-c]');if(c){const on=c.classList.toggle('open');on?opened.add(c.dataset.c):opened.delete(c.dataset.c);App.haptic('light')}});
+
+if(mine){mine.onChange(render);mine.ready.then(render)}
+db.onChange(render);db.ready.then(render);
+Promise.all([
+  S.notes?fetch(S.notes.data,{cache:'no-cache'}).then(r=>r.json()).then(d=>{notesData=d}).catch(()=>{}):null,
+  fetch(S.cards.data,{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{cards=d}).catch(()=>{})
+]).then(()=>{err=true;render()});
+render();
+</script>
+</body>
+</html>

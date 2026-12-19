@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Read Textbook · Satsang Exams Study</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<link rel="stylesheet" href="../shared/theme.css">
+<link rel="stylesheet" href="books.css">
+</head>
+<body><main class="wrap reader">
+<a class="back" id="back" href="./">‹ Exam Textbooks</a>
+<h1 id="title">Textbook</h1>
+<p id="status" class="status" role="status" aria-live="polite">Opening textbook…</p>
+<div class="toolbar" id="controls" hidden>
+<button id="prev" aria-label="Previous page">‹</button>
+<label for="page">Page</label><input id="page" type="number" min="1" value="1" inputmode="numeric">
+<span id="total"></span>
+<button id="next" aria-label="Next page">›</button>
+<button id="minus" aria-label="Zoom out">−</button>
+<button id="plus" aria-label="Zoom in">+</button>
+<button id="mark" aria-pressed="false">Bookmark</button>
+<label for="marks">Bookmarks</label><select id="marks"><option value="">Go to page…</option></select>
+</div>
+<div id="pageArea" hidden><canvas id="canvas" aria-label="Textbook page"></canvas></div>
+<p id="storage"></p>
+</main>
+<script src="../shared/tg.js"></script>
+<script src="../shared/store.js"></script>
+<script type="module">
+import('./reader.mjs').catch(() => {
+  document.getElementById('status').textContent =
+    'Textbook files could not load. Refresh the page or return to Study.';
+});
+</script>
+</body></html>

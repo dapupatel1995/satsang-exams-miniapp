@@ -1,0 +1,3305 @@
+{
+ "exam": "pravesh",
+ "books": [
+  {
+   "b": "nc",
+   "name": "Nilkanth Charitra",
+   "color": "pv-nc",
+   "sub": "56 chapters · Paper 1 · 33 marks",
+   "intro": [
+    "For dialogue, give speaker, listener and the occasion. Use location markers to learn the route and keep meetings, diksha and succession in chronological order.",
+    "Use the chapter references to practice the listed question types. Some pre-tests also include Shaurya Geet completion or a magazine-based essay. Chapter and page labels follow the supplied August 2026 textbook PDFs. Some question and solution papers use other editions with different page numbers. V.S. means Vikram Samvat."
+   ],
+   "chapters": [
+    {
+     "n": 1,
+     "title": "Across the River Saryu",
+     "page": "1",
+     "must": "The journey begins at age eleven",
+     "summary": [
+      {
+       "k": "p",
+       "t": "On the morning of 29 June 1792 the Saryu was in flood. A demon hurled the young ascetic into the water, but Nilkanth reached the other bank. Carrying his kamandal and wearing his hair in jata, he went to a banyan tree and sat in meditation. His purpose was to liberate souls."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Ghanshyam (Nilkanth Varni) — the young ascetic",
+      "Kaushik — demon who pushed him in"
+     ],
+     "dates": [
+      "29 June 1792 (Ashadh sud 10, V.S. 1849) — crossed the Saryu and began his travels"
+     ],
+     "pre": "Jun 2026 Q5 Kaushik and the Saryu"
+    },
+    {
+     "n": 2,
+     "title": "The Attributes of a Tyagi",
+     "page": "1",
+     "must": "A tyagi is free from attachment",
+     "summary": [
+      {
+       "k": "p",
+       "t": "After his first night beneath a banyan tree, Nilkanth bathed and meditated. People from Amarpur saw his calm and brought offerings. He took little for himself and traveled north, intent on undertaking austerities for the good of others. The episode joins detachment with a clear spiritual purpose."
+      }
+     ],
+     "past": "Mar 2026 Q3 tyagi",
+     "names": [
+      "Amarpur villagers — met the newly renounced Varni",
+      "Dhruv and Kartikeya — figures to whom they compared him"
+     ],
+     "dates": [
+      "Ashadh sud 11 — first morning after renunciation"
+     ],
+     "pre": "Jun 2026 Q6 non-possession"
+    },
+    {
+     "n": 3,
+     "title": "Gives Darshan to Veniram and Revives Raghunandan",
+     "page": "3",
+     "must": "Remembrance brings darshan",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Rampratapbhai searched Chhapaiya for seven days. Veniram jumped into the well where Ghanshyam used to play, and his father Motiram followed. Ghanshyam appeared in light and lifted both out. Raghunandan died while meditating under a mango tree by Lake Narayan. Hanumanji reassured the search party about Ghanshyam’s mission. Ghanshyam then revived Raghunandan and promised darshan whenever he remembered him."
+      }
+     ],
+     "past": "Jul 2025 Q4 Raghunandan / Mar 2026 Q6 Veniram",
+     "names": [
+      "Veniram — friend who sought him",
+      "Motiram — Veniram’s father",
+      "Raghunandan — boy he revived",
+      "Hanumanji — explained Ghanshyam’s mission",
+      "Rampratapbhai — searched for him"
+     ],
+     "dates": [
+      "Soon after departure — searches, darshan and the revival"
+     ],
+     "pre": "Jan 2026 Q6 why Veniram jumped"
+    },
+    {
+     "n": 4,
+     "title": "Liberating Ascetics",
+     "page": "7",
+     "must": "The ascetics turn to Nilkanth in danger",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Nilkanth met traveling ascetics beneath a banyan tree in the forest. At night a hyena frightened them as they lay in their hammocks. Unable to find safety on their own, they prayed and focused their minds on Nilkanth. When the animal left after daybreak, he granted them liberation and continued on his way."
+      }
+     ],
+     "past": "Mar 2026 Q4 short note",
+     "names": [
+      "Traveling ascetics — received liberation through their devotion to Nilkanth"
+     ],
+     "dates": [
+      "Forest halt — night encounter with the hyena"
+     ],
+     "pre": "Jun 2025 Q3 ascetics and the hyena"
+    },
+    {
+     "n": 5,
+     "title": "On the Way to Badrinath",
+     "page": "9",
+     "must": "Haridwar to Lakshmanjhula",
+     "summary": [
+      {
+       "k": "p",
+       "t": "After nine days trekking through the forest, Nilkanth passed Bahadurpur and crossed the Ganga by boat. At Haridwar he bathed and visited the riverside Mahadev mandir during a religious fair. He then visited the place of Dhruv’s austerities, resolved to perform austerities himself and stayed ten days at Lakshmanjhula."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Dhruv — model of austerity",
+      "Lakshman — deity at the riverside mandir"
+     ],
+     "dates": [
+      "Nine-day trek — arrival at Haridwar",
+      "ten days — stay at Lakshmanjhula"
+     ]
+    },
+    {
+     "n": 6,
+     "title": "Spurns Mahantship",
+     "page": "10",
+     "must": "Shripur’s offer and the Himalayan route",
+     "summary": [
+      {
+       "k": "p",
+       "t": "At Shripur, also called Shrikshetra, Nilkanth visited the place where Uddhav had performed austerities. He stayed outside the ashram despite warnings. When a lion charged, his gaze put it into a trance and it lay at his feet. Seeing this, the mahant offered him leadership and an annual income of ₹100,000, but Varni declined and continued his pilgrimage. The route took him past the Vishwanath mandir, Triyuginarayan and the hot springs and Parvati mandir at Gauri Kund before Kedarnath."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Uddhav — had performed austerities at Shripur",
+      "Narad — associated with the founding of Shripur",
+      "local mahant — offered leadership"
+     ],
+     "dates": [
+      "Shripur — declined mahantship",
+      "Gauri Kund — bathed before Kedarnath"
+     ],
+     "pre": "Jun 2025 Q6 mahant’s reaction / Jan 2026 Q5 mahant’s instruction"
+    },
+    {
+     "n": 7,
+     "title": "Visits Badrinath and Manasarovar",
+     "page": "12",
+     "must": "Kedarnath, Badrinath and Manasarovar",
+     "summary": [
+      {
+       "k": "p",
+       "t": "After worshipping the jyotirling at Kedarnath, Nilkanth trekked nine days to Badrinath. His pilgrimage continued to Manasarovar, where he bathed and blessed the swans. The book describes the lake as the source of the Saryu. He paid homage to Mount Kailas from a distance and returned to Badrinath on Akhatrij."
+      }
+     ],
+     "past": "Mar 2026 Q1 dialogue",
+     "names": [
+      "Badri Narayan — deity at Badrinath",
+      "swans — blessed at Manasarovar"
+     ],
+     "dates": [
+      "Nine-day mountain trek to Badrinath",
+      "Akhatrij — return to Badrinath"
+     ],
+     "pre": "Jan 2026 Q1 promise of a murti"
+    },
+    {
+     "n": 8,
+     "title": "Discourse to Maharaja of Punjab",
+     "page": "14",
+     "must": "Serve God while governing",
+     "summary": [
+      {
+       "k": "p",
+       "t": "At Badrinath, Maharaja Ranjit Singh was drawn to the young ascetic and did not want him to leave. Nilkanth blessed him and told him to govern while remembering God, teaching that with spiritual knowledge the kingdom need not become a bondage. He placed his hand on the ruler’s head and granted him a glimpse of his divinity."
+      }
+     ],
+     "past": "Jul 2025 Q4 Ranjit Singh",
+     "names": [
+      "Ranjit Singh — Maharaja of Punjab who sought Nilkanth’s company"
+     ],
+     "dates": [
+      "Badrinath — discourse and blessing",
+      "brief incognito return to Ayodhya afterward"
+     ]
+    },
+    {
+     "n": 9,
+     "title": "Compassionate Nilkanth",
+     "page": "15",
+     "must": "Compassion governs even a passing thought",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Ten months after leaving home, Nilkanth reached Bansi near the Saryu. Two royal servants shot birds, and Nilkanth liberated them. In distress he briefly wished Bansi would burn, then recalled that a sadhu should be forgiving. When fire broke out, he entered the river and it went out. At the river he vowed that any future harmful words uttered in error should have no effect. The story emphasizes responsibility for what one thinks and says."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Nilkanth — placed a restraint on his own speech"
+     ],
+     "dates": [
+      "At Bansi — vow before continuing his journey"
+     ],
+     "pre": "Jun 2025 Q5 conduct of a forgiving sadhu"
+    },
+    {
+     "n": 10,
+     "title": "Nilkanth in Vanshipur",
+     "page": "16",
+     "must": "The king seeks liberation rather than a hunt",
+     "summary": [
+      {
+       "k": "p",
+       "t": "The king of Vanshipur found Nilkanth doing puja beneath a banyan tree while out hunting. Recognizing a spiritual guide, he welcomed him. Nilkanth continued his journey despite the royal family’s attachment, and the king’s riders could not find him. A voice reassured the king that he would meet Nilkanth again in Saurashtra."
+      }
+     ],
+     "past": "",
+     "names": [
+      "King of Vanshipur — sought Nilkanth as a guide",
+      "royal household — offered hospitality"
+     ],
+     "dates": [
+      "Vanshipur — reception, departure and promise of a later meeting"
+     ],
+     "pre": "Jun 2025 Q3 assurance to the king / Jun 2026 Q2 queen and princesses"
+    },
+    {
+     "n": 11,
+     "title": "Enters a Dense Forest",
+     "page": "19",
+     "must": "A forest milestone at Kala Parvat",
+     "summary": [
+      {
+       "k": "p",
+       "t": "After a month on the difficult route to Nepal, Nilkanth reached a forest so thick that light barely entered. He pressed on despite wildlife and exhaustion. When he regained consciousness near a river, he bathed and worshipped the Shaligram with water, fruits and flowers before eating prasad."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Shaligram — sacred form worshipped by Nilkanth"
+     ],
+     "dates": [
+      "29 August 1793 (Shravan vad 8, V.S. 1850) — one year and two months after leaving home"
+     ]
+    },
+    {
+     "n": 12,
+     "title": "Destruction of Ghosts and Deliverance of Yogis",
+     "page": "19",
+     "must": "The yogis are promised liberation",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Nilkanth meditated on a deerskin under a banyan tree. After midnight Hanumanji saw flames and frightening beings approaching. The ordeal passed, and the yogis who approached Nilkanth asked for bhakti and release. He advised them to continue meditating and promised deliverance when he liberated the yogis on Mount Navlakha."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Hanumanji — witnessed the forest encounter",
+      "yogis — sought liberation"
+     ],
+     "dates": [
+      "After midnight — encounter",
+      "promise tied to Mount Navlakha"
+     ]
+    },
+    {
+     "n": 13,
+     "title": "Meeting with Himalaya",
+     "page": "21",
+     "must": "The route to Pulhashram",
+     "summary": [
+      {
+       "k": "p",
+       "t": "A torrent blocked Nilkanth between Dhavalgiri and Shyamgiri. Himalaya appeared in person and addressed him, but Nilkanth stayed determined to reach Pulhashram. He went through the torrent, emerged from the cave the following morning and followed the Kali Gandki to Muktinath, about 12,500 feet above sea level."
+      }
+     ],
+     "past": "Mar 2026 Q2 Himalaya",
+     "names": [
+      "Himalaya — divinity of the mountains who met Nilkanth"
+     ],
+     "dates": [
+      "Overnight passage through the cave — onward to Muktinath"
+     ]
+    },
+    {
+     "n": 14,
+     "title": "Intense Austerities in Pulhashram",
+     "page": "22",
+     "must": "Austerity at Bharat’s site",
+     "summary": [
+      {
+       "k": "p",
+       "t": "At twelve, Nilkanth chose the place in Pulhashram where King Bharat had performed austerities. He practiced intense tapas there, and Suryanarayan appeared to him. He left for Pokhra after darshan at Muktinath. The chapter gives his purpose as inspiring aspirants on the path to liberation."
+      }
+     ],
+     "past": "",
+     "names": [
+      "King Bharat and Pulaha — earlier ascetics at Pulhashram",
+      "Suryanarayan — appeared to Varni"
+     ],
+     "dates": [
+      "14 November 1793 (Kartik sud 11, V.S. 1850) — darshan of Suryanarayan"
+     ]
+    },
+    {
+     "n": 15,
+     "title": "Mohandas Meets Nilkanth",
+     "page": "24",
+     "must": "Mohandas becomes Vrajanand Swami",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Mohandas, lost in the Himalayan foothills, was drawn to Nilkanth’s spiritual presence and traveled with him. Nilkanth broke a handsome kamandal to expose Mohandas’s attachment to it. Later Mohandas heeded Varni’s warning about poisonous fruit while four arrogant bawas ignored it. Years later Mohandas found Bhagwan Swaminarayan in Saurashtra and received saffron diksha."
+      }
+     ],
+     "past": "Mar 2026 Q4 Mohandas",
+     "names": [
+      "Mohandas — later Vrajanand Swami",
+      "bawas — ignored the warning in the fruit episode"
+     ],
+     "dates": [
+      "Himalayan encounter",
+      "later reunion during Mohandas’s Dwarka pilgrimage"
+     ],
+     "pre": "Jan 2026 Q4 Mohandas short note / Jun 2026 Q3 Mohandas and Varni",
+     "tips": [
+      "Short-note sequence: Mohandas meets Varni in the forest → Varni breaks the kamandal to correct his attachment → Mohandas heeds the warning about poisonous fruit → years later he takes diksha as Vrajanand Swami."
+     ]
+    },
+    {
+     "n": 16,
+     "title": "At the Palace of King Mahadatt",
+     "page": "26",
+     "must": "Mahadatt and Mayarani learn detachment",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Nilkanth stayed in a garden at Butolnagar, where King Mahadatt and his sister Mayarani met him. They brought him to the palace. When he left, horsemen overtook him and pleaded for him to return. Through his discourses the siblings loosened their attachment to worldly desires. Nilkanth departed after five months."
+      }
+     ],
+     "past": "Mar 2026 Q6 Mahadatt",
+     "names": [
+      "King Mahadatt and Mayarani — royal brother and sister guided by Nilkanth"
+     ],
+     "dates": [
+      "Five-month stay at Butolnagar — palace discourses"
+     ]
+    },
+    {
+     "n": 17,
+     "title": "Meeting Gopal Yogi",
+     "page": "28",
+     "must": "Ashtanga Yoga and brahmagnan",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Under an old banyan tree Nilkanth found Gopal Yogi meditating. The yogi taught him Ashtanga Yoga, which Nilkanth mastered rapidly while serving his teacher. In return Nilkanth imparted brahmagnan and gave him darshan of Narayan. Nilkanth performed the yogi’s final rites before continuing."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Gopal Yogi — taught yoga and received spiritual knowledge and liberation"
+     ],
+     "dates": [
+      "Himalayan journey — exchange of teachings, then Gopal Yogi’s final rites"
+     ],
+     "pre": "Jun 2025 Q4 Gopal Yogi short note / Jun 2026 Q5 Gopal Yogi’s mind"
+    },
+    {
+     "n": 18,
+     "title": "Blesses the King of Nepal",
+     "page": "29",
+     "must": "Release the imprisoned sadhus",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Nilkanth reached Kathmandu to visit Pashupatinath. The ill king Rana Bahadur had imprisoned ascetics who failed to cure him. When the king recovered after meeting Nilkanth, Varni asked that the imprisoned sadhus be released rather than accepting a personal reward. The king complied, and Nilkanth continued toward Tibet."
+      }
+     ],
+     "past": "Mar 2026 Q1 king’s request",
+     "names": [
+      "Rana Bahadur — king of Nepal",
+      "imprisoned sadhus — freed at Nilkanth’s request"
+     ],
+     "dates": [
+      "1796 — Kathmandu visit and release of the sadhus"
+     ]
+    },
+    {
+     "n": 19,
+     "title": "Liberates a Telangi Brahmin",
+     "page": "31",
+     "must": "Siddhavallabh learns to remember the divine form",
+     "summary": [
+      {
+       "k": "p",
+       "t": "In Sirpur, Nilkanth stayed in a garden rather than in King Siddhavallabh’s palace. The king arranged for Gopaldas to serve him. Nilkanth revived Gopaldas after jealous bawas rendered him unconscious. A Telangi Brahmin who had greedily accepted an elephant and a Kal Purush lost his former appearance. He confessed, and Nilkanth placed a hand on his head and blessed him. As he left, Nilkanth told the king to cherish his divine form in his heart."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Siddhavallabh — king of Sirpur",
+      "Gopaldas — served Nilkanth",
+      "Telangi Brahmin — recipient of his grace"
+     ],
+     "dates": [
+      "Annakut and Kartik Purnima at Sirpur — onward to Assam"
+     ],
+     "pre": "Jun 2025 Q2 elephant and Kal Purush"
+    },
+    {
+     "n": 20,
+     "title": "Defeat of Pibek",
+     "page": "32",
+     "must": "Pibek turns from sorcery to devotion",
+     "summary": [
+      {
+       "k": "p",
+       "t": "At Kamakshi, jealous bawas turned to Pibek in an attempt to defeat Nilkanth. Pibek’s spiritual attack failed, and he ultimately sought refuge in Varni. Nilkanth blessed him and initiated him into the Vaishnav fold. His disciples also took the mantra and adopted the tulsi kanthi and tilak."
+      }
+     ],
+     "past": "Mar 2026 Q2 Pibek",
+     "names": [
+      "Pibek — antagonist who repented",
+      "jealous bawas — provoked the encounter"
+     ],
+     "dates": [
+      "Kamakshi — defeat, repentance and initiation"
+     ],
+     "pre": "Jan 2026 Q3 Pibek’s grains and tree / Jun 2026 Q4 Pibek short note"
+    },
+    {
+     "n": 21,
+     "title": "Uplift of 900,000 Yogis",
+     "page": "35",
+     "must": "Nine hundred thousand yogis receive liberation",
+     "summary": [
+      {
+       "k": "p",
+       "t": "At Mount Navlakha, a vast company of siddha yogis had spent years practicing austerities. Nilkanth granted them the liberation they sought and fulfilled his earlier promise. The journey afterward took him through places associated with Chaitanya Mahaprabhu, then to Gangasagar for Makar Sankranti and on by boat to Kapil Ashram."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Siddha yogis — recipients of liberation",
+      "Chaitanya Mahaprabhu — associated with Navdweep"
+     ],
+     "dates": [
+      "Mount Navlakha — deliverance",
+      "Makar Sankranti — three days at Gangasagar"
+     ],
+     "pre": "Jan 2026 Q6 the 900,000 yogis"
+    },
+    {
+     "n": 22,
+     "title": "Religious Preaching",
+     "page": "38",
+     "must": "From Kapil Ashram to a code of conduct",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Kapil Muni received Nilkanth at his hermitage. Along the route, bawas failed to recognize Nilkanth and he took lodging at a Bania’s house. They eventually apologized, brought him back to their mandir and asked him to stay. He forgave them and spent two more days teaching moral conduct before leaving."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Kapil Muni — Sankhya teacher who welcomed him",
+      "Bania — offered a place to stay",
+      "bawas — received instruction"
+     ],
+     "dates": [
+      "Kapil Ashram and later mandir stay — preaching and forgiveness"
+     ],
+     "pre": "Jun 2025 Q6 bawas’ apology"
+    },
+    {
+     "n": 23,
+     "title": "Nilkanth at the House of Jairamdas",
+     "page": "39",
+     "must": "Hospitality leads to darshan",
+     "summary": [
+      {
+       "k": "p",
+       "t": "A mandir head gave Nilkanth shelter on his journey. A Brahmin and his wife then invited him to their house and fed him, offering their son Jairamdas in service. Nilkanth accepted their hospitality for several days and showed the household his divine form."
+      }
+     ],
+     "past": "Mar 2026 Q2 Jairamdas",
+     "names": [
+      "Jairamdas — began serving Varni",
+      "Jairamdas’s parents — hosted and fed him"
+     ],
+     "dates": [
+      "Village overnight halt — stay and darshan at Jairamdas’s home"
+     ],
+     "pre": "Jan 2026 Q3 Jairamdas’s family"
+    },
+    {
+     "n": 24,
+     "title": "Liberation of a Bear",
+     "page": "40",
+     "must": "The bear is Jambuvan",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Jairamdas and Krishna Tamboli brought lotus fruits to Nilkanth and told him where they found them. At the lake, the encounter with a bear became a moment of darshan: Nilkanth blessed and liberated Jambuvan. Jairam and Tamboli told their families what happened, and people came from nearby villages to see Varni."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Jairamdas and Krishna Tamboli — witnessed the episode",
+      "Jambuvan — bear whom Nilkanth liberated"
+     ],
+     "dates": [
+      "Lake outing — encounter with the bear and spread of the news"
+     ],
+     "pre": "Jun 2025 Q5 what Varni taught Jairamdas / Jan 2026 Q2 blessing to the bear"
+    },
+    {
+     "n": 25,
+     "title": "Nilkanth Leaves Jairam’s House",
+     "page": "43",
+     "must": "Departure before dawn",
+     "summary": [
+      {
+       "k": "p",
+       "t": "After fulfilling his purpose with Jairamdas, the family and the bear, Nilkanth took his kamandal while the household slept. The door opened and he left quietly. Jairam’s mother discovered his absence, gave her son food and money and sent him after Nilkanth to beg him to return."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Jairamdas — went in search",
+      "his mother — sent him to bring Nilkanth back"
+     ],
+     "dates": [
+      "Before dawn — departure",
+      "morning — search begins"
+     ],
+     "pre": "Jun 2025 Q2 departure before dawn / Jan 2026 Q3 search for Varni"
+    },
+    {
+     "n": 26,
+     "title": "Jairam’s Reunion with Nilkanth",
+     "page": "44",
+     "must": "Reunion after twenty days",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Jairamdas caught up with Nilkanth on the road to Jagannathpuri and asked him to return. Nilkanth invited him to travel instead. Though reluctant to leave his family, Jairam agreed. They crossed difficult terrain, visited Mahadev at Bhubaneshwar and continued toward Janakpur near Jagannathpuri."
+      }
+     ],
+     "past": "Mar 2026 Q1 reunion",
+     "names": [
+      "Jairamdas — found Nilkanth and joined the pilgrimage"
+     ],
+     "dates": [
+      "Twenty days of searching — reunion",
+      "three days later — arrival near Jagannathpuri after Bhubaneshwar"
+     ],
+     "pre": "Jun 2026 Q3 reunion on the road"
+    },
+    {
+     "n": 27,
+     "title": "Nilkanth in Jagannathpuri",
+     "page": "45",
+     "must": "Ten months at Jagannathpuri",
+     "summary": [
+      {
+       "k": "p",
+       "t": "From Lake Indradyumna, Nilkanth visited the Jagannath mandir for daily darshan. His stay exposed both sincere devotion and deception. Later, while the king’s men sought him, the king found him absorbed in meditation and invited him to the palace. Nilkanth refused the invitation, blessed him and departed after ten months."
+      }
+     ],
+     "past": "Mar 2026 Q5 spinach",
+     "names": [
+      "Jagannathji — deity worshipped at Puri",
+      "king — sought darshan and invited Varni"
+     ],
+     "dates": [
+      "Ten-month stay near Janakpur and Jagannathpuri"
+     ],
+     "pre": "Jun 2026 Q2 daily routine at Puri"
+    },
+    {
+     "n": 28,
+     "title": "Destruction of Asuras in Manaspur",
+     "page": "47",
+     "must": "Manaspur and the farewell to Jairam",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Nilkanth stayed in King Satradharma’s garden, where a gardener offered garlands and food. The king came after hearing about him. After the conflict with the asuras, Nilkanth sent Jairamdas back to his family, advising him to remember him in sorrow and to come to Kathiawad if he later wished to become a sadhu."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Satradharma — king of Manaspur",
+      "gardener — served Nilkanth",
+      "Jairamdas — sent home with guidance"
+     ],
+     "dates": [
+      "Manaspur — darshan and farewell",
+      "onward toward Venkatadri"
+     ],
+     "pre": "Jun 2025 Q5 King Satradharma / Jan 2026 Q6 Satradharma and the Shaligram / Jun 2026 Q1 Shaligram worship"
+    },
+    {
+     "n": 29,
+     "title": "Liberation of Rata Bashiya",
+     "page": "49",
+     "must": "The demon is reborn as Rata",
+     "summary": [
+      {
+       "k": "p",
+       "t": "In a dark forest Nilkanth came upon a demon lying across a narrow path. The encounter ended with the demon asking to be uplifted and receiving Varni’s blessing. He was later born into the Bashiya family at Jetpur in Sorath as Rata. As Rata Bashiya he served Bhagwan Swaminarayan and told others about his earlier life."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Rata Bashiya — later birth of the demon, became a devotee"
+     ],
+     "dates": [
+      "Forest encounter — promise of uplift",
+      "later life in Jetpur, Sorath"
+     ]
+    },
+    {
+     "n": 30,
+     "title": "Ungrateful Sevakram",
+     "page": "52",
+     "must": "Sevakram receives service but shows ingratitude",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Nilkanth met Sevakram, a learned reciter of the Bhagvat, on the road to Kanchipuram. When Sevakram fell ill, Nilkanth cared for him even though he hoarded his gold and made no provision for Nilkanth. He remained selfish after recovering. Varni finally parted from him. The chapter contrasts knowledge of scripture with gratitude and practical conduct."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Sevakram — Sanskrit scholar whose conduct showed ingratitude"
+     ],
+     "dates": [
+      "South Indian journey — illness, service and separation"
+     ]
+    },
+    {
+     "n": 31,
+     "title": "Bhagwandas Has Darshan of Sacred Footmarks",
+     "page": "54",
+     "must": "Sacred footmarks confirm Bhagwandas’s faith",
+     "summary": [
+      {
+       "k": "p",
+       "t": "On the way to Devipattan, Nilkanth rested by a river. Bhagwandas Bhavsar’s mother had long asked her son to search for God. Their meeting with Varni culminated in darshan of the sacred marks on his feet. Nilkanth then continued to southern pilgrim sites, including Darbhashayan and the Meenakshi mandir."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Bhagwandas Bhavsar — saw the footmarks",
+      "his mother — devoted to Krishna and encouraged his search"
+     ],
+     "dates": [
+      "Riverside halt before Devipattan — darshan of the footmarks"
+     ],
+     "pre": "Jun 2025 Q5 Bhagwandas’s meal / Jan 2026 Q5 Ram and Vibhishan"
+    },
+    {
+     "n": 32,
+     "title": "Nilkanth Accepts Food",
+     "page": "59",
+     "must": "Offer food to the Shaligram first",
+     "summary": [
+      {
+       "k": "p",
+       "t": "After four days without food or water on the way to Bhootpuri, Nilkanth fainted on the fifth day. On recovering he reached a well, tied a vine to his gourd and drew water. A couple dressed as renunciants offered salt and sathvo. He presented the food to the Shaligram before eating and went on to Bhootpuri and Totadri."
+      }
+     ],
+     "past": "Mar 2026 Q4 short note",
+     "names": [
+      "Renunciant couple — brought food",
+      "Shaligram — received Nilkanth’s first offering"
+     ],
+     "dates": [
+      "Fifth day — exhaustion, water and food offering"
+     ]
+    },
+    {
+     "n": 33,
+     "title": "Nilkanth in Totadri",
+     "page": "60",
+     "must": "Totadri and Kanyakumari",
+     "summary": [
+      {
+       "k": "p",
+       "t": "At Ramanujacharya’s seat in Totadri, Nilkanth listened to the teachings under Jeer Swami and grasped their main principles. He was later removed from the monastery, stayed outside for the night and left for Kanyakumari. After bathing where the waters meet, he turned north and visited Lambe Narayan and Chote Narayan."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Ramanujacharya — founder associated with the seat",
+      "Jeer Swami — successor at Totadri"
+     ],
+     "dates": [
+      "Totadri stay — study and departure",
+      "Kanyakumari — northward turn"
+     ],
+     "pre": "Jun 2025 Q1 rebuke at Totadri / Jan 2026 Q3 Ramanujacharya’s seat / Jun 2026 Q4 Totadri short note"
+    },
+    {
+     "n": 34,
+     "title": "Northwards from Kanyakumari",
+     "page": "61",
+     "must": "From Padmanabh toward Gujarat",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Nilkanth crossed the Krutamala and saw Padmanabh reclining on Shesh at Trivendram. The northward route included Janardan and inland sites. He stayed five days at Malegaon, passed through Dandakaranya, bathed in the Godavari at Nasik and visited Tryambakeshwar before heading for Gujarat."
+      }
+     ],
+     "past": "Jul 2026 Q4 northward route",
+     "names": [
+      "Padmanabh — Vishnu form at Trivendram",
+      "Tryambakeshwar — Mahadev shrine visited near Nasik"
+     ],
+     "dates": [
+      "Mid-1798 (V.S. 1855) — northward travels",
+      "five days at Malegaon"
+     ]
+    },
+    {
+     "n": 35,
+     "title": "Nilkanth in Gujarat",
+     "page": "63",
+     "must": "The Tapi crossing and the Vartal murtis",
+     "summary": [
+      {
+       "k": "p",
+       "t": "At Surat, Nilkanth stayed at the Godiya Mandir and received provisions on the fourth day. He crossed the deep Tapi at Ashwinikumar Ghat despite warnings. Later he told Amichand Sheth that the Lakshmi-Narayan murtis would have a future place in Vartal, and he continued to Bochasan. Those murtis were later installed in Vartal’s central shrine."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Amichand Sheth — kept the Lakshmi-Narayan murtis",
+      "gardener’s wife — gave provisions at Surat"
+     ],
+     "dates": [
+      "Gujarat arrival — Surat and Tapi crossing",
+      "later fulfillment at Vartal"
+     ],
+     "pre": "Jan 2026 Q4 Gujarat short note / Jun 2026 Q1 promise to Amichand"
+    },
+    {
+     "n": 36,
+     "title": "Nilkanth in Bochasan",
+     "page": "66",
+     "must": "A future abode at Bochasan",
+     "summary": [
+      {
+       "k": "p",
+       "t": "At Bochasan, Nilkanth left the pond when women came to bathe and went to the Ramji mandir. Narsinhdas received him. Villagers urged him to settle, but he said a large abode would be built there for him. He left the next morning. The prediction connects the visit with Bochasan’s later mandir."
+      }
+     ],
+     "past": "Mar 2026 Q2 Bochasan",
+     "names": [
+      "Narsinhdas — priest at Ramji mandir",
+      "Kandas Patel — village chief"
+     ],
+     "dates": [
+      "Bochasan festival visit — prediction and next-morning departure"
+     ]
+    },
+    {
+     "n": 37,
+     "title": "Leather-Touched Water Is Impure",
+     "page": "67",
+     "must": "Bijal’s leather water bag",
+     "summary": [
+      {
+       "k": "p",
+       "t": "At Gorad, Nilkanth saw Bijal operating a leather kosh pulled by bullocks and felt compassion for the wounded animals. He treated the water drawn with leather as impure and taught through the encounter. Villagers later came to look for him, but a shepherd told them Varni had already gone on at extraordinary speed."
+      }
+     ],
+     "past": "Mar 2026 Q5 Bijal",
+     "names": [
+      "Bijal — operated the kosh",
+      "shepherd — reported seeing Varni depart"
+     ],
+     "dates": [
+      "Gorad — water and compassion episode at the pond"
+     ]
+    },
+    {
+     "n": 38,
+     "title": "Who Gave You the Right to Kill?",
+     "page": "69",
+     "must": "Revival teaches compassion for life",
+     "summary": [
+      {
+       "k": "p",
+       "t": "After visiting Dhanka and Lake Ramsar, Nilkanth met Lakho carrying fish he had killed during the drought. Varni challenged his right to take life, revived the fish and returned them to the water. Lakho then watched him cross the waters at Shikotar after warning him about the tide. Later at Vagad, Rana Bavaloj offered a mattress, but Nilkanth kept his discipline of sleeping on soil."
+      }
+     ],
+     "past": "Jul 2025 Q4 the right to kill",
+     "names": [
+      "Lakho — fisherman whose catch was revived",
+      "Rana Bavaloj — potter who offered bedding"
+     ],
+     "dates": [
+      "On the way to Shikotar — encounter",
+      "overnight at Vagad"
+     ],
+     "pre": "Jun 2025 Q4 compassion for living beings / Jan 2026 Q1 question to Lakho / Jun 2026 Q6 revival of Lakho’s fish",
+     "tips": [
+      "Short-note sequence: Nilkanth questions Lakho about the fish → Lakho explains the drought → Nilkanth revives the fish → Lakho recognizes his divinity → Nilkanth crosses Shikotar."
+     ]
+    },
+    {
+     "n": 39,
+     "title": "Revealing His Divinity",
+     "page": "71",
+     "must": "Many encounters reveal the same divinity",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Along Gujarat’s western coast Nilkanth sometimes disclosed his identity or foretold future events. In one encounter, a guru repeatedly called out to Ram as he turned in his sleep. Nilkanth answered each time and ultimately gave the guru darshan as Bhagwan Ramchandra. The chapter gathers such recognitions as Varni proceeds toward Lodhva."
+      }
+     ],
+     "past": "Mar 2026 Q6 Jiva Thakkar",
+     "names": [
+      "A traveling guru — saw Ramchandra in Varni"
+     ],
+     "dates": [
+      "Western Gujarat journey — divine recognitions before Lodhva"
+     ]
+    },
+    {
+     "n": 40,
+     "title": "Nilkanth at the House of Lakhu Charan",
+     "page": "74",
+     "must": "Atmanand’s disciples host Nilkanth",
+     "summary": [
+      {
+       "k": "p",
+       "t": "At Lodhva, Lakhubai, a charan devotee able to enter samadhi, welcomed Nilkanth. Vithalanand and Balanand lived in her house at their guru’s command. She described the powers and teachings of Atmanand Swami, including the belief that God was formless, before turning to Ramanand Swami’s story."
+      }
+     ],
+     "past": "Mar 2026 Q5 the two disciples / Jul 2026 Q4 Lakhubai",
+     "names": [
+      "Lakhubai (Lakhu Charan) — host and disciple of Atmanand",
+      "Vithalanand and Balanand — brahmacharis living with her"
+     ],
+     "dates": [
+      "Lodhva stay — discussion of Atmanand and formlessness"
+     ]
+    },
+    {
+     "n": 41,
+     "title": "The Story of Ramanand Swami",
+     "page": "75",
+     "must": "From Ram Sharma to Ramanand Swami",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Lakhubai recounted Ram Sharma’s birth in Ayodhya and early devotion. He sought a guru, received initiation from Atmanand Swami and came to affirm God’s divine form after receiving Ramanujacharya’s darshan. At the end of her conversation with Varni, Lakhubai asked repeatedly for a worldly boon; Nilkanth instead granted Akshardham."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Ram Sharma — Ramanand Swami’s childhood name",
+      "Ajayprasad and Sarmani — parents",
+      "Lakhubai — narrated the story"
+     ],
+     "dates": [
+      "26 August 1739 (Janmashtami, V.S. 1795) — Ram Sharma’s birth"
+     ],
+     "pre": "Jun 2026 Q5 Ram Sharma and Atmanand"
+    },
+    {
+     "n": 42,
+     "title": "Darshan to Narsinh Mehta",
+     "page": "79",
+     "must": "From Junagadh and Girnar toward Loj",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Nilkanth visited Prabhaspatan and Bhalka, bathed at Damodar Kund and climbed Girnar. Devotees, including the priest at Damodar Mandir, saw their chosen forms of God in him. The journey included darshan connected with Narsinh Mehta, then Madhada, Mangrol and Gordhanbhai’s gift of sukhdi before Loj."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Narsinh Mehta — devotee connected to the darshan episode",
+      "Jetha Mer — rewarded for celibacy",
+      "Gordhanbhai — offered sukhdi"
+     ],
+     "dates": [
+      "Girnar pilgrimage — later halts at Madhada and Mangrol"
+     ]
+    },
+    {
+     "n": 43,
+     "title": "Nilkanth in Loj",
+     "page": "82",
+     "must": "Five answers lead Nilkanth to stay in Loj",
+     "summary": [
+      {
+       "k": "p",
+       "t": "After bathing at the stepwell, Nilkanth meditated beneath a banyan tree. Sukhanand Swami saw him and brought news to the ashram. Nilkanth asked Muktanand Swami to explain jiva, ishwar, maya, Brahma and Parabrahma. Satisfied that the answers distinguished all five, he decided to stay at Ramanand Swami’s ashram after more than seven years of travel."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Muktanand Swami — answered the questions",
+      "Sukhanand Swami — approached Varni at the stepwell",
+      "Ramanand Swami — head of the ashram"
+     ],
+     "dates": [
+      "21 August 1799 (Shravan vad 6, V.S. 1856) — arrival and settlement at Loj"
+     ],
+     "pre": "Jun 2026 Q3 stepwell and Sukhanand"
+    },
+    {
+     "n": 44,
+     "title": "Significance of Nilkanth’s Travels",
+     "page": "86",
+     "must": "Seven years, one month and twenty-four days",
+     "summary": [
+      {
+       "k": "p",
+       "t": "The journeys tested hardship, detachment and compassion while bringing spiritual benefit to seekers across India. The book explains his decision to settle in Kathiawad through both the welcome at Loj and the presence of his ideal devotee, Aksharbrahma Gunatitanand Swami, born as Mulji Sharma at Bhadra."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Gunatitanand Swami (Mulji Sharma) — Aksharbrahma, whose birthplace was in Kathiawad"
+     ],
+     "dates": [
+      "29 June 1792 to 21 August 1799 — continuous pilgrimage from the Saryu to Loj"
+     ],
+     "pre": "Jun 2026 Q5 duration of travels"
+    },
+    {
+     "n": 45,
+     "title": "Darshan in Two Forms",
+     "page": "88",
+     "must": "Two forms during Janmashtami",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Two days after Nilkanth arrived, the ashram observed the Janmashtami fast and decorated for the celebration. At the festival assembly the devotees saw Nilkanth as the child Krishna where the murti belonged and simultaneously beside Muktanand Swami. The darshan lasted about half an hour and the gathering ended with panchajiri prasad."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Muktanand Swami — sat beside one form",
+      "child Krishna — form seen at the shrine"
+     ],
+     "dates": [
+      "Janmashtami at Loj — simultaneous darshan"
+     ],
+     "pre": "Jun 2025 Q4 two forms short note / Jun 2026 Q6 two forms at Janmashtami"
+    },
+    {
+     "n": 46,
+     "title": "Separate Assemblies for Men and Women",
+     "page": "89",
+     "must": "Separate assemblies at Jivraj Sheth’s compound",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Men and women attended Muktanand Swami’s evening talks together in Jivraj Sheth’s compound. Nilkanth saw a need to protect the discipline of the assemblies and introduced separate gatherings. Muktanand Swami, though senior, respectfully accepted the change, which the chapter presents as one of Varni’s early reforms."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Jivraj Sheth — owned the compound",
+      "Muktanand Swami — led talks and accepted the change"
+     ],
+     "dates": [
+      "Early Loj stay — assemblies reorganized"
+     ],
+     "pre": "Jun 2025 Q3 Jivraj Sheth’s compound / Jan 2026 Q1 separate assemblies"
+    },
+    {
+     "n": 47,
+     "title": "Plugging the Hole in the Wall",
+     "page": "90",
+     "must": "An opening in the ashram wall is sealed",
+     "summary": [
+      {
+       "k": "p",
+       "t": "The barber’s house and the ashram shared a window where the household and sadhus passed embers for cooking. Nilkanth judged the opening inconsistent with sadhu discipline and had it filled with bricks and mortar. Muktanand Swami agreed that this supported purity in the ashram."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Barber’s household — exchanged embers",
+      "Muktanand Swami — accepted the action"
+     ],
+     "dates": [
+      "Loj — window sealed during the early reforms"
+     ],
+     "pre": "Jun 2026 Q1 ashram discipline"
+    },
+    {
+     "n": 48,
+     "title": "“Cling to the Pillar”",
+     "page": "92",
+     "must": "Obedience to Ramanand’s instruction",
+     "summary": [
+      {
+       "k": "p",
+       "t": "While eager to meet Ramanand Swami, Nilkanth received a message through Mayaram Bhatt to cling to the pillar of the ashram. He obeyed literally and remained there under Muktanand Swami. The chapter also describes a visiting ascetic mistaking a ball of chillies for a sweet; Varni relieved the burning with ghee."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Mayaram Bhatt and Anandjibhai Sanghedia — carried news between Loj and Bhuj",
+      "Ramanand Swami — gave the instruction"
+     ],
+     "dates": [
+      "Loj and Bhuj — message and continued stay"
+     ],
+     "pre": "Jan 2026 Q5 collecting alms"
+    },
+    {
+     "n": 49,
+     "title": "Miracles Galore",
+     "page": "94",
+     "must": "Sarjudas serves the Loj ashram",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Known locally as Sarjudas, Nilkanth gathered fuel, swept, washed vessels and fetched water. The chapter recounts miracles alongside this ordinary work, including the bundle of eighteen maunds of cucumbers he carried on his head, witnessed by Deva Bhakta. Muktanand Swami and the sadhus came out to carry the cucumbers inside and recognized Varni’s extraordinary abilities."
+      }
+     ],
+     "past": "Mar 2026 Q5 cucumber bundle",
+     "names": [
+      "Deva Bhakta — witnessed the cucumber episode",
+      "Muktanand Swami — supervised the ashram"
+     ],
+     "dates": [
+      "Loj stay — daily seva and the cucumber miracle"
+     ],
+     "pre": "Jan 2026 Q5 cucumber bundle"
+    },
+    {
+     "n": 50,
+     "title": "Letter to Ramanand Swami",
+     "page": "97",
+     "must": "Letters after seven months at Loj",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Eager for Ramanand’s darshan, Nilkanth asked about traveling to Kutch. Muktanand advised writing instead. The letters described Varni and his wish to meet the guru. Ramanand replied that he was equally eager, asked Nilkanth to care for his body and told him to remain at Loj and teach Ashtanga Yoga."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Ramanand Swami — replied",
+      "Muktanand Swami — advised writing",
+      "Mayaram Bhatt — carried correspondence"
+     ],
+     "dates": [
+      "15 March 1800 (Falgun vad 5, V.S. 1856) — letter written"
+     ],
+     "pre": "Jun 2025 Q5 letter to Ramanand Swami / Jun 2026 Q3 date and recipient of letter"
+    },
+    {
+     "n": 51,
+     "title": "The Glory of Nilkanth",
+     "page": "99",
+     "must": "Lalji Suthar learns Varni’s greatness",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Mayaram Bhatt told Lalji Suthar about the arrival of a young ascetic greater than Ramanand Swami. Lalji went to his guru in Kutch to ask. Ramanand confirmed Varni’s greatness and sent him to Loj for darshan. Lalji did so and was later initiated as Nishkulanand Swami."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Lalji Suthar — later Nishkulanand Swami",
+      "Mayaram Bhatt — reported the news"
+     ],
+     "dates": [
+      "Between the reply and the meeting — Lalji’s visit to Loj"
+     ],
+     "pre": "Jun 2025 Q6 Lalji Suthar"
+    },
+    {
+     "n": 52,
+     "title": "Meeting Ramanand Swami",
+     "page": "100",
+     "must": "First meeting at Piplana",
+     "summary": [
+      {
+       "k": "p",
+       "t": "After months of waiting, Nilkanth pressed Muktanand Swami for Ramanand’s darshan. When the guru returned, they met at Piplana. Ramanand received Varni with affection and confirmed to the sadhus that this was the principal figure whose coming he had long foretold."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Ramanand Swami — welcomed and revealed Varni’s greatness",
+      "Muktanand Swami — accompanied Nilkanth"
+     ],
+     "dates": [
+      "19 June 1800 (Jeth vad 12, V.S. 1856) — meeting at Piplana"
+     ],
+     "pre": "Jan 2026 Q4 meeting Ramanand short note"
+    },
+    {
+     "n": 53,
+     "title": "The Police Chief Experiences Samadhi",
+     "page": "103",
+     "must": "The police chief sees beyond the seating",
+     "summary": [
+      {
+       "k": "p",
+       "t": "A devout Muslim police chief came while Ramanand Swami was speaking about Nilkanth. In samadhi he recognized the greatness of the young ascetic and wondered why he sat on a lower seat. Ramanand explained the custom through Ramchandra, who sat below his guru Vashishtha despite his divinity."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Jamadar — experienced samadhi",
+      "Ramanand Swami — explained the role of the guru",
+      "Vashishtha — comparison from the Ramayan"
+     ],
+     "dates": [
+      "Piplana period — discourse, samadhi and explanation"
+     ],
+     "pre": "Jun 2025 Q1 Ramanand’s explanation / Jun 2026 Q5 police chief’s vision"
+    },
+    {
+     "n": 54,
+     "title": "Receives Diksha",
+     "page": "104",
+     "must": "Sahajanand Swami and Narayan Muni",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Nilkanth spent Chaturmas serving Ramanand Swami and asked for formal initiation. On Prabodhini Ekadashi, Ramanand gave diksha and named him Sahajanand Swami and Narayan Muni. The occasion marked the transition from the traveling Varni to his role teaching bhakti with knowledge of God’s greatness."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Ramanand Swami — gave diksha",
+      "Nilkanth — received the two names"
+     ],
+     "dates": [
+      "28 October 1800 (Kartik sud 11, V.S. 1857) — initiation"
+     ]
+    },
+    {
+     "n": 55,
+     "title": "Appointed as Head of Fellowship",
+     "page": "105",
+     "must": "The two boons at the succession",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Ramanand Swami installed Sahajanand as head of the fellowship at Jetpur. Rather than seeking a benefit for himself, Sahajanand asked that devotees’ suffering fall on him instead and that they never lack food or clothing. He also revealed Mulji Sharma as his divine abode and was honored in procession."
+      }
+     ],
+     "past": "Mar 2026 Q2 succession / Jul 2026 Q4 succession",
+     "names": [
+      "Ramanand Swami — appointed his successor",
+      "Sahajanand Swami — requested the boons",
+      "Mulji Sharma — identified as Akshardham"
+     ],
+     "dates": [
+      "16 November 1801 (Kartik sud 11, V.S. 1858) — succession at Jetpur"
+     ],
+     "pre": "Jan 2026 Q2 appointment facts / Jun 2026 Q4 succession short note",
+     "tips": [
+      "Keep diksha in 1800 and the Jetpur succession in 1801 distinct. For the succession, recall Ramanand Swami’s appointment, the two boons, Mulji Sharma’s identity and the procession."
+     ]
+    },
+    {
+     "n": 56,
+     "title": "Passing Away of Ramanand Swami",
+     "page": "111",
+     "must": "Ramanand’s last instruction at Faneni",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Knowing his mission was complete, Ramanand Swami went to Faneni. He told his followers to recognize Sahajanand as God manifest and obey him, explaining that his own role had prepared the way. After Ramanand passed away, Sahajanand comforted the grieving devotees and urged them to keep the guru’s commands."
+      }
+     ],
+     "past": "Mar 2026 Q5 date and place",
+     "names": [
+      "Ramanand Swami — gave the final instruction",
+      "Sahajanand Swami — reassured the fellowship"
+     ],
+     "dates": [
+      "17 December 1801 (Magshar sud 13, V.S. 1858) — passing at Faneni"
+     ],
+     "pre": "Jan 2026 Q5 date and place of passing"
+    }
+   ]
+  },
+  {
+   "b": "sr",
+   "name": "Satsang Reader 1",
+   "color": "pv-sr",
+   "sub": "8 chapters · Paper 1 · 32 marks",
+   "intro": [
+    "For story sequencing, select the six correct statements and then order them. Write five or six chronological points before turning a long biography into a 15-line short note.",
+    "Use the chapter references to practice the listed question types. Some pre-tests also include Shaurya Geet completion or a magazine-based essay. Chapter and page labels follow the supplied August 2026 textbook PDFs. Some question and solution papers use other editions with different page numbers. V.S. means Vikram Samvat.",
+    "Paper 1 essay · 10 marks. Pick one of three prompts and write about 30 lines. Introduce the topic, develop three or four supported points and close with the lesson or significance. The worked solution rewards originality, Satsang knowledge and analysis. Some prompts name separate Swaminarayan Prakash articles. Pre-test prompts include Karyakar Suvarna Mahotsav, Nurturing Character in Society, and Mission Rajipo. Use the assigned article for event details."
+   ],
+   "chapters": [
+    {
+     "n": 1,
+     "title": "Sadguru Brahmanand Swami",
+     "page": "1",
+     "must": "Ladudan becomes a poet-sadhu and mandir builder",
+     "summary": [
+      {
+       "k": "p",
+       "t": "The young court poet Ladudan studied in Bhuj and excelled in royal courts. King Vakhatsinh sent him to investigate reports of Swaminarayan. His tests were fulfilled at Gadhada, and Maharaj won his devotion. With further guidance from Jivuba and Laduba he renounced, first receiving the name Shrirangdas and later Brahmanand. He helped bring Munibawa to faith, supervised mandir work at Ahmedabad, Vartal and Muli, and wrote devotional poetry. When Maharaj was gravely ill, Brahmanand perceived what was coming and urged Gunatitanand to go to Gadhada. His own final days were at Muli."
+      },
+      {
+       "k": "li",
+       "t": "Sequence practice: childhood poetry → royal assignment → tests and darshan → renunciation → mandir seva → final illness."
+      },
+      {
+       "k": "li",
+       "t": "For Tara mukhni lavanta, recall the red garment, bright flower garlands, humming bees and saffron tilak."
+      }
+     ],
+     "past": "Mar 2026 Q7 Ladudan, Q8 Maharaj’s illness, Q10 renunciation / Jul 2026 Q9 Shrirangdas from Ladudan",
+     "names": [
+      "Ladudanji (Shrirangdas/Brahmanand) — poet, sadhu and builder",
+      "Vakhatsinh — sent him to Gadhada",
+      "Jivuba and Laduba — helped inspire renunciation",
+      "Munibawa — scholar he guided"
+     ],
+     "dates": [
+      "8 February 1772 (Vasant Panchami, V.S. 1828) — birth",
+      "8 June 1832 (Jeth sud 10, V.S. 1888) — passing"
+     ],
+     "pre": "Jun 2025 Q9 murti in Tara mukhni lavanta; Q10 parents; Q11 poetry correction; Q12 cloth given to his mother / Jan 2026 Q7 King Vakhatsinh’s dilemma; Q10 teaching in Mandvi / Jun 2026 Q7 advice to fast; Q10 mandirs built"
+    },
+    {
+     "n": 2,
+     "title": "Sadguru Devanand Swami",
+     "page": "17",
+     "must": "Devidan becomes a poet of detachment",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Devidan accompanied his father Jijibhai to Sankaleshwar Mahadev from an early age. He was drawn to Maharaj when he visited Balol. Maharaj arranged for him to serve and learn under Brahmanand Swami, and he took diksha as Devanand Swami. His bhajans urge listeners to use this rare human life, find the true Sant and worship God. Recognize the two openings Manasno avatar mogho and Bhaji le Bhagwan, sacha Santne mali. The final account describes kumkum footprints as a sign to a devotee of his departure."
+      }
+     ],
+     "past": "Mar 2026 Q10 kirtan openings",
+     "names": [
+      "Devidan — childhood name",
+      "Jijibhai — father",
+      "Brahmanand Swami — trained him",
+      "Bhagwan Swaminarayan — inspired him to renounce"
+     ],
+     "dates": [
+      "9 November 1802 (Kartik Punam, V.S. 1859) — birth",
+      "28 August 1853 (Shravan vad 9, V.S. 1910) — passing"
+     ],
+     "pre": "Jun 2025 Q11 kirtan correction / Jan 2026 Q8 Devidan story order; Q10 kirtan openings; Q12 Merai devotee / Jun 2026 Q7 blessing of Sarasvati; Q12 training under Brahmanand",
+     "tips": [
+      "Story order: Devidan accompanies Jijibhai to Sankaleshwar Mahadev → offers worship and receives a blessing → Maharaj visits Balol → Devidan joins him and trains with Brahmanand Swami."
+     ]
+    },
+    {
+     "n": 3,
+     "title": "Sadguru Shukanand Swami",
+     "page": "23",
+     "must": "Shuk Muni serves through writing and scholarship",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Jagannath of Dabhan showed learning and detachment early. As he came to Gadhada, Maharaj announced that a mukta was coming from Dabhan. Muktanand Swami initiated him as Shukanand Swami. He served as Maharaj’s writer and secretary and contributed to compiling the Vachanamrut. He also composed or edited works in Sanskrit and Gujarati, including commentaries on the Shikshapatri and Satsangijivan. His relationship with Gunatitanand Swami and his service into old age form the closing part of the biography."
+      }
+     ],
+     "past": "Mar 2026 Q7 Jagannath’s arrival",
+     "names": [
+      "Jagannath (Shuk Muni) — Shukanand’s earlier name and honorific",
+      "Muktanand Swami — initiated him",
+      "Gunatitanand Swami — respected and associated with him"
+     ],
+     "dates": [
+      "1799 (V.S. 1855) — birth",
+      "February 1816 (Maha, V.S. 1872) — initiation",
+      "4 December 1868 (Magshar vad 5, V.S. 1925) — passing"
+     ],
+     "pre": "Jun 2025 Q7 Jagannath wants diksha / Jan 2026 Q10 Maharaj’s right hand / Jun 2026 Q8 Shuk Muni story order",
+     "tips": [
+      "For story-order practice, distinguish Jagannath’s arrival and diksha from the later scenes of Shuk Muni writing, serving Maharaj and welcoming visitors."
+     ]
+    },
+    {
+     "n": 4,
+     "title": "Bhaktaraj Shri Jhinabhai Darbar",
+     "page": "31",
+     "must": "Jhinabhai Darbar sees greatness in devotees",
+     "summary": [
+      {
+       "k": "p",
+       "t": "The chief of Panchala kept his values even among indulgent courtiers in Junagadh. In the famine he helped sustain others, and Maharaj celebrated Fuldol at Panchala. When the devotee Kamalshi Vanzha fell ill and could not find help, Jhinabhai carried one leg of his cot himself and brought him home to serve him. Maharaj later showed him the same care. During Jhinabhai’s last illness, the chapter describes the depth of Maharaj’s concern and the esteem in which his seva was held."
+      },
+      {
+       "k": "li",
+       "t": "Two distinct exam incidents: carrying Kamalshi’s cot and caring for him (understanding devotees), and Jhinabhai’s own final illness (Maharaj’s affection)."
+      }
+     ],
+     "past": "Mar 2026 Q10 Panchala Fuldol",
+     "names": [
+      "Jhinabhai Darbar — chief of Panchala and devoted host",
+      "Kamalshi Vanzha — ill devotee he served",
+      "Gangaba — relative in the final illness account"
+     ],
+     "dates": [
+      "1792 (V.S. 1848) — birth",
+      "1813 — famine",
+      "V.S. 1879 (1823) — Fuldol at Panchala",
+      "16 December 1828 — passing"
+     ],
+     "pre": "Jun 2025 Q7 prayer for continued seva / Jan 2026 Q9 serving Kamalshi; Q10 Panchala Fuldol; Q11 correction / Jun 2026 Q9 last illness; Q10 instruction to sadhus at Panchala"
+    },
+    {
+     "n": 5,
+     "title": "Bhaktaraj Joban Pagi",
+     "page": "41",
+     "must": "Joban Pagi’s encounter and transformation",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Joban first saw Varni by a lake at Vartal and offered him a room. Years later he sought to test the fame of Maharaj’s horse at the Dabhan yagna. In the stable he saw Maharaj at the horses, which made him realize he was facing God and ask forgiveness. Given a mala, he abandoned his old ways and used his courage in service. Follow the movement from first darshan to repentance and then loyal seva."
+      },
+      {
+       "k": "li",
+       "t": "Keep the Vartal meeting with Varni separate from the Dabhan transformation. In the first, Joban offered lodging. In the second, the encounter at the horses led to repentance."
+      }
+     ],
+     "past": "Jul 2025 Q9 first meeting with Varni / Mar 2026 Q7 offer to Varni / Jul 2026 Q8 meeting Varni",
+     "names": [
+      "Joban Pagi — tracker and former robber",
+      "Nilkanth Varni — first met at Vartal",
+      "Manki — Maharaj’s mare",
+      "Sundar Pagi — host at Vartal"
+     ],
+     "dates": [
+      "First Vartal visit — invitation to stay",
+      "January 1810 (Posh, V.S. 1866) — Dabhan yagna and transformation"
+     ],
+     "pre": "Jun 2025 Q7 encounter with Varni; Q10 ash with meals / Jan 2026 Q7 dishonest money / Jun 2026 Q10 Raiji’s rebuke; Q11 correction"
+    },
+    {
+     "n": 6,
+     "title": "Bhaktaraj Jivuba",
+     "page": "51",
+     "must": "Jivuba’s devotion in the darbar",
+     "summary": [
+      {
+       "k": "p",
+       "t": "When Abhal Khachar doubted her worship and challenged Thakorji to drink the milk, Jivuba’s prayer was answered in the chapter’s opening incident. She devoted her life to Maharaj, served sadhus and offered her chariot to the exhausted Akhandanand Swami so he could reach Gadhada. She and Laduba also spoke to Ladudan about detachment, helping prepare him for renunciation."
+      }
+     ],
+     "past": "Mar 2026 Q12 chariot seva",
+     "names": [
+      "Jivuba — daughter of Abhal Khachar",
+      "Laduba — sister and fellow devotee",
+      "Akhandanand Swami — received her chariot",
+      "Ladudan — later Brahmanand Swami"
+     ],
+     "dates": [
+      "1785 (V.S. 1841) — birth",
+      "26 May 1860 (Jeth sud 6, V.S. 1916) — passing"
+     ],
+     "pre": "Jun 2025 Q8 chariot seva sequence / Jun 2026 Q11 Abhal Khachar and milk correction"
+    },
+    {
+     "n": 7,
+     "title": "Swami Nirgundasji",
+     "page": "57",
+     "must": "Jethabhai becomes Nirgundas Swami",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Jethabhai of Pij sought spiritual guidance from Shastri Yagnapurushdasji, even listening through the night in Vadodara. As Jetha Bhagat he served in white robes. Swamishri’s encouragement that his wisdom and ability would shine in saffron led to bhagvati diksha. He later supported Shastriji Maharaj’s Akshar-Purushottam work through travel, personal care, correspondence and fundraising, including contact with overseas devotees. In his last illness he remained attached to his guru’s words and passed away chanting."
+      }
+     ],
+     "past": "Jul 2025 Q8 last illness / Mar 2026 Q10 spiritual conviction, Q11 correction, Q12 diksha",
+     "names": [
+      "Jethabhai (Jetha Bhagat) — childhood and parshad names",
+      "Shastriji Maharaj — guided and inspired him",
+      "Bhagatji Maharaj — important early spiritual influence"
+     ],
+     "dates": [
+      "25 May 1876 (Jeth sud 2, V.S. 1932) — birth",
+      "17 April 1897 — parshad diksha",
+      "29 January 1906 — bhagvati diksha",
+      "30 May 1950 — passing"
+     ],
+     "pre": "Jun 2025 Q10 words that inspired diksha; Q12 waters calming / Jan 2026 Q7 Gadhada arti; Q12 saffron initiation / Jun 2026 Q10 correspondence with Africa; Q12 Khandesh"
+    },
+    {
+     "n": 8,
+     "title": "Swami Yagnapriyadasji",
+     "page": "71",
+     "must": "Ashabhai serves, grieves and is reassured",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Ashabhai was drawn to Shastriji Maharaj when he heard the account of King Bharat. He devoted resources and labor to the Sanstha, including service for the Sarangpur murtis. When his son Desai died after a snakebite, Ashabhai was deeply distressed. Fifteen days later Desai and Bhagatji appeared to him, and Bhagatji counseled him to earn Shastriji’s grace. Yogiji Maharaj initiated him at age 70 as Yagnapriyadasji, known as Mota Swami. He went to East Africa in 1955, served at Atladara and helped organize major celebrations."
+      },
+      {
+       "k": "li",
+       "t": "15-line short-note sequence: Desai’s marriage request → snakebite and dhun → Ashabhai’s grief → Desai and Bhagatji’s darshan fifteen days later → strengthened faith in Shastriji Maharaj."
+      }
+     ],
+     "past": "Mar 2026 Q9 Desai and consolation, Q11 correction",
+     "names": [
+      "Ashabhai (Yagnapriyadasji/Mota Swami) — served the Sanstha",
+      "Desai — eldest son",
+      "Bhagatji — reassured Ashabhai",
+      "Shastriji Maharaj — guided him"
+     ],
+     "dates": [
+      "Fifteen days after Desai’s death — consoling darshan",
+      "1967 — Mota Swami passed away after seventeen years as a sadhu"
+     ],
+     "pre": "Jun 2025 Q10 seventeen years as a sadhu / Jan 2026 Q11 funds for Jaipur murtis correction / Jun 2026 Q7 problems under the cushion"
+    }
+   ]
+  },
+  {
+   "b": "kv",
+   "name": "Kishore Satsang Pravesh",
+   "color": "pv-kv",
+   "sub": "25 chapters · Paper 2 · 38 marks",
+   "intro": [
+    "Use the prescribed edition for exact verse and Vat wording. For one-sentence questions give a complete sentence. For a Vat explanation, include the meaning, example and lesson.",
+    "Use the chapter references to practice the listed question types. Some pre-tests also include Shaurya Geet completion or a magazine-based essay. Chapter and page labels follow the supplied August 2026 textbook PDFs. Some question and solution papers use other editions with different page numbers. V.S. means Vikram Samvat."
+   ],
+   "chapters": [
+    {
+     "n": 1,
+     "title": "Shikshapatri",
+     "page": "1",
+     "must": "Daily dharma and exceptional observances",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Maharaj’s 212-verse Shikshapatri sets out general moral rules and duties suited to different roles. The chapter applies them to rising before sunrise, worship, truth, nonviolence, food, addictions, cleanliness and atonement. For an eclipse, it describes chanting during the eclipse and bathing afterward. It allows apad dharma in a serious emergency, with a return to usual observance afterward."
+      },
+      {
+       "k": "li",
+       "t": "Eclipses (verses 86–87): stop other work and chant. The chapter gives four prahars before a solar eclipse and three before a lunar eclipse for refraining from eating. Bathe afterward; householders give according to their means and sadhus offer pujan."
+      },
+      {
+       "k": "li",
+       "t": "Apad dharma (verse 48): relax duties only as far as a genuine emergency requires. Ushasti took the food needed to live and declined the already-used water."
+      }
+     ],
+     "past": "Mar 2026 Q3 early rising, Q5 occasional observances",
+     "names": [
+      "Bhagwan Swaminarayan — author",
+      "Ushasti Rishi — example of emergency observance"
+     ],
+     "dates": [
+      "12 February 1826 (Maha sud 5, V.S. 1882) — Shikshapatri completed at Vartal"
+     ],
+     "pre": "Jun 2025 Q1 Ushasti and apad dharma / Jan 2026 Q3 early rising / Jun 2026 Q2 what makes conduct animalistic"
+    },
+    {
+     "n": 2,
+     "title": "Sagram",
+     "page": "13",
+     "must": "Sagram and his wife choose honesty in famine",
+     "summary": [
+      {
+       "k": "p",
+       "t": "While seeking Muktanand Swami during the famine, Sagram covered a silver ornament with dust so it would not tempt his wife. She said another person’s property already meant no more to her than dust. The chapter also shows Maharaj honoring the devotion within Sagram’s humble home, and Sagram drawing Shivram Bhatt toward Satsang through debate."
+      }
+     ],
+     "past": "Mar 2026 Q1 wife’s answer",
+     "names": [
+      "Sagram and his wife — devotees of Limli",
+      "Muktanand Swami — sought for help",
+      "Shivram Bhatt — became a disciple"
+     ],
+     "dates": [
+      "1813 (V.S. 1869) — Gujarat famine and silver ornament incident"
+     ],
+     "pre": "Jan 2026 Q1 Sagram’s wife and the silver ornament / Jun 2026 Q1 silver ornament"
+    },
+    {
+     "n": 3,
+     "title": "Vyapakanand Swami",
+     "page": "17",
+     "must": "Shitaldas becomes Vyapakanand Swami",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Shitaldas reached Faneni too late to meet Ramanand Swami. Maharaj consoled him and blessed him with samadhi, in which he saw Ramanand and experienced Maharaj’s greatness. He became Vyapakanand Swami. Later, after he revived a horse, Maharaj reminded him that the power was Maharaj’s and told him to concentrate on teaching wisdom."
+      }
+     ],
+     "past": "Mar 2026 Q1 Khimbai",
+     "names": [
+      "Shitaldas — later Vyapakanand Swami",
+      "Ramanand Swami — guru he sought",
+      "Khimbai — present when Maharaj welcomed him"
+     ],
+     "dates": [
+      "After Ramanand’s passing — Faneni darshan",
+      "later — horse episode and instruction"
+     ],
+     "pre": "Jun 2025 Q1 warning about miracles"
+    },
+    {
+     "n": 4,
+     "title": "Godi",
+     "page": "20",
+     "must": "Godi is sung before evening arti",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Brahmanand Swami composed the four pads. The first two printed in the chapter teach daily association with the Satpurush, giving up pride and deceit, and listening with affection. They call the Satpurush the great benefactor because he leads people to God, frees them from illusion and relieves suffering."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Brahmanand Swami — composer",
+      "Satpurush — guide praised in the pads"
+     ],
+     "dates": [
+      "Daily before evening arti — review both printed pads on pp. 20–22"
+     ],
+     "pre": "Jun 2025 Q4 Godi completion / Jan 2026 Q5 meaning of the two Godi pads / Jun 2026 Q2 Brahmanand Swami composed Godi",
+     "tips": [
+      "For the January 2026 meaning question, explain the two pads separately. First, give up pride and deceit and listen with affection. Then explain why the Satpurush is called the greatest benefactor."
+     ]
+    },
+    {
+     "n": 5,
+     "title": "Dhun",
+     "page": "22",
+     "must": "Dhun follows the evening arti",
+     "summary": [
+      {
+       "k": "p",
+       "t": "The dhun invokes names of God in a set order. The opening invokes Rama, Krishna and Govinda, followed by Narayana and Swaminarayan, then Krishnadeva, Vasudeva, Radhe Govinda and Madhava Mukunda. It closes with repetitions of the Swaminarayan name."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Rama, Krishna, Narayana and other names — invoked in the dhun"
+     ],
+     "dates": [
+      "Immediately after evening arti — dhun on p. 22"
+     ]
+    },
+    {
+     "n": 6,
+     "title": "Shri Swaminarayan Ashtakam",
+     "page": "22",
+     "must": "Eight verses praise Bhagwan Swaminarayan",
+     "summary": [
+      {
+       "k": "p",
+       "t": "The Ashtakam moves from Maharaj in luminous Akshardham with Akshar and the muktas to his manifestation and deeds on earth. Each verse bows to Swaminarayan. The eighth concludes with the Sarangpur mandir and the murtis of Swaminarayan, Gunatitanand Swami and Gopalanand Swami."
+      }
+     ],
+     "past": "Mar 2026 Q4 verse completion",
+     "names": [
+      "Bhagwan Swaminarayan — praised in each verse",
+      "Gunatitanand Swami and Gopalanand Swami — Akshar and mukta in the Sarangpur verse"
+     ],
+     "dates": [
+      "Evening worship — recite after arti and dhun",
+      "textbook pp. 22–24"
+     ],
+     "pre": "Jun 2025 Q4 Ashtakam completion and translation / Jun 2026 Q4 Ashtakam completion"
+    },
+    {
+     "n": 7,
+     "title": "Prarthana",
+     "page": "24",
+     "must": "Prarthana pairs conviction with observance",
+     "summary": [
+      {
+       "k": "p",
+       "t": "The prayer asks Ghanshyam for firm conviction in his form and devotion with knowledge of his glory. It continues with instructions for a devotee’s conduct and closes by urging attachment to Shri Hari through eleven niyams. Read the English meanings alongside the Gujarati verses so the sequence and intent are clear."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Premanand Swami — composer named in the closing verse",
+      "Ghanshyam (Sahajanand Swami) — addressed in prayer"
+     ],
+     "dates": [
+      "Regular devotional recitation — twelve verses on pp. 24–26"
+     ]
+    },
+    {
+     "n": 8,
+     "title": "Ratnakar and the Four Brothers",
+     "page": "26",
+     "must": "The four brothers pass Ratnakar’s test of unity",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Four poor brothers worked together to please the Ocean, known as Ratnakar. When tested, they refused to turn against one another. The Ocean rewarded their unity with jewels. The story applies that same principle to Satsang: keep unity, friendship and oneness and speak of others with respect."
+      }
+     ],
+     "past": "Mar 2026 Q2 unity",
+     "names": [
+      "Ratnakar — the Ocean that tested and rewarded them",
+      "four brothers — modeled unity",
+      "Yogiji Maharaj — taught samp, suhradbhav and ekta"
+     ],
+     "dates": [
+      "Ocean-side test — cooperation followed by the gift of jewels"
+     ],
+     "pre": "Jun 2026 Q2 unity and Ratnakar"
+    },
+    {
+     "n": 9,
+     "title": "Devji Bhakta of Nenpur",
+     "page": "28",
+     "must": "Devji’s family shows spiritual understanding through loss",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Devji welcomed Kripanand Swami and Gunatitanand Swami at Nenpur and listened to their talks. The chapter portrays Devji and his wife trusting Maharaj amid family loss. When his wife brought ghee to Gadhada, the others were surprised at her composure. Maharaj explained Hiruba’s earlier desire to feed him and relieved the grief of Laduba and Jivuba."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Devji and his wife — Nenpur devotees",
+      "Kripanand and Gunatitanand — visiting sadhus",
+      "Hiruba — offered Maharaj milk and puris"
+     ],
+     "dates": [
+      "Nenpur visit, followed by the family loss and explanation at Gadhada"
+     ],
+     "pre": "Jan 2026 Q1 Devji’s mala and devotion / Jun 2026 Q2 discourses at Devji’s house"
+    },
+    {
+     "n": 10,
+     "title": "Guru-Shishya",
+     "page": "31",
+     "must": "The guru removes ignorance and shows how to worship",
+     "summary": [
+      {
+       "k": "p",
+       "t": "The text explains gu as darkness and ru as light. The God-realized guru dispels ignorance and embodies upasana and bhakti for the disciple. A disciple follows guidance, serves and gives up ego. The lineage shows this commitment being carried from Aksharbrahma Gunatitanand Swami to Mahant Swami Maharaj."
+      }
+     ],
+     "past": "Mar 2026 Q2 ideal of the guru",
+     "names": [
+      "Gunatitanand Swami, Bhagatji, Shastriji, Yogiji, Pramukh Swami and Mahant Swami — succession of gurus"
+     ],
+     "dates": [
+      "Ongoing practice — association, obedience and service"
+     ],
+     "pre": "Jun 2025 Q3 qualities of a shrotriya guru / Jan 2026 Q1 the one thousand malas"
+    },
+    {
+     "n": 11,
+     "title": "Atmanand Swami",
+     "page": "34",
+     "must": "Bhai Atmanand Swami’s obedience",
+     "summary": [
+      {
+       "k": "p",
+       "t": "After Bhai Ramdas Swami’s passing, Maharaj gave Atmanand Swami his seat and called him Bhai Swami. Atmanand strictly followed Maharaj’s commands, including staying at Dholera. Late in life Gunatitanand Swami helped him understand Maharaj’s supreme glory. Atmanand also wrote about Maharaj’s divine deeds."
+      }
+     ],
+     "past": "Mar 2026 Q2 Dholera",
+     "names": [
+      "Bhai Atmanand (Vrudhatmanand) — Ramanand’s initiate",
+      "Bhai Ramdas — previous holder of the seat",
+      "Gunatitanand — visited him"
+     ],
+     "dates": [
+      "1743 (V.S. 1799) — birth",
+      "9 June 1860 (Jeth vad 6, V.S. 1916) — passing"
+     ],
+     "pre": "Jun 2025 Q3 understanding Maharaj’s supreme form / Jun 2026 Q1 removing chairs for padhramanis"
+    },
+    {
+     "n": 12,
+     "title": "Kashidas of Bochasan",
+     "page": "37",
+     "must": "Kashidas’s faith and Bochasan’s future",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Kashidas remained a satsangi after losing his son, bullock and buffalo despite pressure from relatives. He served Maharaj and followed his word even when it affected his trade. Maharaj identified Gunatitanand Swami as Akshardham and promised a grand mandir in Bochasan. Kashidas’s son Desaibhai served the acharya and Gunatitanand Swami at the time of the final rites."
+      }
+     ],
+     "past": "Mar 2026 Q1 Kashidas",
+     "names": [
+      "Kashidas Mota — Bochasan devotee",
+      "Desaibhai — son",
+      "Raghuvirji Maharaj and Gunatitanand Swami — attended the rites"
+     ],
+     "dates": [
+      "1862 (V.S. 1918) — Kashidas passed away",
+      "1907 — Bochasan promise fulfilled"
+     ],
+     "pre": "Jun 2025 Q2 Bochasan promise / Jun 2026 Q2 discourse after the meal"
+    },
+    {
+     "n": 13,
+     "title": "Prayer",
+     "page": "40",
+     "must": "Vandan karie praises Akshar and Purushottam together",
+     "summary": [
+      {
+       "k": "p",
+       "t": "The prayer salutes Gunatit Swami and Sahajanand and describes Purushottam manifesting with eternal Akshar for the liberation of souls. It remembers the manifestation of pure upasana through the Gunatit gurus and closes by asking for selfless devotion through body, mind and wealth."
+      }
+     ],
+     "past": "Mar 2026 Q4 prayer completion",
+     "names": [
+      "Swami Gunatit — eternal Akshar",
+      "Sahajanand — Purushottam",
+      "Yagnapurush, Jnanjivan, Pramukh Swami and Mahant Swami — named in the prayer"
+     ],
+     "dates": [
+      "Devotional recitation — eight verses on p. 40"
+     ],
+     "pre": "Jan 2026 Q4 prayer completion / Jun 2026 Q4 opening prayer"
+    },
+    {
+     "n": 14,
+     "title": "Ladhibai of Bhuj",
+     "page": "41",
+     "must": "Ladhibai recognizes Maharaj through her guru",
+     "summary": [
+      {
+       "k": "p",
+       "t": "After Ramanand’s passing, Ladhibai initially refused Sahajanand’s summons, out of loyalty to Ramanand. Maharaj reminded her that they shared the same guru. Darshan changed her understanding, and she became devoted to Maharaj. In Bhuj she and Mataji spent their days meditating on him, and the text links their departure for Akshardham."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Ladhibai — devotee in Bhuj",
+      "Ramanand Swami — her guru",
+      "Mataji — Jhamkuba, her companion in devotion"
+     ],
+     "dates": [
+      "After Ramanand Swami’s passing — invitation and darshan at Bhuj"
+     ],
+     "pre": "Jun 2026 Q3 Ladhibai and Mataji"
+    },
+    {
+     "n": 15,
+     "title": "Dubli Bhatt",
+     "page": "43",
+     "must": "The worth of Dubli Bhatt’s thirteen dokdas",
+     "summary": [
+      {
+       "k": "p",
+       "t": "While large contributions were being collected for the Gadhada mandir, the poor Dubli Bhatt came with small coins tied in knots. Maharaj accepted the wholehearted gift with great regard. Later Maharaj gave him a ring and wristlet, which Bhattji preserved as sacred mementos despite his poverty."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Dubli Bhatt — devoted donor",
+      "Bhagwan Swaminarayan — accepted the gift and gave mementos"
+     ],
+     "dates": [
+      "Gadhada mandir fund-raising — gift of thirteen dokdas"
+     ]
+    },
+    {
+     "n": 16,
+     "title": "Vrat and Utsav",
+     "page": "46",
+     "must": "Vrat, parva, utsav and patotsav",
+     "summary": [
+      {
+       "k": "p",
+       "t": "A vrat establishes a discipline, a parva marks a sacred occasion and an utsav celebrates a divine event. Maharaj shaped such gatherings into samaiyas centered on darshan, devotion and discourses. Learn the festival sequence from Annakut through Diwali, the opening and closing of Chaturmas, and the anniversaries of mandir consecrations. The chapter includes calendars and the names of gurus who performed each consecration."
+      },
+      {
+       "k": "li",
+       "t": "Devshayani Ekadashi opens Chaturmas and Prabodhini Ekadashi closes it. The latter also marks Nilkanth’s diksha (1800) and appointment (1801)."
+      },
+      {
+       "k": "li",
+       "t": "Vasant Panchami marks the Shikshapatri and Shastriji Maharaj’s birthday. Hari Jayanti is Chaitra sud 9, Yogi Jayanti is Vaishakh vad 12, and Gunatitanand Swami’s birth is observed on Sharad Purnima."
+      },
+      {
+       "k": "li",
+       "t": "For the pre-test short notes, review Rath Yatra and Devshayani on pp. 58–59, then Hanuman Jayanti, Diwali and Purushottam Mas on pp. 61–63. Purushottam Mas is the additional lunar month and is marked with extra devotion."
+      },
+      {
+       "k": "li",
+       "t": "Mandir sequence in Shastriji Maharaj’s life: Bochasan (1907), Sarangpur (1916), Gondal (1934), Atladara (1945). Yogiji Maharaj consecrated Gadhada (1951), Ahmedabad (1962) and Bhadra (1969)."
+      }
+     ],
+     "past": "Mar 2026 Q2 consecrations and Q3 samaiyas",
+     "names": [
+      "Bhagwan Swaminarayan — transformed gatherings into samaiyas",
+      "Shastriji, Yogiji, Pramukh Swami and Mahant Swami — consecrated mandirs listed in the chapter"
+     ],
+     "dates": [
+      "Kartik sud 1 — Annakut",
+      "Kartik sud 11 — Prabodhini",
+      "Ashadh sud 2 — Rath Yatra",
+      "Ashadh sud 11 — Devshayani",
+      "Aso vad 14 — Hanuman Jayanti",
+      "Aso amavasya — Diwali"
+     ],
+     "pre": "Jun 2025 Q1 fasting discipline; Q5 Hanuman Jayanti, Diwali and Purushottam Mas / Jan 2026 Q2 Yogi Jayanti and three mandirs / Jun 2026 Q1 festival pujan; Q5 Rath Yatra and Devshayani"
+    },
+    {
+     "n": 17,
+     "title": "Jhamkuba (Mataji)",
+     "page": "64",
+     "must": "From Jhamkuba to Mataji",
+     "summary": [
+      {
+       "k": "p",
+       "t": "The Brahmin Mulji spoke of Maharaj at the Udaipur palace, and Jhamkuba became eager for darshan. She left the palace and ultimately reached Maharaj, who accepted her devotion and promised to take her to his divine abode. He sent her to Bhuj with Ladhibai, where they meditated together. Both attained Akshardham in the account."
+      }
+     ],
+     "past": "Mar 2026 Q2 Mataji’s boon",
+     "names": [
+      "Jhamkuba — called Mataji",
+      "Mulji — introduced the teaching at the palace",
+      "Ladhibai — companion in Bhuj"
+     ],
+     "dates": [
+      "Udaipur to Gujarat — journey to Maharaj",
+      "later shared devotion at Bhuj"
+     ],
+     "pre": "Jun 2025 Q3 why Jhamkuba left the palace / Jan 2026 Q2 Jhamkuba’s boon"
+    },
+    {
+     "n": 18,
+     "title": "Rana Rajgar",
+     "page": "67",
+     "must": "Rana Rajgar’s resolve at Golida",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Rana grew up among four brothers in a family connected with Ramanand Swami. The brothers asked that Yama not enter their village. When Yama’s servants came for a man hostile to Satsang, Bhima and Rana drove them away. Rana offered to care for their mother, enabling Raghav and Vashram to take diksha as Raghavanand and Vishvatmanand. The account describes Maharaj coming to take him to Akshardham and Rana returning with Maharaj on the twelfth day to take his mother. Maharaj praises his faith in Loya 3."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Rana — devotee of Golida",
+      "Bhima, Vashram and Raghav — brothers",
+      "Rana’s mother — also received darshan"
+     ],
+     "dates": [
+      "Twelfth day after Rana’s passing — darshan linked to his mother",
+      "Vachanamrut Loya 3 — praise"
+     ],
+     "pre": "Jun 2026 Q3 why the sadhus were called Jam-tagda"
+    },
+    {
+     "n": 19,
+     "title": "Vachanamrut",
+     "page": "69",
+     "must": "The wise accept correction in Gadhada I 6",
+     "summary": [
+      {
+       "k": "p",
+       "t": "The Vachanamrut collects Maharaj’s discourses and question-and-answer assemblies, compiled by four paramhansas. In Gadhada I 6, the wise find faults within and virtues in God and devotees, making progress by accepting correction. The unwise praise themselves and blame those who advise them. Giving up pride and trusting God and his Sant removes ignorance."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Gopalanand, Nityanand, Muktanand and Shukanand — compilers",
+      "Shriji Maharaj — speaker",
+      "Dada Khachar — host"
+     ],
+     "dates": [
+      "25 November 1819 (Magshar sud 9, V.S. 1876) — Gadhada I 6"
+     ],
+     "pre": "Jan 2026 Q6 Gadhada I 6 explanation",
+     "tips": [
+      "Five-mark answer structure: give the setting at Dada Khachar’s darbar → explain the wise person’s response to correction → explain the unwise person’s reaction → conclude with renouncing vanity and trusting God and the Sant."
+     ]
+    },
+    {
+     "n": 20,
+     "title": "Prabhashankar and Devram",
+     "page": "71",
+     "must": "Two devotees respond to Maharaj’s call",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Prabhashankar received Maharaj’s letter while his wedding procession was ready to leave. He gave priority to the summons and went to serve. Devram, learning of his wife’s death while in Maharaj’s company, maintained devotion and accepted the customary bath calmly. The paired stories illustrate steadiness when family obligations or grief press upon a devotee."
+      }
+     ],
+     "past": "Jul 2026 Q5 paired incidents",
+     "names": [
+      "Prabhashankar — responded at his wedding",
+      "Devram — remained steady at personal loss"
+     ],
+     "dates": [
+      "1810 (V.S. 1866) — Dabhan yagna and summons to Prabhashankar"
+     ],
+     "pre": "Jun 2025 Q2 Prabhashankar’s summons / Jan 2026 Q2 Devram after his wife’s death"
+    },
+    {
+     "n": 21,
+     "title": "Sachchidanand Swami",
+     "page": "73",
+     "must": "Motabhai becomes Sachchidanand Swami",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Dajibhai of Moda, called Motabhai, was drawn to Maharaj despite his family’s resistance. As Sachchidanand Swami his love for Maharaj shaped both his seva and his conduct. In the final episode, unable to bear separation, he returned to consciousness at Maharaj’s urging after being promised a place with him in Akshardham."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Dajibhai (Motabhai) — later Sachchidanand Swami",
+      "Shriji Maharaj — object of his devotion"
+     ],
+     "dates": [
+      "From Moda to Maharaj’s fellowship — dedication and eventual passing"
+     ],
+     "pre": "Jun 2025 Q2 who offered water"
+    },
+    {
+     "n": 22,
+     "title": "Subhashit: Sanskrit Maxims",
+     "page": "76",
+     "must": "Ten maxims, with meanings and sources",
+     "summary": [
+      {
+       "k": "p",
+       "t": "The maxims cover generosity of outlook, the healing company of the Satpurush, discernment and adhering to dharma. The first describes the whole world as family to the broad-minded. The second compares the Satpurush’s grace with the Ganga, moon and wish-fulfilling tree. The last reminds readers that an action against dharma remains unworthy even if it promises a reward."
+      }
+     ],
+     "past": "Mar 2026 Q4 translation",
+     "names": [
+      "Satpurush — helps overcome sin, suffering and poverty",
+      "Bhagwan Swaminarayan — author of the Shikshapatri maxims"
+     ],
+     "dates": [
+      "Study p. 76 onward — recitation and translation",
+      "Shikshapatri 73 — dharma over promised rewards"
+     ],
+     "pre": "Jan 2026 Q4 maxims and translation / Jun 2026 Q4 Sanskrit translation"
+    },
+    {
+     "n": 23,
+     "title": "Jalamsinh Bapu",
+     "page": "78",
+     "must": "Jalamsinh Bapu serves Maharaj at Tavi",
+     "summary": [
+      {
+       "k": "p",
+       "t": "When a barber was rough with Maharaj, Jalamsinh offered to find another. The chapter follows his household’s hospitality and his and Keshaba’s response to Maharaj’s blessing about their grain. Keshaba asked what spiritual benefit that brought. Maharaj then promised to take souls who died in their courtyard to Akshardham."
+      }
+     ],
+     "past": "Jul 2025 Q5 short note",
+     "names": [
+      "Jalamsinh Bapu and Keshaba — served Maharaj",
+      "Muktanand Swami — present during the shaving episode"
+     ],
+     "dates": [
+      "Tavi visit — shaving episode, household service and blessing"
+     ],
+     "pre": "Jan 2026 Q3 Purnanand Swami and the meal"
+    },
+    {
+     "n": 24,
+     "title": "Sermons of Gunatitanand Swami",
+     "page": "80",
+     "must": "Five Swamini Vato with their supporting stories",
+     "summary": [
+      {
+       "k": "p",
+       "t": "1.127: learn the wisdom of moksha from the Sadhu, as a minister’s son valued purchased wisdom. 1.19: human birth, the Sadhu and his talks are rare; a blind man missed the fort’s only gate. 1.29: association brings the joy of Satsang, as food helps only when eaten. 1.17: follow the Ekantik Sadhu’s words; a gourd stayed bitter after pilgrimage. 1.3: remember God through speech, thought and darshan, as Prahlad did."
+      },
+      {
+       "k": "li",
+       "t": "Exam sequence: state the Vat exactly, explain its meaning, retell the example in order and finish with an application. The March solution gives one mark for the complete Vat and four for the explanation."
+      },
+      {
+       "k": "li",
+       "t": "Vat 1.3 recall: praise with speech, reflect in the mind and keep Maharaj’s murti before the eyes. Vat 1.19 recall: value human birth, the Satpurush’s company and spiritual discourses."
+      }
+     ],
+     "past": "Mar 2026 Q3 minister’s son and Q6 Vat 1.3",
+     "names": [
+      "Gunatitanand Swami — delivered the Vato",
+      "minister’s son, blind man, two brothers and Prahlad — key examples",
+      "Ramdas Swami — practiced constant remembrance"
+     ],
+     "dates": [
+      "Tested on 1.3 and 1.19 — learn the words, meaning, incident and lesson"
+     ],
+     "pre": "Jun 2025 Q2 shop sign and mahatma; Q6 Vat 1.3 / Jan 2026 Q2 giving up ego; Q3 minister’s son / Jun 2026 Q3 bitter tumbdi; Q6 Vat 1.19"
+    },
+    {
+     "n": 25,
+     "title": "Kirtan",
+     "page": "89",
+     "must": "The kirtan follows Ghanshyam from birth to Loj",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Snehabharya nayane begins with loving darshan of Ghanshyam. Its four verses move through his birth at Chhapaiya, childhood and forest travels, Pulhashram austerities, and the stay at Loj as Sarjudas where Muktanand served him. Practice the order and exact printed lines for lyric completion."
+      }
+     ],
+     "past": "Mar 2026 Q4 kirtan completion",
+     "names": [
+      "Dharmadev and Bhaktimata — parents named in the birth verse",
+      "Nilkanth and Sarjudas — names used in later verses",
+      "Muktanand Swami — served at Loj"
+     ],
+     "dates": [
+      "Kirtan sequence — Chhapaiya, the forest journey, Pulhashram, Loj"
+     ],
+     "pre": "Jun 2026 Q4 Lojpur verse"
+    }
+   ]
+  },
+  {
+   "b": "sm",
+   "name": "Shastriji Maharaj",
+   "color": "pv-sm",
+   "sub": "59 chapters · Paper 2 · 37 marks",
+   "intro": [
+    "Build a timeline of the mandirs and the gurus. For dialogue, give speaker, listener and occasion. For correction questions, rewrite the complete sentence.",
+    "Use the chapter references to practice the listed question types. Some pre-tests also include Shaurya Geet completion or a magazine-based essay. Chapter and page labels follow the supplied August 2026 textbook PDFs. Some question and solution papers use other editions with different page numbers. V.S. means Vikram Samvat."
+   ],
+   "chapters": [
+    {
+     "n": 1,
+     "title": "Preamble",
+     "page": "1",
+     "must": "Become aksharrup and worship Purushottam",
+     "summary": [
+      {
+       "k": "p",
+       "t": "The book opens with the doctrine Shastriji Maharaj was to establish. Akshar and Purushottam manifested as Gunatitanand Swami and Bhagwan Swaminarayan, respectively. Through association with the manifest Akshar, a seeker becomes aksharrup and worships Purushottam. Earlier devotees prayed for someone who could enshrine the doctrine despite opposition."
+      }
+     ],
+     "past": "Mar 2026 Q10 upasana",
+     "names": [
+      "Bhagwan Swaminarayan — Purushottam",
+      "Gunatitanand Swami — Akshar",
+      "Shastriji Maharaj — later enshrined this upasana"
+     ],
+     "dates": [
+      "Before Shastriji’s birth — prayers for the two murtis to be installed together"
+     ],
+     "pre": "Jan 2026 Q8 definition of upasana; Q9 why the sadhus waited"
+    },
+    {
+     "n": 2,
+     "title": "Birth and Blessings",
+     "page": "2",
+     "must": "Gunatitanand Swami blesses Dungar",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Dungar was born at Mahelav to Dhoribhai and Hetba on Vasant Panchami. His elder brother Mathurbhai brought him for Gunatitanand Swami’s darshan. Swami placed his hand on the child’s head, gave him prasad and foretold that he would become a sadhu and proclaim the supreme glory of Shriji Maharaj."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Dhoribhai and Hetba — parents",
+      "Mathurbhai — elder brother",
+      "Gunatitanand Swami — blessed the child"
+     ],
+     "dates": [
+      "31 January 1865 (Maha sud 5, V.S. 1921) — birth",
+      "1866 — travel after Chaitra Punam"
+     ],
+     "pre": "Jun 2025 Q8 Shukanand’s blessing"
+    },
+    {
+     "n": 3,
+     "title": "Divinity, Devotion and Austerity",
+     "page": "4",
+     "must": "Childhood centered on worship",
+     "summary": [
+      {
+       "k": "p",
+       "t": "At a family wedding Dungar appeared gravely ill and entered samadhi. The chapter then shows his devotion through childhood worship and fasting, including his interest in making mandirs in play. He heard the Ramayan, Mahabharat, Bhagvat and Satsang texts from his father and recited cheshta before sleeping."
+      }
+     ],
+     "past": "Jul 2026 Q11 childhood",
+     "names": [
+      "Dungar — childhood name",
+      "Dhoribhai — taught him sacred stories and scriptures"
+     ],
+     "dates": [
+      "Childhood — wedding episode, fasting and nightly cheshta"
+     ],
+     "pre": "Jun 2026 Q11 childhood devotion short note"
+    },
+    {
+     "n": 4,
+     "title": "Fearlessness",
+     "page": "6",
+     "must": "The midnight walk to the farm",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Dungar woke at midnight, guessed his father was at the farm and set off alone with a stick, chanting Swaminarayan despite talk of a ghost. Other episodes show his eagerness to visit Vartal. There he picked up discarded manuscript pages and read them as though seated like a scholar, before starting formal schooling."
+      }
+     ],
+     "past": "Mar 2026 Q11 fearlessness",
+     "names": [
+      "Dhoribhai — met him at the farm",
+      "Dungar — showed fearlessness and interest in scriptures"
+     ],
+     "dates": [
+      "Childhood — midnight walk and early Vartal visits"
+     ],
+     "pre": "Jun 2025 Q7 midnight walk / Jan 2026 Q11 fearlessness short note",
+     "tips": [
+      "For the short note, start with Dungar waking at night, taking his stick and chanting on the way to the farm. Add the chapter’s other examples from the textbook before closing on his courage and devotion."
+     ]
+    },
+    {
+     "n": 5,
+     "title": "Schooling",
+     "page": "9",
+     "must": "Exceptional memory and scriptural interest",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Under Gangaram Mehta, Dungar quickly mastered school lessons and resolved to excel. His memory served the village too: he completed a public Mahabharat recital and could reproduce the teachings of visiting sadhus in their absence. The villagers came to call him Dungar Bhagat and gave him a place of honor in assemblies."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Gangaram Mehta — schoolteacher",
+      "Dungar Bhagat — name villagers used for him"
+     ],
+     "dates": [
+      "1874 (V.S. 1930) — began village schooling"
+     ],
+     "pre": "Jun 2025 Q9 why Gangaram favored Dungar"
+    },
+    {
+     "n": 6,
+     "title": "In Search of a Guru",
+     "page": "13",
+     "must": "Dungar chooses Vignananand Swami",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Dungar stayed after Punam in Vartal to hear sadhus. His search brought him to Vignananand Swami, a sadhu of Shriji Maharaj whom he wanted as guru. Dungar planned to join him when he returned to Surat, but a delay gave Dhoribhai time to find him at Vartal and bring him home."
+      }
+     ],
+     "past": "Jul 2025 Q11 search for a guru",
+     "names": [
+      "Vignananand Swami — guru Dungar sought",
+      "Dhoribhai — brought him home"
+     ],
+     "dates": [
+      "14 April 1881 (Chaitra Punam, V.S. 1937) — festival context and search"
+     ],
+     "pre": "Jun 2026 Q9 frequent visits to Vartal"
+    },
+    {
+     "n": 7,
+     "title": "Only the Brave Can Tread the Path of God",
+     "page": "16",
+     "must": "Dhoribhai finally gives permission",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Dungar grew increasingly absorbed in the wish to join his guru. His father saw that farm work and family life could not satisfy him. After hearing Dungar’s resolve, Dhoribhai wrote Vignananand Swami a letter consenting to his becoming a sadhu. Dungar left happily to join his guru in Surat."
+      }
+     ],
+     "past": "Mar 2026 Q10 renunciation",
+     "names": [
+      "Dhoribhai — wrote the consent letter",
+      "Vignananand Swami — received Dungar in Surat"
+     ],
+     "dates": [
+      "December 1881 (Magshar, V.S. 1938) — permission to renounce"
+     ],
+     "pre": "Jun 2025 Q7 choosing Vignananand"
+    },
+    {
+     "n": 8,
+     "title": "Renunciation",
+     "page": "19",
+     "must": "The first months in Surat",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Dungar traveled with Vitthaldas Sheth in search of Vignananand Swami and went to Vadodara during the acharya’s visit. After joining his guru in Surat, he undertook mandir service, cared for devotees and guarded the mandir’s resources. Under Swami’s guidance he finished Sarasvat Sanskrit grammar in four months."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Vitthaldas Sheth — traveled with Dungar",
+      "Acharya Viharilalji — visiting acharya",
+      "Vignananand Swami — teacher in Surat"
+     ],
+     "dates": [
+      "After renunciation — service and four months of grammar study"
+     ]
+    },
+    {
+     "n": 9,
+     "title": "Initiation as a Sadhu",
+     "page": "23",
+     "must": "Dungar becomes Yagnapurushdasji",
+     "summary": [
+      {
+       "k": "p",
+       "t": "After Adbhutanand Swami’s passing, sadhus gathered at Vartal. Vignananand Swami arranged for Dungar to receive bhagvati diksha there. Acharya Viharilalji gave him the name Yagnapurushdasji. Later that day a learned astrologer examined his birth chart and predicted that the newly initiated sadhu would become a great yogi."
+      }
+     ],
+     "past": "Mar 2026 Q7 diksha",
+     "names": [
+      "Viharilalji Maharaj — conferred diksha",
+      "Vignananand Swami — supported the initiation",
+      "Adbhutanand Swami — occasion for the gathering"
+     ],
+     "dates": [
+      "29 November 1882 (Kartik vad 5, V.S. 1939) — initiation at Vartal"
+     ],
+     "pre": "Jun 2025 Q9 request to initiate Dungar / Jan 2026 Q7 length of time as parshad"
+    },
+    {
+     "n": 10,
+     "title": "Meeting Bhagatji Maharaj",
+     "page": "24",
+     "must": "The enlightened have innumerable eyes",
+     "summary": [
+      {
+       "k": "p",
+       "t": "At the consecration of Ghanshyam Maharaj in Surat, Yagnapurushdasji saw Bhagatji Maharaj sewing while remaining aware of those around him. Bhagatji’s explanation of the perception of an enlightened person deepened his interest. He began spending nights listening to him and discussed what he learned with senior disciples."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Bhagatji Maharaj — spiritual teacher",
+      "Vignandas Swami and Prabhudas Kothari — senior disciples",
+      "Viharilalji — attended the ceremony"
+     ],
+     "dates": [
+      "March 1883 (Fagan) — Surat consecration and first meeting"
+     ]
+    },
+    {
+     "n": 11,
+     "title": "The Path of Brahmavidya",
+     "page": "26",
+     "must": "Brahmavidya put into practice",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Bhagatji explained Loya 12: become like Akshar through association with and obedience to the brahmaswarup Satpurush, then worship Purushottam with conviction. Yagnapurushdasji sought confirmation from Vignananand Swami of Gunatitanand Swami’s identity as Akshar. After his first guru passed away, he offered the relics Swami had preserved to the Vartal mandir."
+      }
+     ],
+     "past": "Mar 2026 Q10 brahmavidya",
+     "names": [
+      "Bhagatji — taught Loya 12",
+      "Vignananand Swami — confirmed the teaching and preserved the relics"
+     ],
+     "dates": [
+      "10 June 1885 — Vignananand Swami passed away",
+      "Prabodhini Ekadashi — relics presented at Vartal"
+     ],
+     "pre": "Jun 2025 Q8 who taught brahmavidya"
+    },
+    {
+     "n": 12,
+     "title": "Like a Favourite Son",
+     "page": "29",
+     "must": "Like a favorite son among the disciples",
+     "summary": [
+      {
+       "k": "p",
+       "t": "The acharya invited Bhagatji to stay after Prabodhini Ekadashi. Although Bhagatji was mindful of hostility, Yagnapurushdasji continued seeking his company. Later he went to Sojitra in the evenings to hear him. The disciples’ plain meals, worship and seva impressed devotees across the region."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Bhagatji — guided the sadhus",
+      "Yagnapurushdasji and Vignandas Swami — sought his company"
+     ],
+     "dates": [
+      "After Prabodhini Ekadashi — Vartal stay and later Sojitra talks"
+     ],
+     "pre": "Jan 2026 Q11 favorite son short note"
+    },
+    {
+     "n": 13,
+     "title": "Bond of Love Between Guru and Disciple",
+     "page": "30",
+     "must": "Love for the guru and tolerance of opposition",
+     "summary": [
+      {
+       "k": "p",
+       "t": "At Vartal for Ram Navami, Yagnapurushdasji served Jaga Bhakta. He sent gifts to Bhagatji in Chansad through visiting devotees. The depth of their bond provoked hostility. During darshan an opponent stabbed him with a needle and another kicked him; he quietly continued his worship without retaliation."
+      }
+     ],
+     "past": "Mar 2026 Q8 guru and disciple",
+     "names": [
+      "Jaga Bhakta — received his seva",
+      "Bhagatji — received the gifts",
+      "Yagnapurushdasji — endured the attack"
+     ],
+     "dates": [
+      "Ram Navami at Vartal — seva, gifts and persecution"
+     ],
+     "pre": "Jun 2026 Q12 guru–disciple episode correction"
+    },
+    {
+     "n": 14,
+     "title": "Bhagatji: The Param Ekantik Satpurush",
+     "page": "32",
+     "must": "Scripture explains the Satpurush’s qualities",
+     "summary": [
+      {
+       "k": "p",
+       "t": "At Mahuva, devotees questioned Bhagatji’s sadhu disciples to test their spiritual understanding. Yagnapurushdasji explained from scripture why Bhagatji was the param ekantik Satpurush. The assembly recognized the disciples’ knowledge and love for their guru, and Bhagatji blessed him for his explanation."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Bhagatji — Satpurush described",
+      "Purani Raghuvircharandas — hosted the sadhus",
+      "Keshavprasaddas — accompanying sadhu"
+     ],
+     "dates": [
+      "After Ram Navami — assembly at Mahuva"
+     ],
+     "pre": "Jun 2025 Q11 Param Ekantik Satpurush short note / Jan 2026 Q9 Bhagatji blesses his disciple / Jun 2026 Q8 Mahuva accommodations"
+    },
+    {
+     "n": 15,
+     "title": "A ‘Thakario’ Scorpion",
+     "page": "34",
+     "must": "A discourse dissolves aversion",
+     "summary": [
+      {
+       "k": "p",
+       "t": "At Dabhoi, Yagnapurushdasji’s talks changed Purani Morlidhardas’s attitude toward Bhagatji. Bhagatji remarked on the force of his influence through the image of a Thakario scorpion. Later the scholar Rangacharya admired Yagnapurushdasji’s intellect and became eager for Bhagatji’s darshan through his explanations."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Morlidhardas — overcame hostility",
+      "Bhagatji — used the scorpion image",
+      "Rangacharya — taught Sanskrit"
+     ],
+     "dates": [
+      "Thasra and Dabhoi travels — discourses and study"
+     ],
+     "pre": "Jun 2026 Q11 Thakario scorpion short note"
+    },
+    {
+     "n": 16,
+     "title": "A Matchless Scholar",
+     "page": "35",
+     "must": "An unrivaled scholar and devotee",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Traveling with Rangacharya to the Lakshmi Vadi consecration, Yagnapurushdasji distinguished himself in scholarly debate. His skill in teaching from scripture went together with devotion to Bhagatji. Rangacharya came to describe him as the one and only scholar of his kind in the fellowship."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Rangacharya — recognized his learning",
+      "Bhagatji — attended the consecration",
+      "Shriji Maharaj — memorialized at Lakshmi Vadi"
+     ],
+     "dates": [
+      "Lakshmi Vadi murti-pratishtha — Gadhada visit and debates"
+     ]
+    },
+    {
+     "n": 17,
+     "title": "A Broom for Inner Cleansing",
+     "page": "38",
+     "must": "The broom is for inner cleansing",
+     "summary": [
+      {
+       "k": "p",
+       "t": "At Jal Jhilani, Bhagatji advised Yagnapurushdasji to choose Rajkot over distant Kashi if asked to study further. He compared his disciple to a broom that sweeps away inner faults. When some parents objected to their sons’ devotion, Balmukund Swami pointed to the boys’ service, fasting and interest in discourses as improvements."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Bhagatji — gave the metaphor and advice",
+      "Balmukund Swami — defended the youths"
+     ],
+     "dates": [
+      "Jal Jhilani festival — advice about study",
+      "later response to complaints"
+     ],
+     "pre": "Jun 2025 Q9 sadhus’ response in Rajkot / Jun 2026 Q12 Rajkot and Kashi correction"
+    },
+    {
+     "n": 18,
+     "title": "The Blessings of Jaga Bhakta",
+     "page": "40",
+     "must": "The ban on Jaga Bhakta is lifted",
+     "summary": [
+      {
+       "k": "p",
+       "t": "People jealous of Jaga Bhakta misled Junagadh’s kothari Jibhai into banning his discourses and visitors. Yagnapurushdasji intervened, and worshippers again had access to Jaga Bhakta. He sought the elder devotee’s blessings, and Jibhai subsequently called him back to read in a Satsangijivan parayan."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Jaga Bhakta — wrongly restricted",
+      "Jibhai — kothari who imposed and lifted the ban",
+      "Yagnapurushdasji — intervened"
+     ],
+     "dates": [
+      "Junagadh — ban lifted and parayan invitation issued"
+     ],
+     "pre": "Jan 2026 Q7 ban on Jaga Bhakta’s discourses / Jun 2026 Q8 Jaga Bhakta’s blessing"
+    },
+    {
+     "n": 19,
+     "title": "A Great Speaker",
+     "page": "42",
+     "must": "Discourse that changes a scholar’s convictions",
+     "summary": [
+      {
+       "k": "p",
+       "t": "At Harilal Sheth’s Junagadh parayan, Yagnapurushdasji spoke last among four puranis. His command of Vachanamrut and supporting scriptures delighted listeners. He gradually guided his teacher Jivanram toward Ramanuja’s Vishishtadvait. After studying Gopalanand Swami’s Gita commentary, Jivanram accepted vartman in Jaga Bhakta’s presence."
+      }
+     ],
+     "past": "Mar 2026 Q12 correction",
+     "names": [
+      "Harilal Sheth — sponsored parayan",
+      "Jivanram — scholar who accepted vartman",
+      "Jaga Bhakta — received him"
+     ],
+     "dates": [
+      "Junagadh Satsangijivan parayan — discourses and change of conviction"
+     ]
+    },
+    {
+     "n": 20,
+     "title": "A True Disciple of a Guru",
+     "page": "44",
+     "must": "Bhagatji returns to Junagadh with honor",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Bhagatji had once been sent away from the Junagadh mandir. Yagnapurushdasji wanted him welcomed back with the honor due to his guru and helped arrange it. Bhagatji returned with the acharya to a festive reception. Both he and Jaga Bhakta gave discourses, including on Akshar-Purushottam."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Bhagatji Maharaj — returned with honor",
+      "Jaga Bhakta — also spoke",
+      "acharya — attended"
+     ],
+     "dates": [
+      "1866 — earlier expulsion",
+      "later Junagadh festival — honored return"
+     ],
+     "pre": "Jan 2026 Q8 Bhagatji’s return to Junagadh"
+    },
+    {
+     "n": 21,
+     "title": "A Command to Liberate Jivas",
+     "page": "45",
+     "must": "Teach brahmavidya and liberate seekers",
+     "summary": [
+      {
+       "k": "p",
+       "t": "At Akshar Deri, Bhagatji foresaw a grand mandir and told Yagnapurushdasji to teach the brahmavidya he had received. After Bhagatji’s passing, Jaga Bhakta also encouraged him to spread Akshar-Purushottam, assuring him of help from Maharaj and Swami. Yagnapurushdasji served Jaga Bhakta in his final illness and performed his rites."
+      }
+     ],
+     "past": "Mar 2026 Q10 instruction",
+     "names": [
+      "Bhagatji and Jaga Bhakta — bestowed blessings and instructions",
+      "Yagnapurushdasji — carried on their teaching"
+     ],
+     "dates": [
+      "7 November 1897 — Bhagatji’s passing",
+      "29 January 1901 — Jaga Bhakta’s passing"
+     ],
+     "pre": "Jan 2026 Q9 why Swamishri’s studies ended"
+    },
+    {
+     "n": 22,
+     "title": "Inspiration from Junagadh Sadhus",
+     "page": "47",
+     "must": "Junagadh encouragement leads to Vadhwan",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Senior sadhus in Junagadh urged Swamishri to install murtis of Shriji Maharaj and Gunatitanand Swami together. Nirmaldas sought his help obtaining a site for the Vadhwan mandir and agreed to his condition concerning Akshar-Purushottam. Swamishri wrote the Diwan of Limbdi, and land was obtained."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Keshavjivandas — urged consecration",
+      "Nirmaldas — sought assistance",
+      "Diwan of Limbdi — helped secure the site"
+     ],
+     "dates": [
+      "Sorath pilgrimage — inspiration and acquisition of Vadhwan land"
+     ],
+     "pre": "Jun 2025 Q7 earlier plan for Gondal / Jun 2026 Q10 final seva"
+    },
+    {
+     "n": 23,
+     "title": "Increase in Persecution",
+     "page": "50",
+     "must": "Teaching continues amid harassment",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Swamishri’s village talks drew large audiences, increasing the hostility of those opposed to his teaching. An attack in Vadodara alarmed devotees. They wrote to Gordhanbhai Kothari asking that no decision be made about Swamishri without consulting them. Their solidarity made the kothari realize how widely he was supported."
+      }
+     ],
+     "past": "Mar 2026 Q10 opposition",
+     "names": [
+      "Gordhanbhai Kothari — received the devotees’ letter",
+      "Central Gujarat devotees — supported Swamishri"
+     ],
+     "dates": [
+      "Vadodara attack — organized response from devotees"
+     ],
+     "pre": "Jan 2026 Q10 Vadodara attack"
+    },
+    {
+     "n": 24,
+     "title": "Invincible Power",
+     "page": "52",
+     "must": "Service and resolve under pressure",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Called to Vartal about building at Virsad, Swamishri addressed thousands about serving Akshar-Purushottam and the approaching Vadhwan consecration. Gordhanbhai admired his service at Sarangpur, where the mandir and guest facilities had improved. Hoping to ease hostility, he nevertheless relieved him of his Sarangpur duties and recalled him to Vartal."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Gordhanbhai — respected his achievements but tried to ease tensions"
+     ],
+     "dates": [
+      "Vartal gathering — call for seva",
+      "recall from Sarangpur"
+     ],
+     "pre": "Jan 2026 Q8 Virsad mandir"
+    },
+    {
+     "n": 25,
+     "title": "Murti-Pratishtha of Akshar-Purushottam in Vadhwan",
+     "page": "54",
+     "must": "Vadhwan consecration and the promise of another mandir",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Swamishri asked devotees to attend the Vadhwan murti-pratishtha. When opponents resisted the original promise of the central shrine, the sides agreed on the first sanctum. The murtis were installed there, and Bhailalbhai brought the news by telegram to Swamishri in Vartal. Swamishri remained confident that a further mandir openly enshrining Akshar and Purushottam would arise within two or three years."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Kunjavihariprasadji and the Vadhwan sadhus — involved in the promised installation",
+      "Swamishri — encouraged attendance"
+     ],
+     "dates": [
+      "Vadhwan murti-pratishtha — together with prediction of a further mandir"
+     ],
+     "pre": "Jun 2026 Q7 telegram after consecration"
+    },
+    {
+     "n": 26,
+     "title": "The Hail of Akshar-Purushottam in Vartal",
+     "page": "57",
+     "must": "The opposition’s Chaitra Punam meeting breaks up",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Too ill to attend the 1905 Vartal festival, Swamishri predicted that the planned meeting against him would end in arguments. The devotees hailed Akshar-Purushottam. At the meeting, Gordhanbhai declared that Swamishri was innocent and left. The gathering fell into disagreement and took no action against him."
+      }
+     ],
+     "past": "Jul 2026 Q11 Vartal",
+     "names": [
+      "Gordhanbhai — defended him",
+      "Bhimji — associated with the opposition",
+      "devotees — hailed Akshar-Purushottam"
+     ],
+     "dates": [
+      "Chaitra Punam 1905 — Vartal confrontation"
+     ]
+    },
+    {
+     "n": 27,
+     "title": "A Whirlwind of Opposition",
+     "page": "58",
+     "must": "The discourses continue despite disruption",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Swamishri gave a series of Vachanamrut talks at Vartal, attended by Gordhanbhai and many sadhus. Opponents rebuked those who supported him and disrupted the assembly with smoke and spilled water. Each time devotees shifted to another spot and continued listening."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Gordhanbhai — attended the talks",
+      "Khushal Bhagat — reproached him"
+     ],
+     "dates": [
+      "Vartal Vachanamrut series — repeated disruption and persistence"
+     ],
+     "pre": "Jun 2025 Q12 correction on the Vachanamrut talks / Jan 2026 Q7 defense of Swamishri’s talks"
+    },
+    {
+     "n": 28,
+     "title": "Adverse Times",
+     "page": "59",
+     "must": "Kartik Punam brings the threat to a head",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Devotees agreed to remove Swamishri if the hostility in Vartal endangered him. After the gathering, the opponents went after him in the kitchen. A confrontation at the entrance distracted them while five supporters brought him out. By the time the opponents realized what had happened, he was already gone."
+      }
+     ],
+     "past": "Mar 2026 Q8 adverse times",
+     "names": [
+      "Swamishri’s supporters — watched over him and brought him out",
+      "opposing sadhus — sought to stop him"
+     ],
+     "dates": [
+      "12 November 1905 (Kartik Punam, V.S. 1962) — Vartal crisis"
+     ],
+     "pre": "Jun 2025 Q10 persecution at Vartal"
+    },
+    {
+     "n": 29,
+     "title": "Not Separate from This Mandir and Satsang",
+     "page": "62",
+     "must": "Leaving without breaking ties with Satsang",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Supporters sought permission for the sadhus to leave to help finish a mandir. They were sent between Gordhanbhai and the acharya without a resolution. Swamishri stressed that they did not wish to separate from the mandir or Satsang, and asked Purushottamdas to wait for a written note before joining them."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Gordhanbhai and Acharya Lakshmiprasadji — approached for permission",
+      "Purushottamdas Swami — stayed to await the note"
+     ],
+     "dates": [
+      "Immediately before departure — efforts to obtain permission"
+     ],
+     "pre": "Jan 2026 Q12 permission to leave Vartal"
+    },
+    {
+     "n": 30,
+     "title": "Without Any Enemies",
+     "page": "64",
+     "must": "Prayer before departure from Vartal",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Swamishri prayed before Harikrishna Maharaj and left with a small group of sadhus. He treated the situation as Maharaj’s wish and held no personal enmity. His companions had endured persecution without retaliation and remained loyal to the work of spreading true upasana."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Harikrishna Maharaj — murti before whom he prayed",
+      "fellow sadhus — shared the persecution and service"
+     ],
+     "dates": [
+      "13 November 1905 — departure from Vartal"
+     ],
+     "pre": "Jun 2026 Q8 Acharya Lakshmiprasadji"
+    },
+    {
+     "n": 31,
+     "title": "A Mandir for True Upasana",
+     "page": "67",
+     "must": "Anand meeting advances the Bochasan plan",
+     "summary": [
+      {
+       "k": "p",
+       "t": "About 800 devotees attended the Fagan Punam festival in Anand despite efforts to discourage them. The gathering advanced the plan for a mandir dedicated to true upasana. When Madhavtirth tried to draw him away from Vartal, Swamishri affirmed his unity with it. Madhavtirth praised his scholarship and saintliness."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Madhavtirth — admired his scholarship and loyalty",
+      "devotees at Anand — supported the mandir"
+     ],
+     "dates": [
+      "10 March 1906 (Fagan Punam, V.S. 1962) — Anand festival"
+     ],
+     "pre": "Jun 2026 Q10 Anand gathering"
+    },
+    {
+     "n": 32,
+     "title": "From a Trinket into a Diamond",
+     "page": "68",
+     "must": "Hirabhai Mukhi changes his life",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Hirabhai, a feared descendant of Kashidas Mota, was drawn to Swamishri and became a devotee. Gordhanbhai marveled at the change and said it deserved honor in the fellowship. The chapter illustrates the transforming influence of the Satpurush."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Hirabhai Mukhi — became a devotee",
+      "Kashidas Mota — his ancestor",
+      "Gordhanbhai — praised the transformation"
+     ],
+     "dates": [
+      "Bochasan — Hirabhai’s change before the mandir opened"
+     ],
+     "pre": "Jun 2026 Q7 Hirabhai accepts vartman"
+    },
+    {
+     "n": 33,
+     "title": "The Protective Shield of Gunatit",
+     "page": "69",
+     "must": "Gunatit’s protection during opposition",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Opponents sent armed parshads after Swamishri. Hirabhai intercepted them when Swamishri had already gone. Later a herd of buffaloes scattered around their camel, knocking the riders off. The narrative presents the failure of these attempts as protection by Maharaj and Swami."
+      }
+     ],
+     "past": "Mar 2026 Q11 short note",
+     "names": [
+      "Hirabhai Mukhi — intercepted the pursuers",
+      "armed parshads — attempted the attack"
+     ],
+     "dates": [
+      "Bochasan period — failed attempts to harm Swamishri"
+     ]
+    },
+    {
+     "n": 34,
+     "title": "First Akshar-Purushottam Mandir in Bochasan",
+     "page": "72",
+     "must": "Akshar-Purushottam in the central shrine",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Swamishri joined the foundation work at Bochasan, and devotees loaned carts and oxen and set aside farm work. During installation he prayed when the murti of Gunatitanand Swami would not move. It was then placed beside Shriji Maharaj in the central shrine. The celebration fulfilled Maharaj’s earlier promise to Kashidas Mota."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Kashidas Mota — recipient of the earlier promise",
+      "Swamishri — led construction and consecration"
+     ],
+     "dates": [
+      "5 June 1907 — first mandir consecration. This biography prints Vaishakh vad 10, V.S. 1963, while Kishore Satsang Pravesh prints Vaishakh sud 10."
+     ]
+    },
+    {
+     "n": 35,
+     "title": "A Spike on the Head of Sheshnag",
+     "page": "76",
+     "must": "The Bochasan gate and the enduring doctrine",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Villagers resisted surrendering a roadway strip for the mandir entrance and sent Bechar Keesa to protest. Swamishri’s calm reply changed Bechar’s mind, and the strip was measured. When Dhanji Matadar pulled a boundary spike despite Swamishri’s warning that it rested on Sheshnag, it appeared bloodstained. Dhanji put it back and Bechar asked forgiveness. Senior devotees recognized Bochasan as a place to discuss true upasana openly."
+      }
+     ],
+     "past": "Jul 2025 Q11 Sheshnag",
+     "names": [
+      "Bechar Keesa — measured the land",
+      "Dhanji Matadar — pulled the spike",
+      "Krishnaji Ada — praised the doctrinal achievement"
+     ],
+     "dates": [
+      "After Bochasan consecration — entrance work and recognition"
+     ],
+     "pre": "Jun 2025 Q11 Sheshnag short note / Jun 2026 Q8 Krishnaji Ada’s praise",
+     "tips": [
+      "Short-note sequence: request land for the entrance → Bechar Keesa changes his mind and measures it → Dhanji pulls the boundary spike and sees blood → puts it back → Bechar apologizes and is asked to help."
+     ]
+    },
+    {
+     "n": 36,
+     "title": "The Splendour of Sarangpur",
+     "page": "77",
+     "must": "A vision of Sarangpur’s finished mandir",
+     "summary": [
+      {
+       "k": "p",
+       "t": "After Bochasan, opponents doubted Swamishri could build in Kathiawad. At Sarangpur, Motibhai was unsure how a great mandir could rise. Swamishri sang of Sarangpur’s splendor and Motibhai beheld the completed mandir as though already present. The experience replaced his doubt with conviction."
+      }
+     ],
+     "past": "Mar 2026 Q7 Sarangpur",
+     "names": [
+      "Bhimji Kothari — challenged his ability",
+      "Motibhai — saw the vision"
+     ],
+     "dates": [
+      "Sarangpur planning — assurance before construction"
+     ]
+    },
+    {
+     "n": 37,
+     "title": "Meeting of the Ganga and the Ocean",
+     "page": "79",
+     "must": "Jhina Bhagat meets Shastriji Maharaj",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Jhina Bhagat heard of Shastriji Maharaj’s greatness and sought his darshan at Krishnaji Ada’s house in Rajkot. The meeting is likened to the Ganga meeting the ocean. Later Jnanjivandasji and other sadhus left Junagadh with the Harikrishna murti once worshipped by Gunatitanand Swami and joined Swamishri in Sarangpur."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Jhina Bhagat — later Yogiji Maharaj",
+      "Krishnaji Ada — hosted",
+      "Krishnacharandas Swami — Jhina’s earlier teacher"
+     ],
+     "dates": [
+      "12 August 1910 — first meeting in Rajkot",
+      "1911 — group joined Swamishri"
+     ],
+     "pre": "Jan 2026 Q12 journey correction"
+    },
+    {
+     "n": 38,
+     "title": "Swamishri’s Greatness",
+     "page": "82",
+     "must": "Dolatrambhai recognizes Swamishri’s work",
+     "summary": [
+      {
+       "k": "p",
+       "t": "The Sanskrit and Gujarati scholar Dolatrambhai invited Swamishri to his home in Nadiad and discussed his Akshar-Purushottam mission. He foretold that devotees would one day honor Swamishri’s murti. Later, the first photograph was taken at Kamatibaug in Vadodara at the devotees’ insistence, though Swamishri was reluctant to let it circulate."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Dolatrambhai — scholar and Vartal committee member",
+      "devotees at Kamatibaug — arranged the photograph"
+     ],
+     "dates": [
+      "Nadiad meeting",
+      "Vadodara — first photograph"
+     ],
+     "pre": "Jun 2025 Q8 Nadiad discourse to Dolatrambhai / Jan 2026 Q10 Dolatrambhai’s praise"
+    },
+    {
+     "n": 39,
+     "title": "We Became Sadhus for Gunatit",
+     "page": "84",
+     "must": "The central shrine at Sarangpur",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Opponents urged a local chieftain to press for Radha-Krishna in the central sanctum. Swamishri answered that the purpose of his renunciation was to serve Gunatit. He would install Maharaj and Gunatitanand Swami in the central shrine and Radha-Krishna in the first shrine. The chieftain withdrew his objection."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Local chieftain — relayed pressure and then agreed",
+      "Gunatitanand Swami — central to Swamishri’s stated mission"
+     ],
+     "dates": [
+      "Before Sarangpur consecration — shrine arrangement confirmed"
+     ]
+    },
+    {
+     "n": 40,
+     "title": "Murti-Pratishtha of Sarangpur Mandir",
+     "page": "85",
+     "must": "Sarangpur murti-pratishtha",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Sadhus and devotees built the mandir with strenuous effort. Balmukund Swami saw them work and blessed them. The consecration established Akshar-Purushottam in the central shrine. The chapter also records Ganesh Bhakta recognizing Swamishri’s insight when he voiced the very question Ganesh had been thinking."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Balmukund Swami — blessed the workers",
+      "Shankar Bhagat — served construction",
+      "Ganesh Bhakta — recognized his insight"
+     ],
+     "dates": [
+      "8 May 1916 (Vaishakh sud 6, V.S. 1972) — Sarangpur consecration"
+     ],
+     "pre": "Jun 2025 Q10 Sarangpur consecration / Jun 2026 Q9 shiro for cattle farms"
+    },
+    {
+     "n": 41,
+     "title": "Steadfast Faith",
+     "page": "88",
+     "must": "A suspended stone tests faith",
+     "summary": [
+      {
+       "k": "p",
+       "t": "After the consecration the building work continued. Several ropes broke while a stone weighing about 3,000 kg was being raised. Only one of seven ropes remained. In obedience to Swamishri, Soma Bhagat climbed onto the stone and retied the six that had broken. He returned safely, bowed and received Swamishri’s blessing."
+      }
+     ],
+     "past": "Mar 2026 Q12 ropes and stones",
+     "names": [
+      "Soma Bhagat and Aksharpurush Swami — strong workers at the site",
+      "Swamishri — gave the instruction and blessing"
+     ],
+     "dates": [
+      "After Sarangpur consecration — stone-lifting incident"
+     ]
+    },
+    {
+     "n": 42,
+     "title": "The Sadhu, the Greatest Benefactor",
+     "page": "89",
+     "must": "The ruler stays beyond his allotted time",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Sayajirao Gaekwad intended to give only fifteen minutes to a visit at Bochasan. Nirgundas Swami predicted he would stay longer, and Swamishri’s darshan and discourse held the ruler’s interest. The chapter also describes Swamishri sharing the suffering of Motibhai when his house was on fire."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Sayajirao Gaekwad — ruler of Vadodara",
+      "Jhaverbhai — helped arrange the visit",
+      "Motibhai — devotee whose house caught fire"
+     ],
+     "dates": [
+      "Bochasan visit — audience and episode of compassion"
+     ],
+     "pre": "Jun 2025 Q12 the fire at Motibhai’s house"
+    },
+    {
+     "n": 43,
+     "title": "Negotiations for a Compromise with Vartal",
+     "page": "91",
+     "must": "A compromise must endorse upasana",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Devotees on Vartal’s management committee tried to arrange Swamishri’s return. Retired kothari Gordhanbhai advised agreeing only if the acharya endorsed the Akshar-Purushottam teaching. The chapter also shows Swamishri’s personal austerity, walking from Botad to Sarangpur with his own bundle and jholi."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Gordhanbhai — advised on the condition",
+      "Vartal committee members — explored reconciliation"
+     ],
+     "dates": [
+      "Negotiations with Vartal",
+      "eight-mile walk from Botad to Sarangpur"
+     ]
+    },
+    {
+     "n": 44,
+     "title": "Sixty-Eight Places of Pilgrimage",
+     "page": "92",
+     "must": "The true devotee is a place of pilgrimage",
+     "summary": [
+      {
+       "k": "p",
+       "t": "At Ashi, Yogi Swami sang Narsinh Mehta’s kirtan about the Vaishnav being dearer than life. The reflection on the saint’s greatness frames the title’s sixty-eight holy places. Swamishri also saw good even in Acharya Lakshmiprasadji, saying the circumstances of their departure enabled new mandirs and wider teaching."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Yogi Swami — sang the dawn kirtan",
+      "Narsinh Mehta — composer",
+      "Lakshmiprasadji — remembered without ill will"
+     ],
+     "dates": [
+      "Ashi stay — early-morning kirtan and discourse"
+     ],
+     "pre": "Jun 2025 Q12 Ashi and the dawn bhajan / Jan 2026 Q8 Narsinh Mehta’s dawn kirtan"
+    },
+    {
+     "n": 45,
+     "title": "Alms for Akshar-Purushottam",
+     "page": "93",
+     "must": "Alms give everyone a chance for seva",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Kuberbhai was embarrassed when Swamishri said he wanted to beg for alms in Bhavnagar. Swamishri explained that Maharaj had offered the same opportunity to seekers. Whether someone dug a foundation, moved stones or gave a paisa, the offering supported mandirs that reveal true upasana."
+      }
+     ],
+     "past": "Mar 2026 Q7 alms",
+     "names": [
+      "Kuberbhai — invited him to Bhavnagar",
+      "Shriji Maharaj — model for seeking alms"
+     ],
+     "dates": [
+      "Bhavnagar visit — alms for Akshar-Purushottam"
+     ]
+    },
+    {
+     "n": 46,
+     "title": "Divine Samadhi",
+     "page": "94",
+     "must": "Samadhi and service through prayer",
+     "summary": [
+      {
+       "k": "p",
+       "t": "At Sarangpur, Radharamanprasadji entered samadhi during darshan and received the napkin that had been offered to Harikrishna Maharaj. The chapter also recounts Swamishri’s blessing to Gandhiji and Yogi Swami’s daily practice of turning 25 malas for India’s independence."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Radharamanprasadji — experienced samadhi",
+      "Gandhiji — met Swamishri",
+      "Yogi Swami — prayed daily"
+     ],
+     "dates": [
+      "Sarangpur — samadhi",
+      "1947 — Indian independence"
+     ],
+     "pre": "Jun 2026 Q8 napkin in samadhi"
+    },
+    {
+     "n": 47,
+     "title": "Akshar Mandir",
+     "page": "95",
+     "must": "Akshar Deri is preserved inside the project",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Haribhai Amin negotiated with Maharaja Bhagvatsinhji for the Gondal site, including conditions to preserve Akshar Deri and build promptly. Swamishri accepted the responsibility and completed Akshar Mandir. He consecrated the murtis and made Yogi Swami its first mahant."
+      }
+     ],
+     "past": "Mar 2026 Q10 Akshar Mandir",
+     "names": [
+      "Haribhai Amin — negotiated for the land",
+      "Bhagvatsinhji — ruler of Gondal",
+      "Yogi Swami — first mahant"
+     ],
+     "dates": [
+      "18 January 1932 — foundation",
+      "24 May 1934 (Vaishakh sud 10, V.S. 1990) — consecration"
+     ],
+     "pre": "Jan 2026 Q10 greatness of Akshar Deri"
+    },
+    {
+     "n": 48,
+     "title": "Invoking Indra",
+     "page": "99",
+     "must": "Prayer at the Ahmedabad parayan",
+     "summary": [
+      {
+       "k": "p",
+       "t": "During a rain shortage devotees appealed to Swamishri at a parayan. He asked them to pray through Yogi Swami, who credited Maharaj. The chapter recounts rain and experiences of samadhi as signs to those present. In a separate episode Bhagwandas described his experience and Swamishri told him to eat and avoid repeating his severe oath."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Yogi Swami — turned devotees toward prayer",
+      "Bhagwandas — related his experience",
+      "Indra — associated with rain"
+     ],
+     "dates": [
+      "August–September 1936 — Ahmedabad parayan during the monsoon"
+     ]
+    },
+    {
+     "n": 49,
+     "title": "Construction of Atladara Mandir Begins",
+     "page": "102",
+     "must": "Atladara begins with Mathurbhai’s transformation",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Mathurbhai of Atladara, once feared, was changed after hearing about Swamishri and asked for a mandir. Construction followed. A visiting acharya publicly affirmed the explanation of Swaminarayan in terms of Akshar and Purushottam and acknowledged Swamishri’s work in teaching it."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Mathurbhai — changed his conduct and requested a mandir",
+      "visiting acharya — affirmed the teaching"
+     ],
+     "dates": [
+      "Atladara — request, beginnings of construction and public affirmation"
+     ],
+     "pre": "Jun 2025 Q8 Akshar and Purushottam"
+    },
+    {
+     "n": 50,
+     "title": "Celebration of Swamishri’s 80th Birthday",
+     "page": "105",
+     "must": "The birthday gift goes to Thakorji",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Champakbhai Banker proposed a celebration at Bochasan and devotees planned a gift of ₹125,000. Swamishri insisted that as a sadhu he could not accept it personally and told them to offer it to God. The gathering heard his Bhagvat discourses and honored his service."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Champakbhai Banker — organized the idea",
+      "devotees — offered the gift to Thakorji at Swamishri’s request"
+     ],
+     "dates": [
+      "18 January 1945 (Vasant Panchami, V.S. 2001) — 80th birthday at Bochasan"
+     ],
+     "pre": "Jun 2026 Q12 birthday offering correction"
+    },
+    {
+     "n": 51,
+     "title": "Fourth Shikharbaddha Mandir",
+     "page": "106",
+     "must": "Atladara becomes the fourth shikharbaddha mandir",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Heavy rain fell just before the Atladara consecration and worried organizers, but Swamishri reassured them and the ceremony took place. On a later visit to Karachi he spoke at a parayan and urged devotees to return to their home region before trouble came. Political turmoil followed within weeks."
+      }
+     ],
+     "past": "Mar 2026 Q8 Atladara",
+     "names": [
+      "Swamishri — consecrated the Atladara murtis and warned the Karachi devotees"
+     ],
+     "dates": [
+      "12 July 1945 (Ashadh sud 3, V.S. 2001) — Atladara consecration"
+     ],
+     "pre": "Jan 2026 Q8 Atladara consecration date"
+    },
+    {
+     "n": 52,
+     "title": "Gateway to Akshardham",
+     "page": "108",
+     "must": "The Ekantik Sadhu leads seekers to liberation",
+     "summary": [
+      {
+       "k": "p",
+       "t": "At Sarangpur, Swamishri continued teaching through periods of serious illness. When asked to rest, he said he was already at rest in Maharaj’s murti and felt called to speak when devotees gathered. The chapter connects divine knowledge, devotion and association with the Sadhu to the path to Akshardham."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Swamishri — continued discourses despite illness",
+      "devotees — cared for him"
+     ],
+     "dates": [
+      "1947 (V.S. 2004) — Annakut at Sarangpur"
+     ]
+    },
+    {
+     "n": 53,
+     "title": "Eighty-Fifth Birth Celebrations",
+     "page": "109",
+     "must": "Sugar crystals at the 85th celebration",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Devotees at Atladara hoped to honor Swamishri by weighing him against gold. He resisted honoring a sadhu in that way. The agreed compromise was to weigh him against sugar crystals, then weigh the sugar against gold. Even amid celebration he preserved the ideal of detachment."
+      }
+     ],
+     "past": "Mar 2026 Q10 85th birthday",
+     "names": [
+      "Devotees — arranged the weighing",
+      "Swamishri — insisted on a form consistent with saintly life"
+     ],
+     "dates": [
+      "3 February 1949 (Maha sud 5) — 85th birthday at Atladara"
+     ],
+     "pre": "Jun 2026 Q9 why sugar crystals were used"
+    },
+    {
+     "n": 54,
+     "title": "Foundation for a Grand Mandir in Gadhada Is Laid",
+     "page": "110",
+     "must": "Maharaj’s Gadhada hilltop wish",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Shriji Maharaj had wanted a mandir on the hill jointly owned by Dada Khachar and Jiva Khachar, but Dada alone agreed to offer his share. Swamishri later secured the site and laid the foundation for a marble mandir overlooking the Ghela. The project fulfilled a wish that had remained unrealized since Maharaj’s time."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Dada Khachar — willing to give his share",
+      "Jiva Khachar — withheld his",
+      "Swamishri — secured the hilltop project"
+     ],
+     "dates": [
+      "16 November 1949 (Kartik vad 11, V.S. 2006) — foundation ceremony"
+     ]
+    },
+    {
+     "n": 55,
+     "title": "Narayanswarupdasji Appointed as President of the Sanstha",
+     "page": "112",
+     "must": "Pramukh Swami appointed at twenty-eight",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Shastriji Maharaj chose Narayanswarupdasji, who had served him from youth, to take responsibility for managing the Sanstha. At his appointment, Narayanswarupdasji bowed to the sadhus and asked for strength to fulfill their trust. From then on he was known as Pramukh Swami."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Narayanswarupdasji — appointed president",
+      "Shastriji Maharaj — made the appointment",
+      "Yogiji Maharaj — blessed him"
+     ],
+     "dates": [
+      "21 May 1950 (Jeth sud 4, V.S. 2006) — BAPS presidency"
+     ],
+     "pre": "Jun 2025 Q10 president’s age / Jun 2026 Q7 reasons for choosing Narayanswarupdasji"
+    },
+    {
+     "n": 56,
+     "title": "Nirgundas Swami Passes Away",
+     "page": "114",
+     "must": "Nirgundas Swami’s last illness",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Nirgundas Swami was taken to Mumbai for treatment. Swamishri himself fell ill while there but continued to give discourses. Devotees prayed for Nirgundas Swami, who passed away chanting the Swaminarayan mantra. Shastriji Maharaj consoled those who mourned the sadhu’s loss."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Nirgundas Swami — devoted companion of Shastriji",
+      "Mumbai devotees — served during illness"
+     ],
+     "dates": [
+      "30 May 1950 (Jeth sud 14, V.S. 2006, as printed) — Nirgundas Swami’s passing"
+     ],
+     "pre": "Jun 2025 Q8 tithi of Nirgundas Swami’s passing"
+    },
+    {
+     "n": 57,
+     "title": "“I Am Yogi and Yogi Is Myself”",
+     "page": "115",
+     "must": "Yogi receives responsibility for the work",
+     "summary": [
+      {
+       "k": "p",
+       "t": "When Yogi Swami came to take leave, Swamishri put Pramukh Swami and the mandirs in his care and expressed their spiritual unity. In Atladara he corrected a sadhu who said he chanted Swamishri’s name on his mala, firmly directing him to chant and worship Bhagwan Swaminarayan."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Yogi Swami — entrusted with the mandirs and Pramukh Swami",
+      "Narayandas — Pramukh Swami"
+     ],
+     "dates": [
+      "Final months — transfer of responsibility and teaching on worship"
+     ]
+    },
+    {
+     "n": 58,
+     "title": "The Last Moments",
+     "page": "116",
+     "must": "The final journey to Sarangpur",
+     "summary": [
+      {
+       "k": "p",
+       "t": "Though ill, Swamishri insisted on going to Sarangpur. Yogi Swami supported the journey. During the final period, Swamishri reaffirmed Sahajanand as supreme God, Gunatitanand as Mul Akshar and the Ekantik Sadhu as the gateway to liberation. He told devotees that Yogi Maharaj would perform arti of the new Gadhada murtis."
+      }
+     ],
+     "past": "",
+     "names": [
+      "Yogi Swami — supported the move and would serve at Gadhada",
+      "Sahajanand and Gunatitanand — identities restated"
+     ],
+     "dates": [
+      "Final journey — Vadodara via Ahmedabad to Sarangpur"
+     ]
+    },
+    {
+     "n": 59,
+     "title": "Hundreds of Thousands of Salutes to Shastriji Maharaj",
+     "page": "118",
+     "must": "Final darshan and enduring legacy",
+     "summary": [
+      {
+       "k": "p",
+       "t": "As his condition became critical, Swamishri asked to be taken to the Rang Mandap. The devotees chanted and prayed there, and he passed away at 10:50 a.m. The book closes by recalling how he established Akshar-Purushottam worship in mandir shrines and nourished the next generation through Yogiji Maharaj and Pramukh Swami Maharaj."
+      }
+     ],
+     "past": "Mar 2026 Q12 final darshan",
+     "names": [
+      "Yogiji Maharaj and Pramukh Swami Maharaj — carried his work forward",
+      "devotees — gathered for final darshan"
+     ],
+     "dates": [
+      "10 May 1951 (Vaishakh sud 4, V.S. 2007) — passing at Sarangpur"
+     ],
+     "pre": "Jan 2026 Q12 Rang Mandap and dhun / Jun 2026 Q10 final darshan",
+     "tips": [
+      "Correction cues for the final darshan: Rang Mandap, devotees did darshan of Swamishri, Swaminarayan mantra, prayers to Shriji Maharaj."
+     ]
+    }
+   ]
+  }
+ ]
+}
