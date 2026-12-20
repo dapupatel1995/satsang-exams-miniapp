@@ -20,7 +20,7 @@
 <script src="../shared/tg.js"></script>
 <script src="../shared/store.js"></script>
 <script type="module">
-import('./library.mjs').catch(() => {
+import('./library.mjs?v=2').catch(() => {
   document.getElementById('list').textContent =
     'Textbook files could not load. Refresh the page or return to Study.';
 });

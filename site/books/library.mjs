@@ -1,5 +1,5 @@
 import { exams, findExam } from './catalog.mjs';
-import { state, lastKey, marks } from './state.mjs';
+import { state, lastKey, marks } from './state.mjs?v=2';
 const select = document.getElementById('exam');
 const list = document.getElementById('list');
 for (const e of exams) select.add(new Option(e.name,e.id));
@@ -22,5 +22,4 @@ function draw() {
 }
 select.addEventListener('change',()=>{history.replaceState(null,'','?x='+select.value);draw()});
 App.back('../?tab=study');
-document.getElementById('saveStatus').textContent=state.cloud?'Reading progress syncs through Telegram when available.':'Reading progress stays in this browser.';
 draw();state.ready.then(draw);state.onChange(draw);

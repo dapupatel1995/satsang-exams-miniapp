@@ -1,5 +1,5 @@
 import { findExam, findBook } from './catalog.mjs';
-import { state, lastKey, marksKey, marks } from './state.mjs';
+import { state, lastKey, marksKey, marks } from './state.mjs?v=2';
 const $ = id=>document.getElementById(id);
 const params=new URLSearchParams(location.search), exam=findExam(params.get('x'));
 const book=exam&&findBook(exam.id,params.get('b'));
@@ -48,7 +48,6 @@ async function render(n, save=true) {
 async function start(){
   if(!book){status('Unknown textbook. Return to the library.');return}
   $('title').textContent=book.title;
-  $('storage').textContent=state.cloud?'Bookmarks and reading progress sync through Telegram when available.':'Bookmarks and reading progress stay in this browser.';
   try {
     const controller=new AbortController();
     const timer=setTimeout(()=>controller.abort(),15000);
@@ -79,11 +78,15 @@ async function start(){
     const ready=await Promise.race([state.ready.then(()=>true),new Promise(r=>setTimeout(()=>r(false),2500))]);
     $('controls').hidden=false;$('pageArea').hidden=false;
     await render(state.get(last())||1,false);
-    state.onChange(()=>{if(pdf)paintMarks()});
+    state.onChange(()=>{
+      if(!pdf)return;
+      paintMarks();
+      const saved=state.get(last());
+      if(!interacted&&saved&&saved!==wanted)render(saved,false);
+    });
     // If cloud startup exceeded the timeout, restore its page only if the reader
     // hasn't navigated or interacted with the book in the meantime.
     if(!ready)state.ready.then(()=>{if(!interacted&&state.get(last())!=null)render(state.get(last()),false)});
-    if(ready&&hasRendered&&state.get(last())==null)state.set(last(),page);
   } catch(_){status('Could not open this PDF. Check your connection and try again.');}
 }
 $('prev').onclick=()=>pdf&&render(wanted-1);
