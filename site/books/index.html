@@ -16,11 +16,12 @@
 <select id="exam"></select>
 <div id="list" class="list"></div>
 <p id="saveStatus"></p>
+<details id="syncDetails"><summary>Compare saved progress</summary><p id="comparison" style="white-space:pre-line">Open in Telegram to compare.</p></details>
 </main>
 <script src="../shared/tg.js"></script>
 <script src="../shared/store.js"></script>
 <script type="module">
-import('./library.mjs?v=2').catch(() => {
+import('./library.mjs?v=3').catch(() => {
   document.getElementById('list').textContent =
     'Textbook files could not load. Refresh the page or return to Study.';
 });

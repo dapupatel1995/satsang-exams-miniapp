@@ -1,5 +1,5 @@
 import { exams, findExam } from './catalog.mjs';
-import { state, lastKey, marks } from './state.mjs?v=2';
+import { state, lastKey, marks } from './state.mjs?v=3';
 const select = document.getElementById('exam');
 const list = document.getElementById('list');
 for (const e of exams) select.add(new Option(e.name,e.id));
@@ -9,7 +9,7 @@ function draw() {
   list.replaceChildren();
   for (const book of exam.books) {
     const a = document.createElement('a'); a.className='book';
-    a.href='reader.html?x='+exam.id+'&b='+book.id;
+    a.href='reader.html?v=3&x='+exam.id+'&b='+book.id;
     const icon=document.createElement('span'); icon.className='cover'; icon.textContent='▤'; icon.setAttribute('aria-hidden','true');
     const copy=document.createElement('span');
     const title=document.createElement('strong');title.textContent=book.title;
@@ -20,6 +20,6 @@ function draw() {
     copy.append(title,desc);a.append(icon,copy,arrow);list.append(a);
   }
 }
-select.addEventListener('change',()=>{history.replaceState(null,'','?x='+select.value);draw()});
+select.addEventListener('change',()=>{history.replaceState(null,'','?v=3&x='+select.value);draw()});
 App.back('../?tab=study');
 draw();state.ready.then(draw);state.onChange(draw);

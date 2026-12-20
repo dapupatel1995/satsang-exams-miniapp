@@ -1,9 +1,9 @@
 import { findExam, findBook } from './catalog.mjs';
-import { state, lastKey, marksKey, marks } from './state.mjs?v=2';
+import { state, lastKey, marksKey, marks } from './state.mjs?v=3';
 const $ = id=>document.getElementById(id);
 const params=new URLSearchParams(location.search), exam=findExam(params.get('x'));
 const book=exam&&findBook(exam.id,params.get('b'));
-const back=exam?'./?x='+exam.id:'./';
+const back=exam?'./?v=3&x='+exam.id:'./';
 $('back').href=back;App.back(back);
 let pdf, page=1, wanted=1, zoom=1, task=null, generation=0, hasRendered=false, interacted=false, savePending=false;
 const status=message=>{$('status').textContent=message};

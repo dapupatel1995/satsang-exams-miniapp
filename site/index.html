@@ -389,7 +389,7 @@ function openDash(x){
   exam=x;App.noBack();
   $('dash').style.setProperty('--acc',`var(--${x.books[0][2]})`);
   $('exName').textContent=x.short;
-  const textbook={href:'books/?x='+x.id,title:'Exam Textbooks',desc:'Read the books for '+x.short,icon:NOTES_ICON};
+  const textbook={href:'books/?v=3&x='+x.id,title:'Exam Textbooks',desc:'Read the books for '+x.short,icon:NOTES_ICON};
   $('res').innerHTML=[...x.resources,textbook].map(r=>`<a class="card tap tile" href="${r.href}"><div class="hd"><div class="ico" style="background:${grad(x)}">${r.icon}</div><div><b>${E(r.title)}</b><small${r.notes?` data-notes="${r.store}"`:''}>${E(r.desc)}</small></div><span class="go">${arrow}</span></div></a>`).join('')+
     '<p class="soon">More study tools for this exam are on the way.</p>';
   notesTiles(x);
