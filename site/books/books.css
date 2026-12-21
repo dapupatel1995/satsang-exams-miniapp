@@ -25,3 +25,21 @@ button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{ou
 canvas{display:block;margin:auto;background:white}
 .status{min-height:24px;font-size:14px}
 [hidden]{display:none!important}
+
+/* Library and PDF reader */
+#exam {font:650 clamp(26px,7vw,34px)/1.25 system-ui;letter-spacing:-.03em;background:transparent;border:none;padding:0 8px 0 0;max-width:100%}
+.list {gap:18px}
+.book {display:grid;grid-template-columns:60px minmax(0,1fr);gap:12px 15px;border:0;border-radius:20px;padding:15px}
+.book strong {font:550 18px/1.35 system-ui;overflow-wrap:anywhere}
+.book small {font-size:15px}
+.book .cover {width:60px;height:82px;border-radius:10px;background:#a35b39}
+.book:nth-child(2) .cover {background:#627954}
+.book:nth-child(3) .cover {background:#526f8c}
+.book:nth-child(4) .cover {background:#946c36}
+.book:nth-child(5) .cover {background:#78576d}
+.book .arrow,#mark,#next {background:#536943;color:white}
+.book .arrow {grid-column:1/-1;text-align:center;margin:0;padding:10px;border-radius:13px;font-weight:550}
+.book:hover .arrow,#mark[aria-pressed=true] {background:#36482d}
+.reader .toolbar {padding:10px;background:var(--card);border-radius:16px}
+#saveStatus,#storage,#syncDetails {font-size:14px;color:var(--soft)}
+#syncDetails summary {cursor:pointer;padding:12px 0}

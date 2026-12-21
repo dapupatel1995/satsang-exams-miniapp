@@ -7,21 +7,21 @@
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
 <link rel="stylesheet" href="../shared/theme.css">
 <link rel="stylesheet" href="books.css">
+<link rel="stylesheet" href="../shared/olive.css">
 </head>
 <body><main class="wrap">
-<a class="back" href="../?tab=study">‹ Study dashboard</a>
-<h1>Exam Textbooks</h1>
-<p>Choose an exam and open a textbook.</p>
-<label for="exam">Exam</label>
-<select id="exam"></select>
+<a class="back" href="../?tab=home">‹ Exam Textbooks</a>
+<h1><select id="exam" aria-label="Selected exam"></select></h1>
+<p>Read your exam books</p>
 <div id="list" class="list"></div>
 <p id="saveStatus"></p>
 <details id="syncDetails"><summary>Compare saved progress</summary><p id="comparison" style="white-space:pre-line">Open in Telegram to compare.</p></details>
 </main>
 <script src="../shared/tg.js"></script>
 <script src="../shared/store.js"></script>
+<script src="../shared/tabs.js"></script>
 <script type="module">
-import('./library.mjs?v=3').catch(() => {
+import('./library.mjs?v=4').catch(() => {
   document.getElementById('list').textContent =
     'Textbook files could not load. Refresh the page or return to Study.';
 });

@@ -3,7 +3,10 @@ import { state, lastKey, marksKey, marks } from './state.mjs?v=3';
 const $ = id=>document.getElementById(id);
 const params=new URLSearchParams(location.search), exam=findExam(params.get('x'));
 const book=exam&&findBook(exam.id,params.get('b'));
-const back=exam?'./?v=3&x='+exam.id:'./';
+const fromNotes=book&&params.get('from')==='notebook';
+const requested=Number(params.get('page'));
+if(fromNotes)$('back').textContent='‹ My Notebook';
+const back=fromNotes?'../notebook/?x='+exam.id:exam?'./?v=3&x='+exam.id:'./';
 $('back').href=back;App.back(back);
 let pdf, page=1, wanted=1, zoom=1, task=null, generation=0, hasRendered=false, interacted=false, savePending=false;
 const status=message=>{$('status').textContent=message};
@@ -77,7 +80,10 @@ async function start(){
     // Prefer cloud state, but never block the reader indefinitely on a failed SDK callback.
     const ready=await Promise.race([state.ready.then(()=>true),new Promise(r=>setTimeout(()=>r(false),2500))]);
     $('controls').hidden=false;$('pageArea').hidden=false;
-    await render(state.get(last())||1,false);
+    // Following a saved page is a preview until the user turns a page.
+    const jump=fromNotes&&Number.isInteger(requested)&&requested>=1&&requested<=pdf.numPages;
+    if(jump)interacted=true;
+    await render(jump?requested:state.get(last())||1,false);
     state.onChange(()=>{
       if(!pdf)return;
       paintMarks();

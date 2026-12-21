@@ -208,6 +208,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .skel .sk.h{height:30px;width:58%;margin:6px 0 14px}
 </style>
 <link rel="stylesheet" href="shared/polish.css">
+<link rel="stylesheet" href="shared/olive.css">
 </head>
 <body>
 <main class="wrap">
@@ -222,12 +223,14 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 
   <section id="dash" hidden>
     <div class="top">
-      <div class="hi" id="hi"><b>Jai Swaminarayan</b></div>
+      <div class="hi" id="hi">Jai<br>Swaminarayan 🙏</div>
+      <span style="color:var(--soft)">Selected exam</span>
       <button class="switch" id="switch" aria-label="Switch exam"><span id="exName"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></button>
     </div>
     <div class="pane" data-pane="home">
+      <nav id="quickMenu" aria-label="Exam resources"></nav>
       <div class="card hero" id="heroBox"><div id="hero"></div><a class="cta" id="cont" hidden></a></div>
-      <a class="card tap daily" id="daily"></a>
+      <div hidden><a class="card tap daily" id="daily"></a></div>
       <div class="progOnly">
         <h2>Your progress</h2>
         <a class="card tap sumc" id="progSum" href="#study"><div class="rr"><span class="sk" style="width:52px;height:52px;border-radius:50%;margin:0"></span><span class="tx"><span class="sk" style="height:16px;width:70%;margin:4px 0 8px"></span><span class="sk" style="height:12px;width:40%;margin:0"></span></span></div></a>
@@ -311,7 +314,7 @@ function daysLeft(iso){const[y,m,d]=iso.split('-').map(Number),t=new Date();retu
 const fmtDate=iso=>{const[y,m,d]=iso.split('-').map(Number);return new Date(y,m-1,d).toLocaleDateString(undefined,{weekday:'short',day:'numeric',month:'short',year:'numeric'})};
 
 App.noBack();
-if(App.user&&App.user.first_name)$('hi').innerHTML=`Jai Swaminarayan,<b>${E(App.user.first_name)}</b>`;
+if(App.user&&App.user.first_name)$('hi').innerHTML+=`<small>${E(App.user.first_name)}</small>`;
 $('where').textContent=App.inTg?'Progress is saved to your Telegram account and follows you to any device.':'Web version: progress stays in this browser. Open in Telegram to keep it on your account.';
 
 /* "How to use this app": plain steps, at the bottom of the home screen */
@@ -392,6 +395,16 @@ function openDash(x){
   const textbook={href:'books/?v=3&x='+x.id,title:'Exam Textbooks',desc:'Read the books for '+x.short,icon:NOTES_ICON};
   $('res').innerHTML=[...x.resources,textbook].map(r=>`<a class="card tap tile" href="${r.href}"><div class="hd"><div class="ico" style="background:${grad(x)}">${r.icon}</div><div><b>${E(r.title)}</b><small${r.notes?` data-notes="${r.store}"`:''}>${E(r.desc)}</small></div><span class="go">${arrow}</span></div></a>`).join('')+
     '<p class="soon">More study tools for this exam are on the way.</p>';
+  const menu=[
+    ['Flashcards',mainRes(x).href,'M2 10L7 4H17L22 10H2ZM3 15H21M5 20H19'],
+    [NOTES_NAME,x.resources.find(r=>r.notes).href,'M5 3H15L20 8V21H5ZM9 11H16M9 15H13'],
+    [textbook.title,textbook.href,'M12 6Q7 3 2 5V20Q7 18 12 21Q17 18 22 20V5Q17 3 12 6V21','books'],
+    ['Daily Challenge','game/index.html?x='+x.id,'M6 3H18V9A6 6 0 0 1 6 9ZM6 5H2V8Q2 13 7 13M18 5H22V8Q22 13 17 13M12 15V20M7 21H17'],
+    ['My Notebook','notebook/?x='+x.id,'M6 3H20V21H6ZM3 8H8M3 16H8M11 8H16M11 12H16']
+  ];
+  $('quickMenu').innerHTML=menu.map(([title,url,path,cls=''])=>
+    `<a class="tap ${cls}" href="${E(url)}"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="${path}"/></svg>${E(title)}${arrow}</a>`
+  ).join('');
   notesTiles(x);
   hero();daily();show('dash');
   Tabs.mount({active:tab,x:x.id,acc:`var(--${x.books[0][2]})`,onTab:t=>setTab(t,1)});setTab(tab);
@@ -455,6 +468,13 @@ function daily(){
   const sc=h?[...h].filter(c=>c==='1').length:0,mid=r.t&&r.t.d===t?r.t.a.length:0;
   el.href='game/index.html?x='+x.id;el.classList.toggle('todo',!h);
   el.innerHTML=`<div class="ico">${FLAME.replace('<svg','<svg style="color:#fff"')}</div><div><b>Daily Challenge</b><small>${h?`Done today: ${sc}/5. New questions tomorrow.`:mid?`${mid} of 5 done. Finish today's challenge!`:s?`Today's 5 questions are ready. Keep your streak alive!`:`5 quick questions a day. Start a streak!`}</small></div><span class="fl">${FLAME}${s}</span>`;
+  const challenge=$('quickMenu').querySelector('a[href^="game/"]');
+  if(challenge){
+    let badge=challenge.querySelector('.streak');
+    if(!badge){badge=document.createElement('small');badge.className='streak';challenge.lastElementChild.before(badge)}
+    badge.textContent=h?sc+'/5':s?s+' day streak':'';
+    badge.hidden=!badge.textContent;
+  }
   const d2=$('daily2');d2.href=el.href;d2.className=el.className;d2.innerHTML=el.innerHTML;
 }
 Game.onChange(()=>{if(view==='dash')daily()});

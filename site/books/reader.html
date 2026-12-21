@@ -7,6 +7,7 @@
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
 <link rel="stylesheet" href="../shared/theme.css">
 <link rel="stylesheet" href="books.css">
+<link rel="stylesheet" href="../shared/olive.css">
 </head>
 <body><main class="wrap reader">
 <a class="back" id="back" href="./">‹ Exam Textbooks</a>
@@ -28,7 +29,7 @@
 <script src="../shared/tg.js"></script>
 <script src="../shared/store.js"></script>
 <script type="module">
-import('./reader.mjs?v=3').catch(() => {
+import('./reader.mjs?v=4').catch(() => {
   document.getElementById('status').textContent =
     'Textbook files could not load. Refresh the page or return to Study.';
 });
