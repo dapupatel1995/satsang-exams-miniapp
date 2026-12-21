@@ -53,6 +53,7 @@ h2 span{text-transform:none;letter-spacing:0;font:600 13px Mukta,sans-serif}
 .note{font-size:13px;color:var(--soft);margin:26px 4px 0;line-height:1.45;text-align:center}
 </style>
 <link rel="stylesheet" href="../shared/polish.css">
+<link rel="stylesheet" href="../shared/olive.css">
 </head>
 <body>
 <main class="wrap" id="v"><div class="skel" aria-busy="true" aria-label="Loading"><span class="sk" style="height:18px;width:30%"></span><span class="sk" style="height:30px;width:70%;margin-bottom:16px"></span><span class="sk" style="height:72px;border-radius:20px"></span><span class="sk" style="height:72px;border-radius:20px"></span><span class="sk" style="height:72px;border-radius:20px"></span></div></main>
@@ -93,7 +94,7 @@ const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt
 const $=id=>document.getElementById(id);
 const ARROW='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M9 5l7 7-7 7"/></svg>';
 const BACK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg>';
-const xid=new URLSearchParams(location.search).get('x')||'prarambha',S=SETS[xid]||SETS.prarambha;
+const xid=new URLSearchParams(location.search).get('x')||'prarambha',S=Object.prototype.hasOwnProperty.call(SETS,xid)?SETS[xid]:SETS.prarambha;
 document.documentElement.style.setProperty('--acc',`var(--${S.books[0][2]})`);
 const mine=S.notes?MyNotes.open(S.notes.mine):null,db=Store.open(S.cards.store);
 let notesData=null,cards=null,showAll={},err=false;const opened=new Set();
@@ -116,9 +117,13 @@ function back(c){
   default:return E(c.a||'')}
 }
 
+// Keep the same status node across card/notes refreshes.
+const shelf=document.createElement('div');
+shelf.innerHTML='<div id="savedPages"></div><details><summary>Reading sync</summary><p id="saveStatus"></p></details>';
 function render(){
   const bookOf=b=>S.books.find(x=>x[0]===b);
   let h=(tgBack?'':`<a class="back" href="#" id="bk">${BACK}Home</a>`)+`<h1>My Notebook</h1><p class="sub">${E(S.exam)} · your own notes and the cards you saved</p>`;
+  h+='<section id="bookLinks"><h2>Textbook bookmarks</h2></section>';
   /* --- my notes --- */
   if(S.notes){
     const all=mine.all(),n=Object.keys(all).length;
@@ -153,7 +158,7 @@ function render(){
     }
   }
   h+=`<p class="note">${mine&&mine.cloud||db.cloud?'Your notes and saved cards are kept on your Telegram account and follow you to any device.':'Web version: your notes and saved cards stay in this browser. Open in Telegram to keep them on your account.'}</p>`;
-  const y=window.scrollY;$('v').innerHTML=h;window.scrollTo(0,y);
+  const y=window.scrollY;$('v').innerHTML=h;$('bookLinks').append(shelf);window.scrollTo(0,y);
   const bk=$('bk');if(bk)bk.onclick=e=>{e.preventDefault();home()};
 }
 document.addEventListener('click',e=>{
@@ -167,6 +172,16 @@ Promise.all([
   fetch(S.cards.data,{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{cards=d}).catch(()=>{})
 ]).then(()=>{err=true;render()});
 render();
+import('../books/state.mjs?v=3').then(({state,marks})=>{
+  const id=Object.prototype.hasOwnProperty.call(SETS,xid)?xid:'prarambha';
+  function drawPages(){
+    const links=S.books.flatMap(([code,title])=>marks(id,code).map(page=>
+      `<a class="pageLink" href="../books/reader.html?x=${id}&amp;b=${code}&amp;page=${page}&amp;from=notebook">${E(title)} <span>Page ${page} ›</span></a>`
+    ));
+    $('savedPages').innerHTML=links.join('')||`<p>Save a page in <a href="../books/?x=${id}">Exam Textbooks</a> to see it here.</p>`;
+  }
+  drawPages();state.onChange(drawPages);return state.ready.then(drawPages);
+}).catch(()=>{$('savedPages').textContent='Bookmarks could not load. Reopen Notebook to retry.'});
 </script>
 </body>
 </html>
